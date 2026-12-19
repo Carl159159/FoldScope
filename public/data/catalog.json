@@ -1,0 +1,26 @@
+[
+  {
+    "id": "P12931",
+    "gene": "SRC",
+    "title": "原癌基因酪氨酸激酶",
+    "category": "信号转导",
+    "description": "从调控区域到催化核心，探索模块化的信号传递。",
+    "length": 536
+  },
+  {
+    "id": "P02144",
+    "gene": "MB",
+    "title": "肌红蛋白",
+    "category": "氧气储存",
+    "description": "紧凑的球状折叠，构成肌肉中的氧气储存单元。",
+    "length": 154
+  },
+  {
+    "id": "P04637",
+    "gene": "TP53",
+    "title": "肿瘤抑制蛋白 p53",
+    "category": "基因组守护",
+    "description": "观察高置信度核心与低置信度末端的鲜明对比。",
+    "length": 393
+  }
+]

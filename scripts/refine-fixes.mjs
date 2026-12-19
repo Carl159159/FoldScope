@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+let p='src/pages/Explorer.tsx',s=fs.readFileSync(p,'utf8');
+s=s.replace("}else{viewer.current?.zoomTo();viewer.current?.zoom(.8,400)}},[confidenceFocus,threshold,ready]);", "}},[confidenceFocus,threshold,ready]);");
+s=s.replace('onClick={()=>setConfidenceFocus(false)}>完整结构','onClick={()=>{setConfidenceFocus(false);reset()}}>完整结构');
+s=s.replace('const selected=useMemo',`useEffect(()=>{const container=document.querySelector('.sequence-scroll');const first=container?.querySelector('.selected-residue');if(container&&first)container.scrollTop+=first.getBoundingClientRect().top-container.getBoundingClientRect().top-12},[range]);
+ const selected=useMemo`);
+fs.writeFileSync(p,s);
+p='src/pages/Reading.tsx';s=fs.readFileSync(p,'utf8').replace(':" · 示意插画为本站绘制"',':item.id===\'plddt\'?" · 真实 p53 Cα 坐标投影，按模型 pLDDT 着色":" · 主题图解由本站绘制"');fs.writeFileSync(p,s);
+p='src/refinement.css';fs.appendFileSync(p,`\n.workspace.hide-library.hide-inspector .viewer-panel{height:calc(100svh - 280px);min-height:400px}.missing-preview{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#9bb9ba;font-size:15px;gap:15px;flex-direction:column}.missing-preview span{font-size:11px;color:#7e9c9d}.structure-entry-top,.structure-entry-bottom{z-index:2}.opening-scroll .opening-bottom button:hover{color:#e4f5eb}.news-curated>.editorial-item:first-child .editorial-row h3{font-size:28px!important}html[data-motion=reduced] .opening-scroll .opening-copy,html[data-motion=reduced] .opening-scroll .opening-copy>*{opacity:1!important;transform:none!important}\n`);
+p='public/art/learning/plddt.svg';s=fs.readFileSync(p,'utf8');s=s.replace('</g></svg>',`<g font-size="12" font-family="Consolas" transform="translate(290 420)"><text fill="#ed9260" x="0">&lt;50</text><text fill="#f3d35a" x="115">50–70</text><text fill="#6ad7ec" x="250">70–90</text><text fill="#4285f4" x="395">&gt;90</text></g></g></svg>`);fs.writeFileSync(p,s);

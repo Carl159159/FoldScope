@@ -1,0 +1,24 @@
+{
+  "version": 3,
+  "count": 3555,
+  "upstreamTotal": 20429,
+  "fetchedAt": "2026-11-09T09:24:00.570Z",
+  "query": "(organism_id:9606) AND (reviewed:true)",
+  "source": "https://rest.uniprot.org/uniprotkb/search",
+  "license": "UniProt CC BY 4.0",
+  "counts": {
+    "signal": 285,
+    "immune": 252,
+    "oxygen": 6,
+    "cancer": 33,
+    "metabolism": 1172,
+    "structure": 74,
+    "transport": 99,
+    "neural": 47,
+    "genetic": 1258,
+    "other": 329
+  },
+  "bytes": 11320925,
+  "majorCount": 195,
+  "editorialGuideCount": 36
+}

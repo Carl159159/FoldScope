@@ -1,0 +1,1131 @@
+[
+  {
+    "gene": "INS",
+    "title": "胰岛素",
+    "subtitle": "餐后血糖的协调信号",
+    "summary": "胰岛 β 细胞释放胰岛素后，它会与细胞表面的胰岛素受体结合，启动一连串信号，帮助协调葡萄糖的利用和储存。",
+    "story": "基因编码的是胰岛素前体；前体经历加工才形成由两条链组成的成熟激素。观察前体模型时，不能把整条序列都当作最终活性激素。",
+    "wiki": "Insulin",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "MB",
+    "title": "肌红蛋白",
+    "subtitle": "肌肉中的氧气储存伙伴",
+    "summary": "肌红蛋白像肌肉细胞内的小型氧气储备站。它通过血红素结合氧，有助于肌肉利用氧气。",
+    "story": "它主要在肌肉内工作，而血红蛋白主要负责血液中的运输。AlphaFold 单体通常没有显示负责结合氧的血红素。",
+    "wiki": "Myoglobin",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HBA1",
+    "title": "血红蛋白 α 链",
+    "subtitle": "红细胞的氧气运输组件",
+    "summary": "血红蛋白由不同的亚基共同组成。α 链与 β 链配合，形成能在肺部装载氧、在组织释放氧的分子系统。",
+    "story": "单条 α 链的模型只能展示其中一个组件；要理解完整的协同作用，还需要观察多亚基结构及血红素。",
+    "wiki": "Hemoglobin",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HBB",
+    "title": "血红蛋白 β 链",
+    "subtitle": "血红蛋白中的协作亚基",
+    "summary": "β 链与 α 链共同组成成人血液中主要的血红蛋白。多个亚基之间的相互作用，使氧的装载和释放具有协作性。",
+    "story": "镰状细胞病等研究涉及 β 链的特定变异，变异的影响需要结合遗传与实验资料理解。",
+    "wiki": "Hemoglobin subunit beta",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TP53",
+    "title": "肿瘤抑制蛋白 p53",
+    "subtitle": "细胞损伤后的调控枢纽",
+    "summary": "p53 能在细胞面临压力时调控一组基因，参与细胞周期、DNA 损伤响应和细胞命运的决定。它通过识别 DNA 上的特定区域发挥转录调控作用。",
+    "story": "p53 的中间区域与 DNA 结合有关，末端常表现出较高柔性。低置信度片段不等于没有生物学作用。",
+    "wiki": "P53",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SRC",
+    "title": "SRC 激酶",
+    "subtitle": "把细胞信号传向下游",
+    "summary": "SRC 是一种非受体酪氨酸激酶。它通过给目标蛋白添加磷酸基团，参与黏附、生长等信号的传递。",
+    "story": "SH3、SH2 和激酶结构域分别提供不同的结合或催化能力。它的模块化结构很适合用来学习结构域如何合作。",
+    "wiki": "Src (gene)",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ALB",
+    "title": "血清白蛋白",
+    "subtitle": "血浆中的运输与稳态伙伴",
+    "summary": "白蛋白是血浆中的重要蛋白质，能结合并运输多种小分子，也参与维持血浆胶体渗透压。",
+    "story": "白蛋白的多个结合口袋可容纳不同分子。结构模型中的空口袋，不代表它在体内始终处于未结合状态。",
+    "wiki": "Albumin",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ACE2",
+    "title": "血管紧张素转化酶 2",
+    "subtitle": "肽信号调节中的膜蛋白",
+    "summary": "ACE2 能切割特定肽类底物，参与肾素—血管紧张素系统的调节。它同时也是某些冠状病毒利用的细胞进入受体。",
+    "story": "酶功能与病毒结合涉及不同的分子相互作用；一个单体模型不能直接反映感染过程。",
+    "wiki": "Angiotensin-converting enzyme 2",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IGHG1",
+    "title": "免疫球蛋白 G1 恒定区",
+    "subtitle": "抗体与免疫系统的连接部分",
+    "summary": "抗体既要识别目标，也要把识别结果传给免疫系统。IgG1 的重链恒定区参与与免疫受体、补体等伙伴的相互作用。",
+    "story": "这个条目不是一整只完整抗体；抗体还包括可变区、轻链与多条链之间的装配。",
+    "wiki": "Immunoglobulin G",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "COL1A1",
+    "title": "Ⅰ 型胶原蛋白 α1 链",
+    "subtitle": "结缔组织的纤维组件",
+    "summary": "Ⅰ 型胶原蛋白是骨、皮肤、肌腱等组织的重要细胞外基质成分。α1 链需要与其他链一起装配和加工。",
+    "story": "胶原蛋白常以多链螺旋及更高层次纤维发挥作用，单体预测不能替代完整的纤维结构。",
+    "wiki": "Collagen, type I, alpha 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "EGFR",
+    "title": "表皮生长因子受体",
+    "subtitle": "细胞表面的生长信号接收器",
+    "summary": "EGFR 的细胞外部分可以结合配体，细胞内部分具有酪氨酸激酶活性。配体结合与受体间的相互作用共同调节下游信号。",
+    "story": "它与多种肿瘤研究及靶向药物机制有关，但结构模型不用于判断个人是否适合某种治疗。",
+    "wiki": "Epidermal growth factor receptor",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CFTR",
+    "title": "囊性纤维化跨膜传导调节蛋白",
+    "subtitle": "上皮细胞膜上的离子通道",
+    "summary": "CFTR 是参与氯离子等阴离子运输的膜蛋白。它的工作会影响上皮表面液体和盐分的平衡。",
+    "story": "CFTR 的许多状态与 ATP 结合和调控有关；静态结构只记录或预测其中一个构象。",
+    "wiki": "Cystic fibrosis transmembrane conductance regulator",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "APOE",
+    "title": "载脂蛋白 E",
+    "subtitle": "脂质运输中的识别伙伴",
+    "summary": "APOE 参与脂蛋白颗粒的运输和受体识别，帮助身体在不同组织之间分配脂质。",
+    "story": "常见 APOE 类型与某些疾病风险研究相关；风险关联不等于个体必然患病。",
+    "wiki": "Apolipoprotein E",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ACTB",
+    "title": "β 肌动蛋白",
+    "subtitle": "细胞骨架的可组装组件",
+    "summary": "β 肌动蛋白能与许多同类分子组装成纤维，参与细胞形态、运动和细胞内组织。",
+    "story": "单体就像纤维中的一块积木。要理解其力学作用，需要把它放回聚合体及结合伙伴的环境中。",
+    "wiki": "Beta-actin",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "GCG",
+    "title": "胰高血糖素前体",
+    "subtitle": "多种肽信号的共同起点",
+    "summary": "这个前体蛋白可在不同组织中加工为不同的活性肽，包括参与血糖调节的胰高血糖素及其他肠道信号。",
+    "story": "一个基因的翻译产物，可以通过不同加工路径产生多个作用不同的小分子信号。",
+    "wiki": "Glucagon",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "LEP",
+    "title": "瘦素",
+    "subtitle": "能量储备与神经调节之间的信号",
+    "summary": "瘦素主要由脂肪细胞产生，向中枢传递与能量储备相关的信息，并参与食欲和能量平衡的调节。",
+    "story": "它的作用依赖受体与下游通路，不能简单理解为含量越多就越容易减重。",
+    "wiki": "Leptin",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "FTH1",
+    "title": "铁蛋白重链",
+    "subtitle": "安全储存铁的分子组件",
+    "summary": "铁蛋白重链与其他亚基形成壳状复合体，参与把铁储存在相对安全、可利用的形式中。",
+    "story": "完整铁蛋白由多个亚基组装，单个亚基不能代表整个储铁笼。",
+    "wiki": "Ferritin heavy chain",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TF",
+    "title": "转铁蛋白",
+    "subtitle": "血液中的铁运输伙伴",
+    "summary": "转铁蛋白可以结合铁，并通过与受体相互作用把铁带到需要的细胞。",
+    "story": "铁的结合状态会改变局部构象；没有显示铁离子的预测模型只提供蛋白部分的信息。",
+    "wiki": "Transferrin",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "LCT",
+    "title": "乳糖酶",
+    "subtitle": "帮助分解乳糖的消化酶",
+    "summary": "乳糖酶在小肠表面参与把乳糖分解为较小的糖，帮助后续吸收。",
+    "story": "乳糖耐受性涉及酶表达随年龄和遗传背景的变化，并不是只由蛋白结构一个因素决定。",
+    "wiki": "Lactase",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "AMY1A",
+    "title": "唾液 α 淀粉酶",
+    "subtitle": "消化从口腔开始的一个角色",
+    "summary": "唾液淀粉酶能切割淀粉中的部分糖苷键，开始将较长的糖链分解成更短的片段。",
+    "story": "淀粉的消化需要多种酶逐步协作，单个酶并不会把所有食物直接变成葡萄糖。",
+    "wiki": "Salivary alpha-amylase",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CAT",
+    "title": "过氧化氢酶",
+    "subtitle": "分解过氧化氢的酶",
+    "summary": "过氧化氢酶能促进过氧化氢转化为水和氧，参与细胞应对氧化压力的过程。",
+    "story": "酶的活性还依赖血红素等因素，三维折叠只是理解反应的一个层面。",
+    "wiki": "Catalase",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SOD1",
+    "title": "超氧化物歧化酶 1",
+    "subtitle": "处理活性氧的酶",
+    "summary": "SOD1 参与将超氧阴离子转化为其他分子，是细胞氧化还原防护网络中的一个成员。",
+    "story": "它与金属离子和多亚基组装有关，不能仅凭单体置信度推断酶活性。",
+    "wiki": "Superoxide dismutase 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "LYZ",
+    "title": "溶菌酶",
+    "subtitle": "切开细菌细胞壁的防御酶",
+    "summary": "溶菌酶能够水解细菌细胞壁肽聚糖中的特定化学键，是先天防御的一部分。",
+    "story": "鸡蛋清溶菌酶常用于结构生物学教学；本站这个 accession 对应的是人类蛋白质。",
+    "wiki": "Lysozyme",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "AQP1",
+    "title": "水通道蛋白 1",
+    "subtitle": "细胞膜上的水分子通路",
+    "summary": "AQP1 为水分子通过细胞膜提供通道，帮助多种组织快速交换水。",
+    "story": "通道的选择性来自狭窄孔道和局部化学环境。完整的膜环境并不包含在孤立模型中。",
+    "wiki": "Aquaporin 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "RHO",
+    "title": "视紫红质",
+    "subtitle": "感受弱光的膜受体",
+    "summary": "视紫红质与视黄醛共同参与视觉的起始过程。光引起配体变化后，会触发受体构象变化和下游信号。",
+    "story": "一个静态模型不会演示吸收光子后的完整过程，配体也是理解其功能的重要部分。",
+    "wiki": "Rhodopsin",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IL6",
+    "title": "白细胞介素 6",
+    "subtitle": "细胞之间的免疫通信信号",
+    "summary": "IL-6 是一种细胞因子，可与受体系统相互作用，参与免疫、炎症和其他生理调节。",
+    "story": "细胞因子的效果取决于产生的位置、时间、受体表达和其他信号，不能只用单一标签概括。",
+    "wiki": "Interleukin 6",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TNF",
+    "title": "肿瘤坏死因子",
+    "subtitle": "免疫信号网络的成员",
+    "summary": "TNF 能与受体相互作用，参与炎症反应及细胞命运的调节。它在不同环境下可能产生不同结果。",
+    "story": "其功能涉及多亚基和受体组装，名称并不意味着它只在肿瘤中发挥作用。",
+    "wiki": "Tumor necrosis factor",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HSPA1A",
+    "title": "热休克蛋白 HSP70",
+    "subtitle": "协助其他蛋白质折叠的分子伴侣",
+    "summary": "HSP70 家族通过 ATP 相关的工作循环与其他蛋白质相互作用，帮助它们折叠或应对压力。",
+    "story": "分子伴侣像协作工具，作用依赖不同构象以及辅伴侣，不是简单的固定支架。",
+    "wiki": "Hsp70",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "MAPK1",
+    "title": "丝裂原活化蛋白激酶 ERK2",
+    "subtitle": "细胞信号通路中的接力酶",
+    "summary": "ERK2 是 MAPK 信号通路中的一个激酶，可将上游信号转化为对下游目标的调控。",
+    "story": "磷酸化状态、结合伙伴与所在细胞环境共同决定工作状态，单独的折叠无法给出全部答案。",
+    "wiki": "MAPK1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TTR",
+    "title": "转甲状腺素蛋白",
+    "subtitle": "血液和脑脊液中的运输蛋白",
+    "summary": "转甲状腺素蛋白参与甲状腺素和视黄醇结合蛋白的运输。其正常功能涉及多亚基组装。",
+    "story": "它也是蛋白质错误折叠与淀粉样沉积研究中的常见对象，稳定性与组装状态值得结合来源阅读。",
+    "wiki": "Transthyretin",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "FGA",
+    "title": "纤维蛋白原 α 链",
+    "subtitle": "凝血材料中的组成链",
+    "summary": "纤维蛋白原在凝血过程中转变成纤维蛋白，形成血凝块网络的重要部分。α 链是这一多链蛋白的一部分。",
+    "story": "完整凝血过程涉及多个酶、因子和血小板，单个蛋白模型并不能反映凝血是否正常。",
+    "wiki": "Fibrinogen alpha chain",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "GH1",
+    "title": "生长激素",
+    "subtitle": "协调生长和代谢的激素信号",
+    "summary": "生长激素由垂体分泌，通过特定受体调节多种生长和代谢过程，其中也涉及其他内分泌信号。",
+    "story": "激素的生理效果受分泌节律、受体和反馈网络影响，不能仅凭结构判断体内水平。",
+    "wiki": "Growth hormone",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "EPO",
+    "title": "促红细胞生成素",
+    "subtitle": "红细胞生成过程中的信号",
+    "summary": "EPO 与其受体相互作用，参与调节红细胞生成，帮助身体适应氧供应需求的变化。",
+    "story": "糖基化和受体结合都是理解功能的重要方面，单体模型不包括所有生物学修饰。",
+    "wiki": "Erythropoietin",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CALM1",
+    "title": "钙调蛋白",
+    "subtitle": "读取钙信号的分子开关",
+    "summary": "钙调蛋白通过结合钙离子改变构象，再与多种目标蛋白相互作用，把钙信号转为细胞响应。",
+    "story": "结合钙离子前后及不同伙伴存在时，它的形状可能不同。",
+    "wiki": "Calmodulin",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SNCA",
+    "title": "α 突触核蛋白",
+    "subtitle": "神经末端与蛋白聚集研究的线索",
+    "summary": "α 突触核蛋白与神经末端、膜相互作用及蛋白聚集研究有关，天然状态具有很大的构象灵活性。",
+    "story": "高度柔性的蛋白不适合只用一张稳定折叠图概括；低置信度片段需要结合实验背景理解。",
+    "wiki": "Alpha-synuclein",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "APP",
+    "title": "淀粉样前体蛋白",
+    "subtitle": "可被加工成多种片段的膜蛋白",
+    "summary": "APP 位于膜上，可被不同酶加工为多种产物，其中某些片段与神经退行性疾病研究有关。",
+    "story": "前体、加工片段与聚集体是不同对象；页面中的完整序列模型不能混同于疾病相关聚集结构。",
+    "wiki": "Amyloid precursor protein",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "BRCA1",
+    "title": "乳腺癌易感蛋白 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "BRCA2",
+    "title": "乳腺癌易感蛋白 2",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ERBB2",
+    "title": "受体酪氨酸激酶 HER2",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "KRAS",
+    "title": "KRAS 小 G 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HRAS",
+    "title": "HRAS 小 G 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "NRAS",
+    "title": "NRAS 小 G 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PTEN",
+    "title": "PTEN 磷酸酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "RB1",
+    "title": "视网膜母细胞瘤蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "BCL2",
+    "title": "BCL-2 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "BAX",
+    "title": "BAX 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CASP3",
+    "title": "半胱天冬酶 3",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CASP9",
+    "title": "半胱天冬酶 9",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "AKT1",
+    "title": "AKT1 激酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "MTOR",
+    "title": "mTOR 激酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "VEGFA",
+    "title": "血管内皮生长因子 A",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ESR1",
+    "title": "雌激素受体 α",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "AR",
+    "title": "雄激素受体",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "VDR",
+    "title": "维生素 D 受体",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PPARG",
+    "title": "过氧化物酶体增殖物激活受体 γ",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "INSR",
+    "title": "胰岛素受体",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IGF1",
+    "title": "胰岛素样生长因子 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IGF1R",
+    "title": "胰岛素样生长因子受体",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ADIPOQ",
+    "title": "脂联素",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "POMC",
+    "title": "阿黑皮素原",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "AGT",
+    "title": "血管紧张素原",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "REN",
+    "title": "肾素",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ACE",
+    "title": "血管紧张素转化酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "F2",
+    "title": "凝血酶原",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "F7",
+    "title": "凝血因子 VII",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "F9",
+    "title": "凝血因子 IX",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "F10",
+    "title": "凝血因子 X",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "F11",
+    "title": "凝血因子 XI",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SERPINA1",
+    "title": "α1 抗胰蛋白酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SERPINC1",
+    "title": "抗凝血酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PLG",
+    "title": "纤溶酶原",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "APOA1",
+    "title": "载脂蛋白 A-I",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "APOB",
+    "title": "载脂蛋白 B",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "LDLR",
+    "title": "低密度脂蛋白受体",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PCSK9",
+    "title": "前蛋白转化酶 PCSK9",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CYP3A4",
+    "title": "细胞色素 P450 3A4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CYP2D6",
+    "title": "细胞色素 P450 2D6",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ADH1B",
+    "title": "乙醇脱氢酶 1B",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ALDH2",
+    "title": "乙醛脱氢酶 2",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "G6PD",
+    "title": "葡萄糖-6-磷酸脱氢酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PKM",
+    "title": "丙酮酸激酶 M",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "LDHA",
+    "title": "乳酸脱氢酶 A",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "GAPDH",
+    "title": "甘油醛-3-磷酸脱氢酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ENO1",
+    "title": "α 烯醇化酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HK1",
+    "title": "己糖激酶 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HK2",
+    "title": "己糖激酶 2",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PGK1",
+    "title": "磷酸甘油酸激酶 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PGAM1",
+    "title": "磷酸甘油酸变位酶 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TPI1",
+    "title": "磷酸丙糖异构酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "MDH2",
+    "title": "线粒体苹果酸脱氢酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CS",
+    "title": "柠檬酸合酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IDH1",
+    "title": "异柠檬酸脱氢酶 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "FABP4",
+    "title": "脂肪酸结合蛋白 4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "RBP4",
+    "title": "视黄醇结合蛋白 4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CRP",
+    "title": "C 反应蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "C3",
+    "title": "补体 C3",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "C5",
+    "title": "补体 C5",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IL1B",
+    "title": "白细胞介素 1β",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IL2",
+    "title": "白细胞介素 2",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IL10",
+    "title": "白细胞介素 10",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IFNG",
+    "title": "干扰素 γ",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IFNB1",
+    "title": "干扰素 β",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CD4",
+    "title": "CD4 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CD8A",
+    "title": "CD8 α 链",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CD19",
+    "title": "CD19 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CD20",
+    "title": "CD20 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PDCD1",
+    "title": "程序性细胞死亡蛋白 PD-1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CD274",
+    "title": "PD-L1 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CTLA4",
+    "title": "细胞毒性 T 淋巴细胞抗原 4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TLR4",
+    "title": "Toll 样受体 4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CD14",
+    "title": "CD14 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "B2M",
+    "title": "β2 微球蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HLA-A",
+    "title": "HLA-A 抗原",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IL4",
+    "title": "白细胞介素 4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IL17A",
+    "title": "白细胞介素 17A",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IL18",
+    "title": "白细胞介素 18",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "IL33",
+    "title": "白细胞介素 33",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CCL2",
+    "title": "趋化因子 CCL2",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CXCL8",
+    "title": "趋化因子 CXCL8",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CXCL12",
+    "title": "趋化因子 CXCL12",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CXCR4",
+    "title": "趋化因子受体 CXCR4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "S100B",
+    "title": "钙结合蛋白 S100B",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "GFAP",
+    "title": "胶质纤维酸性蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "MAPT",
+    "title": "Tau 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "BDNF",
+    "title": "脑源性神经营养因子",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "NGF",
+    "title": "神经生长因子",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ACHE",
+    "title": "乙酰胆碱酯酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "DRD2",
+    "title": "多巴胺 D2 受体",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HTR2A",
+    "title": "5-羟色胺 2A 受体",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "OPRM1",
+    "title": "μ 阿片受体",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "GRIN1",
+    "title": "NMDA 受体亚基 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "GABRA1",
+    "title": "GABA 受体 α1 亚基",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PRNP",
+    "title": "朊蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HTT",
+    "title": "亨廷顿蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SLC6A4",
+    "title": "5-羟色胺转运蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TUBB",
+    "title": "β 微管蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TUBA1A",
+    "title": "α 微管蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "VIM",
+    "title": "波形蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "DES",
+    "title": "结蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "MYH7",
+    "title": "β 心肌肌球蛋白重链",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TNNI3",
+    "title": "心肌肌钙蛋白 I",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TNNT2",
+    "title": "心肌肌钙蛋白 T",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TPM1",
+    "title": "原肌球蛋白 α1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "KRT14",
+    "title": "角蛋白 14",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "KRT18",
+    "title": "角蛋白 18",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ELN",
+    "title": "弹性蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "FN1",
+    "title": "纤连蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SPP1",
+    "title": "骨桥蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SPARC",
+    "title": "骨连接蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ANXA5",
+    "title": "膜联蛋白 A5",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "UBB",
+    "title": "泛素 B",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "UBC",
+    "title": "泛素 C",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PSMA1",
+    "title": "蛋白酶体 α1 亚基",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PSMB5",
+    "title": "蛋白酶体 β5 亚基",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PPIA",
+    "title": "亲环素 A",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HSP90AA1",
+    "title": "热休克蛋白 HSP90",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "DNAJB1",
+    "title": "分子伴侣 DNAJB1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HSPD1",
+    "title": "热休克蛋白 HSP60",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TXN",
+    "title": "硫氧还蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "GPX1",
+    "title": "谷胱甘肽过氧化物酶 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PRDX1",
+    "title": "过氧化还原蛋白 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "GSTP1",
+    "title": "谷胱甘肽 S 转移酶 P",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "FTL",
+    "title": "铁蛋白轻链",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SLC2A1",
+    "title": "葡萄糖转运蛋白 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SLC2A4",
+    "title": "葡萄糖转运蛋白 4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ATP1A1",
+    "title": "钠钾 ATP 酶 α1 亚基",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "ATP5F1A",
+    "title": "ATP 合酶 α 亚基",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CYCS",
+    "title": "细胞色素 c",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "COX4I1",
+    "title": "细胞色素 c 氧化酶亚基 4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SDHB",
+    "title": "琥珀酸脱氢酶铁硫亚基",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "NDUFS1",
+    "title": "NADH 脱氢酶铁硫蛋白 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "UBA1",
+    "title": "泛素激活酶 E1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "MDM2",
+    "title": "MDM2 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CDK2",
+    "title": "细胞周期蛋白依赖性激酶 2",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CDK4",
+    "title": "细胞周期蛋白依赖性激酶 4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CCND1",
+    "title": "细胞周期蛋白 D1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CDKN1A",
+    "title": "p21 蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PCNA",
+    "title": "增殖细胞核抗原",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "PARP1",
+    "title": "聚 ADP 核糖聚合酶 1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "XRCC1",
+    "title": "DNA 修复蛋白 XRCC1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "OGG1",
+    "title": "8-氧鸟嘌呤 DNA 糖基化酶",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HMGB1",
+    "title": "高迁移率族蛋白 B1",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "H2AX",
+    "title": "组蛋白 H2A.X",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "HIST1H4A",
+    "title": "组蛋白 H4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "NPM1",
+    "title": "核仁磷酸蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "NCL",
+    "title": "核仁素",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "TBP",
+    "title": "TATA 结合蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "FOXP3",
+    "title": "转录因子 FOXP3",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "STAT3",
+    "title": "信号转导及转录激活因子 3",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "JUN",
+    "title": "转录因子 JUN",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "FOS",
+    "title": "转录因子 FOS",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "RELA",
+    "title": "NF-κB p65 亚基",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "NFKB1",
+    "title": "NF-κB p105 亚基",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SMAD4",
+    "title": "信号转导蛋白 SMAD4",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "SMAD3",
+    "title": "信号转导蛋白 SMAD3",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "CTNNB1",
+    "title": "β 连环蛋白",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "gene": "GSK3B",
+    "title": "糖原合酶激酶 3β",
+    "editedAt": "2026-11-09"
+  }
+]

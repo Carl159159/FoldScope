@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-11-09T09:25:30.905Z",
+  "verified": 100,
+  "failures": [
+    {
+      "id": "P07203",
+      "gene": "GPX1",
+      "error": "HTTP 404"
+    }
+  ]
+}

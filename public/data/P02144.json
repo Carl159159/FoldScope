@@ -1,0 +1,1278 @@
+{
+  "id": "P02144",
+  "gene": "MB",
+  "title": "肌红蛋白",
+  "category": "氧气储存",
+  "description": "紧凑的球状折叠，构成肌肉中的氧气储存单元。",
+  "sequence": "MGLSDGEWQLVLNVWGKVEADIPGHGQEVLIRLFKGHPETLEKFDKFKHLKSEDEMKASEDLKKHGATVLTALGGILKKKGHHEAEIKPLAQSHATKHKIPVKYLEFISECIIQVLQSKHPGDFGADAQGAMNKALELFRKDMASNYKELGFQG",
+  "residues": [
+    {
+      "index": 1,
+      "aa3": "MET",
+      "confidence": 65.38,
+      "x": 12.339,
+      "y": -8.213,
+      "z": -10.063
+    },
+    {
+      "index": 2,
+      "aa3": "GLY",
+      "confidence": 85,
+      "x": 9.092,
+      "y": -8.554,
+      "z": -12.036
+    },
+    {
+      "index": 3,
+      "aa3": "LEU",
+      "confidence": 97.56,
+      "x": 5.795,
+      "y": -10.176,
+      "z": -11.046
+    },
+    {
+      "index": 4,
+      "aa3": "SER",
+      "confidence": 97.88,
+      "x": 4.215,
+      "y": -12.873,
+      "z": -13.226
+    },
+    {
+      "index": 5,
+      "aa3": "ASP",
+      "confidence": 97.69,
+      "x": 0.714,
+      "y": -12.342,
+      "z": -14.693
+    },
+    {
+      "index": 6,
+      "aa3": "GLY",
+      "confidence": 98.25,
+      "x": -0.619,
+      "y": -14.829,
+      "z": -12.072
+    },
+    {
+      "index": 7,
+      "aa3": "GLU",
+      "confidence": 98.62,
+      "x": 0.903,
+      "y": -12.76,
+      "z": -9.216
+    },
+    {
+      "index": 8,
+      "aa3": "TRP",
+      "confidence": 98.56,
+      "x": -0.568,
+      "y": -9.56,
+      "z": -10.747
+    },
+    {
+      "index": 9,
+      "aa3": "GLN",
+      "confidence": 98.56,
+      "x": -3.976,
+      "y": -11.304,
+      "z": -10.936
+    },
+    {
+      "index": 10,
+      "aa3": "LEU",
+      "confidence": 98.56,
+      "x": -3.785,
+      "y": -12.138,
+      "z": -7.178
+    },
+    {
+      "index": 11,
+      "aa3": "VAL",
+      "confidence": 98.75,
+      "x": -2.762,
+      "y": -8.498,
+      "z": -6.413
+    },
+    {
+      "index": 12,
+      "aa3": "LEU",
+      "confidence": 98.69,
+      "x": -5.599,
+      "y": -7.017,
+      "z": -8.522
+    },
+    {
+      "index": 13,
+      "aa3": "ASN",
+      "confidence": 98.31,
+      "x": -8.233,
+      "y": -9.494,
+      "z": -7.187
+    },
+    {
+      "index": 14,
+      "aa3": "VAL",
+      "confidence": 98.5,
+      "x": -7.69,
+      "y": -8.378,
+      "z": -3.552
+    },
+    {
+      "index": 15,
+      "aa3": "TRP",
+      "confidence": 98.56,
+      "x": -7.267,
+      "y": -4.746,
+      "z": -4.706
+    },
+    {
+      "index": 16,
+      "aa3": "GLY",
+      "confidence": 98.38,
+      "x": -10.802,
+      "y": -4.914,
+      "z": -6.228
+    },
+    {
+      "index": 17,
+      "aa3": "LYS",
+      "confidence": 98.12,
+      "x": -12.052,
+      "y": -5.528,
+      "z": -2.611
+    },
+    {
+      "index": 18,
+      "aa3": "VAL",
+      "confidence": 98.5,
+      "x": -10.146,
+      "y": -2.402,
+      "z": -1.446
+    },
+    {
+      "index": 19,
+      "aa3": "GLU",
+      "confidence": 98.19,
+      "x": -11.826,
+      "y": -0.424,
+      "z": -4.288
+    },
+    {
+      "index": 20,
+      "aa3": "ALA",
+      "confidence": 97.81,
+      "x": -15.297,
+      "y": -1.246,
+      "z": -2.844
+    },
+    {
+      "index": 21,
+      "aa3": "ASP",
+      "confidence": 98.12,
+      "x": -14.374,
+      "y": 0.874,
+      "z": 0.275
+    },
+    {
+      "index": 22,
+      "aa3": "ILE",
+      "confidence": 98.5,
+      "x": -11.216,
+      "y": 2.93,
+      "z": -0.507
+    },
+    {
+      "index": 23,
+      "aa3": "PRO",
+      "confidence": 98.31,
+      "x": -11.966,
+      "y": 5.511,
+      "z": 2.279
+    },
+    {
+      "index": 24,
+      "aa3": "GLY",
+      "confidence": 98.06,
+      "x": -12.414,
+      "y": 2.855,
+      "z": 5.03
+    },
+    {
+      "index": 25,
+      "aa3": "HIS",
+      "confidence": 98.75,
+      "x": -9.253,
+      "y": 0.945,
+      "z": 3.968
+    },
+    {
+      "index": 26,
+      "aa3": "GLY",
+      "confidence": 98.69,
+      "x": -7.249,
+      "y": 4.188,
+      "z": 3.591
+    },
+    {
+      "index": 27,
+      "aa3": "GLN",
+      "confidence": 98.5,
+      "x": -8.223,
+      "y": 5.433,
+      "z": 7.07
+    },
+    {
+      "index": 28,
+      "aa3": "GLU",
+      "confidence": 98.56,
+      "x": -7.42,
+      "y": 2.034,
+      "z": 8.694
+    },
+    {
+      "index": 29,
+      "aa3": "VAL",
+      "confidence": 98.81,
+      "x": -3.981,
+      "y": 1.861,
+      "z": 6.934
+    },
+    {
+      "index": 30,
+      "aa3": "LEU",
+      "confidence": 98.75,
+      "x": -3.025,
+      "y": 5.385,
+      "z": 8.133
+    },
+    {
+      "index": 31,
+      "aa3": "ILE",
+      "confidence": 98.56,
+      "x": -4.295,
+      "y": 4.724,
+      "z": 11.707
+    },
+    {
+      "index": 32,
+      "aa3": "ARG",
+      "confidence": 98.44,
+      "x": -2.158,
+      "y": 1.528,
+      "z": 11.853
+    },
+    {
+      "index": 33,
+      "aa3": "LEU",
+      "confidence": 98.62,
+      "x": 0.839,
+      "y": 3.425,
+      "z": 10.426
+    },
+    {
+      "index": 34,
+      "aa3": "PHE",
+      "confidence": 98.25,
+      "x": 0.577,
+      "y": 6.223,
+      "z": 13.043
+    },
+    {
+      "index": 35,
+      "aa3": "LYS",
+      "confidence": 97.5,
+      "x": 0.019,
+      "y": 3.749,
+      "z": 15.932
+    },
+    {
+      "index": 36,
+      "aa3": "GLY",
+      "confidence": 97.25,
+      "x": 2.859,
+      "y": 1.388,
+      "z": 14.883
+    },
+    {
+      "index": 37,
+      "aa3": "HIS",
+      "confidence": 97.69,
+      "x": 5.261,
+      "y": 4.185,
+      "z": 13.814
+    },
+    {
+      "index": 38,
+      "aa3": "PRO",
+      "confidence": 96.75,
+      "x": 4.344,
+      "y": 7.524,
+      "z": 15.565
+    },
+    {
+      "index": 39,
+      "aa3": "GLU",
+      "confidence": 97.12,
+      "x": 7.419,
+      "y": 9.188,
+      "z": 13.927
+    },
+    {
+      "index": 40,
+      "aa3": "THR",
+      "confidence": 97.94,
+      "x": 5.509,
+      "y": 8.95,
+      "z": 10.592
+    },
+    {
+      "index": 41,
+      "aa3": "LEU",
+      "confidence": 97.56,
+      "x": 2.658,
+      "y": 11.137,
+      "z": 11.992
+    },
+    {
+      "index": 42,
+      "aa3": "GLU",
+      "confidence": 96.56,
+      "x": 5.166,
+      "y": 14.021,
+      "z": 12.525
+    },
+    {
+      "index": 43,
+      "aa3": "LYS",
+      "confidence": 96.88,
+      "x": 5.499,
+      "y": 14.203,
+      "z": 8.672
+    },
+    {
+      "index": 44,
+      "aa3": "PHE",
+      "confidence": 96.94,
+      "x": 1.828,
+      "y": 15.308,
+      "z": 8.466
+    },
+    {
+      "index": 45,
+      "aa3": "ASP",
+      "confidence": 96.38,
+      "x": 1.376,
+      "y": 18.911,
+      "z": 9.728
+    },
+    {
+      "index": 46,
+      "aa3": "LYS",
+      "confidence": 96.69,
+      "x": -2.384,
+      "y": 18.438,
+      "z": 9.087
+    },
+    {
+      "index": 47,
+      "aa3": "PHE",
+      "confidence": 97.69,
+      "x": -2.578,
+      "y": 15.323,
+      "z": 11.358
+    },
+    {
+      "index": 48,
+      "aa3": "LYS",
+      "confidence": 95.69,
+      "x": 0.213,
+      "y": 15.683,
+      "z": 14.044
+    },
+    {
+      "index": 49,
+      "aa3": "HIS",
+      "confidence": 96.5,
+      "x": -2.388,
+      "y": 17.133,
+      "z": 16.459
+    },
+    {
+      "index": 50,
+      "aa3": "LEU",
+      "confidence": 96.75,
+      "x": -4.34,
+      "y": 13.788,
+      "z": 16.485
+    },
+    {
+      "index": 51,
+      "aa3": "LYS",
+      "confidence": 91.06,
+      "x": -3.265,
+      "y": 12.074,
+      "z": 19.774
+    },
+    {
+      "index": 52,
+      "aa3": "SER",
+      "confidence": 95.44,
+      "x": -5.712,
+      "y": 9.124,
+      "z": 19.952
+    },
+    {
+      "index": 53,
+      "aa3": "GLU",
+      "confidence": 96.56,
+      "x": -7.063,
+      "y": 6.408,
+      "z": 17.64
+    },
+    {
+      "index": 54,
+      "aa3": "ASP",
+      "confidence": 97.69,
+      "x": -10.621,
+      "y": 7.737,
+      "z": 18.268
+    },
+    {
+      "index": 55,
+      "aa3": "GLU",
+      "confidence": 98.12,
+      "x": -9.575,
+      "y": 11.235,
+      "z": 17.049
+    },
+    {
+      "index": 56,
+      "aa3": "MET",
+      "confidence": 98.25,
+      "x": -8.013,
+      "y": 9.582,
+      "z": 13.948
+    },
+    {
+      "index": 57,
+      "aa3": "LYS",
+      "confidence": 97.94,
+      "x": -11.273,
+      "y": 7.569,
+      "z": 13.353
+    },
+    {
+      "index": 58,
+      "aa3": "ALA",
+      "confidence": 98.06,
+      "x": -13.343,
+      "y": 10.777,
+      "z": 13.723
+    },
+    {
+      "index": 59,
+      "aa3": "SER",
+      "confidence": 98.31,
+      "x": -11.039,
+      "y": 12.66,
+      "z": 11.26
+    },
+    {
+      "index": 60,
+      "aa3": "GLU",
+      "confidence": 98.12,
+      "x": -12.858,
+      "y": 13.054,
+      "z": 7.908
+    },
+    {
+      "index": 61,
+      "aa3": "ASP",
+      "confidence": 98.31,
+      "x": -9.661,
+      "y": 14.725,
+      "z": 6.631
+    },
+    {
+      "index": 62,
+      "aa3": "LEU",
+      "confidence": 98.31,
+      "x": -7.553,
+      "y": 11.65,
+      "z": 7.523
+    },
+    {
+      "index": 63,
+      "aa3": "LYS",
+      "confidence": 98.56,
+      "x": -10.165,
+      "y": 9.437,
+      "z": 5.774
+    },
+    {
+      "index": 64,
+      "aa3": "LYS",
+      "confidence": 98.69,
+      "x": -10.016,
+      "y": 11.682,
+      "z": 2.644
+    },
+    {
+      "index": 65,
+      "aa3": "HIS",
+      "confidence": 98.5,
+      "x": -6.193,
+      "y": 11.56,
+      "z": 2.705
+    },
+    {
+      "index": 66,
+      "aa3": "GLY",
+      "confidence": 98.56,
+      "x": -6.204,
+      "y": 7.733,
+      "z": 3.069
+    },
+    {
+      "index": 67,
+      "aa3": "ALA",
+      "confidence": 98.62,
+      "x": -8.55,
+      "y": 7.594,
+      "z": 0.048
+    },
+    {
+      "index": 68,
+      "aa3": "THR",
+      "confidence": 98.5,
+      "x": -6.07,
+      "y": 9.747,
+      "z": -1.993
+    },
+    {
+      "index": 69,
+      "aa3": "VAL",
+      "confidence": 98.25,
+      "x": -3.101,
+      "y": 7.511,
+      "z": -0.965
+    },
+    {
+      "index": 70,
+      "aa3": "LEU",
+      "confidence": 98.62,
+      "x": -4.859,
+      "y": 4.237,
+      "z": -1.879
+    },
+    {
+      "index": 71,
+      "aa3": "THR",
+      "confidence": 98.62,
+      "x": -6.317,
+      "y": 5.71,
+      "z": -5.129
+    },
+    {
+      "index": 72,
+      "aa3": "ALA",
+      "confidence": 98.38,
+      "x": -2.767,
+      "y": 6.668,
+      "z": -6.244
+    },
+    {
+      "index": 73,
+      "aa3": "LEU",
+      "confidence": 98.5,
+      "x": -1.333,
+      "y": 3.246,
+      "z": -5.227
+    },
+    {
+      "index": 74,
+      "aa3": "GLY",
+      "confidence": 98.44,
+      "x": -4.248,
+      "y": 1.471,
+      "z": -7.009
+    },
+    {
+      "index": 75,
+      "aa3": "GLY",
+      "confidence": 98.38,
+      "x": -3.409,
+      "y": 3.439,
+      "z": -10.188
+    },
+    {
+      "index": 76,
+      "aa3": "ILE",
+      "confidence": 98.5,
+      "x": 0.235,
+      "y": 2.198,
+      "z": -9.912
+    },
+    {
+      "index": 77,
+      "aa3": "LEU",
+      "confidence": 98.44,
+      "x": -0.72,
+      "y": -1.477,
+      "z": -9.208
+    },
+    {
+      "index": 78,
+      "aa3": "LYS",
+      "confidence": 98.44,
+      "x": -3.091,
+      "y": -1.514,
+      "z": -12.252
+    },
+    {
+      "index": 79,
+      "aa3": "LYS",
+      "confidence": 98.19,
+      "x": -0.068,
+      "y": -0.75,
+      "z": -14.54
+    },
+    {
+      "index": 80,
+      "aa3": "LYS",
+      "confidence": 97.81,
+      "x": 1.475,
+      "y": -4.155,
+      "z": -13.597
+    },
+    {
+      "index": 81,
+      "aa3": "GLY",
+      "confidence": 96.62,
+      "x": 5.03,
+      "y": -2.674,
+      "z": -13.365
+    },
+    {
+      "index": 82,
+      "aa3": "HIS",
+      "confidence": 96.88,
+      "x": 4.615,
+      "y": -0.221,
+      "z": -16.324
+    },
+    {
+      "index": 83,
+      "aa3": "HIS",
+      "confidence": 97.31,
+      "x": 4.097,
+      "y": 2.606,
+      "z": -13.737
+    },
+    {
+      "index": 84,
+      "aa3": "GLU",
+      "confidence": 96.38,
+      "x": 7.011,
+      "y": 5.022,
+      "z": -14.459
+    },
+    {
+      "index": 85,
+      "aa3": "ALA",
+      "confidence": 97.31,
+      "x": 4.596,
+      "y": 7.86,
+      "z": -15.412
+    },
+    {
+      "index": 86,
+      "aa3": "GLU",
+      "confidence": 97.62,
+      "x": 2.573,
+      "y": 7.415,
+      "z": -12.163
+    },
+    {
+      "index": 87,
+      "aa3": "ILE",
+      "confidence": 97.06,
+      "x": 5.687,
+      "y": 7.085,
+      "z": -9.906
+    },
+    {
+      "index": 88,
+      "aa3": "LYS",
+      "confidence": 96.75,
+      "x": 7.53,
+      "y": 10.251,
+      "z": -11.183
+    },
+    {
+      "index": 89,
+      "aa3": "PRO",
+      "confidence": 97.25,
+      "x": 5.164,
+      "y": 12.912,
+      "z": -9.627
+    },
+    {
+      "index": 90,
+      "aa3": "LEU",
+      "confidence": 97.56,
+      "x": 4.777,
+      "y": 10.811,
+      "z": -6.433
+    },
+    {
+      "index": 91,
+      "aa3": "ALA",
+      "confidence": 97.69,
+      "x": 8.576,
+      "y": 10.447,
+      "z": -6.05
+    },
+    {
+      "index": 92,
+      "aa3": "GLN",
+      "confidence": 97.69,
+      "x": 9.079,
+      "y": 14.199,
+      "z": -6.779
+    },
+    {
+      "index": 93,
+      "aa3": "SER",
+      "confidence": 97.69,
+      "x": 6.624,
+      "y": 15.296,
+      "z": -4.043
+    },
+    {
+      "index": 94,
+      "aa3": "HIS",
+      "confidence": 98.06,
+      "x": 7.733,
+      "y": 12.718,
+      "z": -1.435
+    },
+    {
+      "index": 95,
+      "aa3": "ALA",
+      "confidence": 97.44,
+      "x": 11.504,
+      "y": 13.399,
+      "z": -1.96
+    },
+    {
+      "index": 96,
+      "aa3": "THR",
+      "confidence": 96.19,
+      "x": 11.559,
+      "y": 17.197,
+      "z": -2.439
+    },
+    {
+      "index": 97,
+      "aa3": "LYS",
+      "confidence": 96.44,
+      "x": 8.543,
+      "y": 18.501,
+      "z": -0.431
+    },
+    {
+      "index": 98,
+      "aa3": "HIS",
+      "confidence": 96.81,
+      "x": 7.548,
+      "y": 15.87,
+      "z": 2.156
+    },
+    {
+      "index": 99,
+      "aa3": "LYS",
+      "confidence": 96.56,
+      "x": 11.076,
+      "y": 14.414,
+      "z": 2.837
+    },
+    {
+      "index": 100,
+      "aa3": "ILE",
+      "confidence": 97.94,
+      "x": 9.617,
+      "y": 10.897,
+      "z": 3.303
+    },
+    {
+      "index": 101,
+      "aa3": "PRO",
+      "confidence": 96.94,
+      "x": 12.434,
+      "y": 8.319,
+      "z": 3.747
+    },
+    {
+      "index": 102,
+      "aa3": "VAL",
+      "confidence": 96.62,
+      "x": 12.222,
+      "y": 4.945,
+      "z": 1.884
+    },
+    {
+      "index": 103,
+      "aa3": "LYS",
+      "confidence": 97.56,
+      "x": 11.97,
+      "y": 3.377,
+      "z": 5.39
+    },
+    {
+      "index": 104,
+      "aa3": "TYR",
+      "confidence": 98.31,
+      "x": 8.497,
+      "y": 4.972,
+      "z": 5.864
+    },
+    {
+      "index": 105,
+      "aa3": "LEU",
+      "confidence": 98.12,
+      "x": 7.384,
+      "y": 3.436,
+      "z": 2.528
+    },
+    {
+      "index": 106,
+      "aa3": "GLU",
+      "confidence": 98.19,
+      "x": 8.299,
+      "y": 0.037,
+      "z": 4.122
+    },
+    {
+      "index": 107,
+      "aa3": "PHE",
+      "confidence": 98.62,
+      "x": 6.145,
+      "y": 0.804,
+      "z": 7.222
+    },
+    {
+      "index": 108,
+      "aa3": "ILE",
+      "confidence": 98.62,
+      "x": 3.076,
+      "y": 1.804,
+      "z": 5.149
+    },
+    {
+      "index": 109,
+      "aa3": "SER",
+      "confidence": 98.62,
+      "x": 3.608,
+      "y": -1.33,
+      "z": 2.963
+    },
+    {
+      "index": 110,
+      "aa3": "GLU",
+      "confidence": 98.56,
+      "x": 3.511,
+      "y": -3.521,
+      "z": 6.128
+    },
+    {
+      "index": 111,
+      "aa3": "CYS",
+      "confidence": 98.69,
+      "x": 0.347,
+      "y": -1.666,
+      "z": 7.291
+    },
+    {
+      "index": 112,
+      "aa3": "ILE",
+      "confidence": 98.75,
+      "x": -1.341,
+      "y": -2.31,
+      "z": 3.874
+    },
+    {
+      "index": 113,
+      "aa3": "ILE",
+      "confidence": 98.75,
+      "x": -0.517,
+      "y": -6.063,
+      "z": 4.16
+    },
+    {
+      "index": 114,
+      "aa3": "GLN",
+      "confidence": 98.44,
+      "x": -1.909,
+      "y": -6.2,
+      "z": 7.744
+    },
+    {
+      "index": 115,
+      "aa3": "VAL",
+      "confidence": 98.62,
+      "x": -5.156,
+      "y": -4.381,
+      "z": 6.732
+    },
+    {
+      "index": 116,
+      "aa3": "LEU",
+      "confidence": 98.62,
+      "x": -5.672,
+      "y": -6.706,
+      "z": 3.724
+    },
+    {
+      "index": 117,
+      "aa3": "GLN",
+      "confidence": 98.25,
+      "x": -5.066,
+      "y": -9.795,
+      "z": 5.923
+    },
+    {
+      "index": 118,
+      "aa3": "SER",
+      "confidence": 97.94,
+      "x": -7.523,
+      "y": -8.458,
+      "z": 8.56
+    },
+    {
+      "index": 119,
+      "aa3": "LYS",
+      "confidence": 97.88,
+      "x": -10.336,
+      "y": -7.328,
+      "z": 6.174
+    },
+    {
+      "index": 120,
+      "aa3": "HIS",
+      "confidence": 98,
+      "x": -10.051,
+      "y": -9.98,
+      "z": 3.401
+    },
+    {
+      "index": 121,
+      "aa3": "PRO",
+      "confidence": 97.12,
+      "x": -8.666,
+      "y": -13.226,
+      "z": 5.001
+    },
+    {
+      "index": 122,
+      "aa3": "GLY",
+      "confidence": 96.75,
+      "x": -10.6,
+      "y": -15.333,
+      "z": 2.396
+    },
+    {
+      "index": 123,
+      "aa3": "ASP",
+      "confidence": 96.62,
+      "x": -9.092,
+      "y": -13.428,
+      "z": -0.618
+    },
+    {
+      "index": 124,
+      "aa3": "PHE",
+      "confidence": 98.31,
+      "x": -5.62,
+      "y": -12.793,
+      "z": 0.969
+    },
+    {
+      "index": 125,
+      "aa3": "GLY",
+      "confidence": 97.5,
+      "x": -3.98,
+      "y": -16.208,
+      "z": 1.562
+    },
+    {
+      "index": 126,
+      "aa3": "ALA",
+      "confidence": 98.12,
+      "x": -0.188,
+      "y": -16.889,
+      "z": 1.522
+    },
+    {
+      "index": 127,
+      "aa3": "ASP",
+      "confidence": 98.06,
+      "x": 0.167,
+      "y": -16.682,
+      "z": -2.315
+    },
+    {
+      "index": 128,
+      "aa3": "ALA",
+      "confidence": 98.5,
+      "x": -1.827,
+      "y": -13.403,
+      "z": -2.557
+    },
+    {
+      "index": 129,
+      "aa3": "GLN",
+      "confidence": 98.62,
+      "x": 0.139,
+      "y": -11.925,
+      "z": 0.394
+    },
+    {
+      "index": 130,
+      "aa3": "GLY",
+      "confidence": 98.38,
+      "x": 3.427,
+      "y": -13.027,
+      "z": -1.291
+    },
+    {
+      "index": 131,
+      "aa3": "ALA",
+      "confidence": 98.62,
+      "x": 2.326,
+      "y": -11.417,
+      "z": -4.596
+    },
+    {
+      "index": 132,
+      "aa3": "MET",
+      "confidence": 98.75,
+      "x": 1.268,
+      "y": -8.148,
+      "z": -2.84
+    },
+    {
+      "index": 133,
+      "aa3": "ASN",
+      "confidence": 98.44,
+      "x": 4.613,
+      "y": -8.046,
+      "z": -0.948
+    },
+    {
+      "index": 134,
+      "aa3": "LYS",
+      "confidence": 98.44,
+      "x": 6.488,
+      "y": -8.334,
+      "z": -4.303
+    },
+    {
+      "index": 135,
+      "aa3": "ALA",
+      "confidence": 98.62,
+      "x": 4.283,
+      "y": -5.593,
+      "z": -5.853
+    },
+    {
+      "index": 136,
+      "aa3": "LEU",
+      "confidence": 98.56,
+      "x": 4.942,
+      "y": -3.22,
+      "z": -2.901
+    },
+    {
+      "index": 137,
+      "aa3": "GLU",
+      "confidence": 98.12,
+      "x": 8.698,
+      "y": -4.101,
+      "z": -3.004
+    },
+    {
+      "index": 138,
+      "aa3": "LEU",
+      "confidence": 98,
+      "x": 8.792,
+      "y": -3.242,
+      "z": -6.752
+    },
+    {
+      "index": 139,
+      "aa3": "PHE",
+      "confidence": 97.81,
+      "x": 6.968,
+      "y": 0.052,
+      "z": -5.975
+    },
+    {
+      "index": 140,
+      "aa3": "ARG",
+      "confidence": 97.56,
+      "x": 9.458,
+      "y": 0.922,
+      "z": -3.145
+    },
+    {
+      "index": 141,
+      "aa3": "LYS",
+      "confidence": 96.88,
+      "x": 12.461,
+      "y": 0.034,
+      "z": -5.357
+    },
+    {
+      "index": 142,
+      "aa3": "ASP",
+      "confidence": 97.12,
+      "x": 11.251,
+      "y": 2.294,
+      "z": -8.197
+    },
+    {
+      "index": 143,
+      "aa3": "MET",
+      "confidence": 97.56,
+      "x": 10.46,
+      "y": 5.142,
+      "z": -5.718
+    },
+    {
+      "index": 144,
+      "aa3": "ALA",
+      "confidence": 96.75,
+      "x": 14.008,
+      "y": 4.764,
+      "z": -4.265
+    },
+    {
+      "index": 145,
+      "aa3": "SER",
+      "confidence": 96.44,
+      "x": 15.533,
+      "y": 4.902,
+      "z": -7.803
+    },
+    {
+      "index": 146,
+      "aa3": "ASN",
+      "confidence": 97.31,
+      "x": 13.641,
+      "y": 8.162,
+      "z": -8.505
+    },
+    {
+      "index": 147,
+      "aa3": "TYR",
+      "confidence": 97.81,
+      "x": 14.705,
+      "y": 9.551,
+      "z": -5.065
+    },
+    {
+      "index": 148,
+      "aa3": "LYS",
+      "confidence": 96,
+      "x": 18.383,
+      "y": 8.928,
+      "z": -5.961
+    },
+    {
+      "index": 149,
+      "aa3": "GLU",
+      "confidence": 95.75,
+      "x": 17.923,
+      "y": 10.683,
+      "z": -9.356
+    },
+    {
+      "index": 150,
+      "aa3": "LEU",
+      "confidence": 96.12,
+      "x": 16.362,
+      "y": 13.644,
+      "z": -7.452
+    },
+    {
+      "index": 151,
+      "aa3": "GLY",
+      "confidence": 95,
+      "x": 19.415,
+      "y": 13.778,
+      "z": -5.08
+    },
+    {
+      "index": 152,
+      "aa3": "PHE",
+      "confidence": 94.88,
+      "x": 17.392,
+      "y": 12.572,
+      "z": -2.029
+    },
+    {
+      "index": 153,
+      "aa3": "GLN",
+      "confidence": 80.69,
+      "x": 19.129,
+      "y": 9.829,
+      "z": 0.06
+    },
+    {
+      "index": 154,
+      "aa3": "GLY",
+      "confidence": 70.06,
+      "x": 16.296,
+      "y": 9.3,
+      "z": 2.622
+    }
+  ],
+  "features": [
+    {
+      "type": "Domain",
+      "start": 2,
+      "end": 148,
+      "description": "Globin"
+    },
+    {
+      "type": "Binding site",
+      "start": 65,
+      "end": 65,
+      "description": "Binding site"
+    },
+    {
+      "type": "Binding site",
+      "start": 65,
+      "end": 65,
+      "description": "Binding site"
+    },
+    {
+      "type": "Binding site",
+      "start": 94,
+      "end": 94,
+      "description": "proximal binding residue"
+    }
+  ],
+  "function": "Monomeric heme protein which primary function is to store oxygen and facilitate its diffusion within muscle tissues. Reversibly binds oxygen through a pentacoordinated heme iron and enables its timely and efficient release as needed during periods of heightened demand (PubMed:30918256, PubMed:34679218). Depending on the oxidative conditions of tissues and cells, and in addition to its ability to bind oxygen, it also has a nitrite reductase activity whereby it regulates the production of bioactive nitric oxide (PubMed:32891753). Under stress conditions, like hypoxia and anoxia, it also protects cells against reactive oxygen species thanks to its pseudoperoxidase activity (PubMed:34679218)",
+  "organism": "Homo sapiens",
+  "proteinName": "Myoglobin",
+  "source": {
+    "uniprot": "https://www.uniprot.org/uniprotkb/P02144/entry",
+    "alphafold": "https://alphafold.ebi.ac.uk/entry/P02144",
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P02144-F1-model_v6.pdb",
+    "downloadedAt": "2026-11-05T11:27:52.786Z"
+  },
+  "modelVersion": 6
+}

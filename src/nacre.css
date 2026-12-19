@@ -1,0 +1,89 @@
+/* A single camera follows the transition from surface to deep water. */
+.ocean-world{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden;background:radial-gradient(ellipse at 75% 12%,var(--sky),var(--page) 79%)}
+.ocean-world canvas{width:100%;height:100%;display:block;opacity:0;transition:opacity .48s}
+.ocean-world canvas[data-ready]{opacity:1}
+html[data-background=grid] .ocean-world[data-home=false]:after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--soft-line) 1px,transparent 1px),linear-gradient(90deg,var(--soft-line) 1px,transparent 1px);background-size:40px 40px;opacity:.22}
+html body main.tidal-home,html body .tidal-home .tidal-stage{background:transparent!important}
+html body #root footer.pearl-footer{background:linear-gradient(transparent,color-mix(in srgb,var(--page) 59%,transparent))!important}
+html body .auth-page .auth-story:before{opacity:.22}
+html[data-theme] .explorer-shell.pearl-lab .viewer-panel{background:radial-gradient(ellipse at 60% 15%,color-mix(in srgb,var(--sky) 61%,transparent),transparent 82%)!important}
+.tidal-stage>.tidal-silk{position:absolute;inset:0;pointer-events:none;width:100%;height:100%;opacity:0;transition:opacity .24s;filter:drop-shadow(0 16px 18px #00162752)}
+html[data-theme=light] .tidal-stage>.tidal-silk{filter:drop-shadow(0 16px 18px #14364844)}
+.tidal-stage>.tidal-silk[data-visible=true]{opacity:1}
+.tidal-stage .tidal-inner .tidal-model:before{display:none}
+html .tidal-stage .tidal-model .tidal-poster{mix-blend-mode:normal;filter:drop-shadow(0 12px 16px #031a302e);opacity:.84;transition:opacity .2s;animation:wait-portrait .6s both}
+@keyframes wait-portrait{0%,45%{opacity:0}100%{opacity:.84}}
+html .tidal-stage:has(>.tidal-silk[data-visible=true]) .tidal-poster{display:none}
+.tidal-stage .tidal-model .tidal-orbit{opacity:.45}
+.tidal-stage .tidal-model:hover .tidal-orbit{opacity:.94}
+.tidal-stage.tidal-diving .tidal-inner{opacity:0;transition:opacity .33s;pointer-events:none}
+.tidal-stage.tidal-diving .tidal-inner *{pointer-events:none!important}
+.tidal-stage.tidal-diving>.tidal-silk[data-visible=true]{opacity:1;transition:none}
+.tidal-stage.tidal-diving .tidal-model{transition:none}
+html[data-home-intro=active] .tidal-stage.tidal-diving .tidal-inner,html[data-home-intro=active] .tidal-stage.tidal-diving .tidal-inner *{pointer-events:none}
+html[data-home-intro=active] .tidal-home{max-height:100svh;overflow:clip}
+.tidal-below .tidal-lesson:active,.tidal-notes a:active{opacity:.87}
+html body .tidal-home .tidal-stage .tidal-model:focus-visible{outline:none}
+html body .tidal-home .tidal-stage .tidal-model:focus-visible .tidal-orbit{opacity:1;filter:drop-shadow(0 0 5px var(--cyan))}
+html body .tidal-home .tidal-stage .tidal-model:focus-visible .tidal-specimen strong{text-decoration:underline;text-underline-offset:5px}
+.tidal-stage.tidal-diving:after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 49%,transparent 22%,var(--sky));animation:rush-in 1.12s both}
+@keyframes rush-in{from{opacity:0;transform:scale(1.4)}to{opacity:.85;transform:scale(1)}}
+body:has(.tidal-diving){overflow:hidden}
+body:has(.tidal-diving) header.pearl-head{opacity:0;transition:opacity .35s;pointer-events:none}
+.dive-bridge{position:fixed;inset:0;z-index:9999;pointer-events:none;background:radial-gradient(ellipse at 50% 49%,var(--wash),var(--sky));transition:opacity .58s ease}
+.dive-bridge canvas{width:100%;height:100%;animation:bridge-drift 3.5s ease-out forwards;opacity:.86}
+.dive-bridge span{position:absolute;bottom:9%;left:50%;translate:-50% 0;letter-spacing:.12em;font-size:14px;color:var(--text);animation:bridge-note .4s .55s both}
+.dive-bridge.unveil{opacity:0}
+@keyframes bridge-drift{to{transform:scale(1.52) rotate(-6deg);opacity:.14;filter:blur(9px)}}
+@keyframes bridge-note{from{opacity:0}to{opacity:1}}
+.silver-title canvas{filter:drop-shadow(1px 2px 1px #02132077) drop-shadow(3px 7px 7px #01132366)}
+html[data-theme=light] .silver-title canvas{filter:drop-shadow(0 1px .5px #faffff) drop-shadow(2px 5px 4px #2c596d40)}
+.silver-title[aria-disabled=true]{cursor:default}
+.tidal-stage .tidal-specimen>span:first-child:after{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;box-shadow:0 0 9px currentColor;opacity:.7}
+.tidal-stage .tidal-model:hover .tidal-specimen>span:first-child:after{opacity:1}
+.lesson-group{position:relative;margin-block:clamp(40px,5vw,95px)}
+.tidal-below .tidal-lesson{position:relative;isolation:isolate;cursor:pointer;padding-block:4%;gap:6%;border-radius:22px;grid-template-columns:1.13fr 1fr}
+.lesson-index{position:absolute;top:0;right:0;z-index:2}
+.lesson-group .lesson-index,.tidal-notes .tidal-all{font-size:14px;letter-spacing:.065em;padding:8px 0;margin-top:0;border-bottom:1px solid var(--line)}
+.tidal-lesson:before{content:'';position:absolute;z-index:-1;inset:-4%;pointer-events:none;background:radial-gradient(ellipse at var(--pool-x,50%) var(--pool-y,50%),#92eaff22,transparent 56%);opacity:0;transition:opacity .5s;mask-image:radial-gradient(ellipse closest-side,black 50%,transparent 100%)}
+.tidal-lesson:is(:hover,:focus-visible):before{opacity:1}
+.tidal-lesson .tidal-chain,.chain-intro{border-radius:0;overflow:visible;position:relative;view-transition-name:pearl-cover;transition:transform .78s cubic-bezier(.22,.61,.36,1)}
+.lesson-copy h2,.chain-heading{view-transition-name:lecture-title}
+::view-transition-group(pearl-cover),::view-transition-group(lecture-title){animation-duration:.62s;animation-timing-function:cubic-bezier(.18,.64,.27,1)}
+.chain-intro{width:min(100%,620px);aspect-ratio:2.1;margin:auto}
+.chain-intro .pearl-strand{overflow:hidden}
+.pearl-strand,.pearl-strand canvas,.pearl-strand img{width:100%;height:100%;position:absolute;inset:0;display:block;pointer-events:none}
+.pearl-strand img{mask-image:radial-gradient(ellipse closest-side,black 40%,transparent);object-fit:cover}
+.pearl-strand canvas{filter:drop-shadow(0 12px 13px #02152544)}
+.pearl-strand:before{content:"";position:absolute;inset:-6%;background:radial-gradient(ellipse closest-side,#87c9e434,transparent);z-index:-1;pointer-events:none}
+.lesson-copy{transition:transform .58s ease}
+.tidal-below .tidal-lesson:is(:hover,:focus-visible) .lesson-copy{transform:translateY(-5px)}
+.tidal-lesson:is(:hover,:focus-visible) .tidal-chain{transform:scale(1.04)}
+.tidal-lesson:is(:hover,:focus-visible) h2{color:var(--action)}
+.tidal-below .tidal-notes>div+div a{grid-template-columns:auto 1fr;padding:24px 1vw;transition:background-color .32s,color .32s,transform .42s}
+.tidal-notes h2{margin-top:13px}
+.tidal-notes>div+div a:first-child{margin-top:-22px}
+html body .folio .folio-index>a.article-card{grid-template-columns:40px minmax(0,1fr)}
+html body :is(.catalog-card,.editorial-row,.folio .folio-index>a.article-card,.structure-entry,.folio-plate,.related-exploration a,.folio-next){transition:transform .4s ease,background-color .32s,box-shadow .32s}
+html body :is(.tidal-notes>div+div a,.catalog-card,.editorial-row,.folio .folio-index>a.article-card,.structure-entry,.folio-plate,.related-exploration a,.folio-next):is(:hover,:focus-visible){
+  transform:translateY(-3px);background-color:color-mix(in srgb,var(--action) 7%,transparent)
+}
+html body :is(.tidal-lesson,.catalog-card,.editorial-row,.article-card,.tidal-notes a,.structure-entry):focus-visible{outline:2px solid var(--action);outline-offset:5px}
+.related-exploration a{padding-block:8px}
+@media(max-width:1080px){
+ .tidal-below .tidal-notes>div+div a{grid-template-columns:1fr}
+ .lesson-group .lesson-index{top:-18px}
+}
+@media(max-width:760px) and (orientation:portrait),(max-aspect-ratio:4/5) and (max-width:1050px){
+ .lesson-group{margin-block:56px 68px}
+ .tidal-below a.tidal-lesson{gap:10px;padding-top:16px}
+ .tidal-below .lesson-index{top:-30px}
+ .tidal-below .tidal-notes>div+div a{padding:20px 0}
+ .tidal-notes>div+div a:first-child{margin-top:0}
+ .tidal-notes>div:first-child{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+ .tidal-notes>div:first-child .tidal-overline{width:100%}
+ .tidal-notes h2{margin:0}
+ html body .folio .folio-index>a.article-card{grid-template-columns:30px minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){.tidal-home *,.tidal-home *:before{animation:none!important;transition:none!important}}
+html[data-motion=reduced] .tidal-home *,html[data-motion=reduced] .tidal-home *:before{animation:none!important;transition:none!important}

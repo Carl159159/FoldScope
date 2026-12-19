@@ -1,0 +1,16 @@
+{
+  "plddt": {
+    "source": {
+      "uniprot": "https://www.uniprot.org/uniprotkb/P04637/entry",
+      "alphafold": "https://alphafold.ebi.ac.uk/entry/P04637",
+      "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P04637-F1-model_v6.pdb",
+      "downloadedAt": "2026-11-05T11:27:54.341Z"
+    },
+    "method": "Identical XY projection of real C-alpha coordinates; line segments colored by actual pLDDT. Not a new prediction."
+  },
+  "protein": {
+    "id": "P02144",
+    "source": "../proteins/sources.json"
+  },
+  "other": "Original conceptual SVG teaching diagrams"
+}

@@ -1,0 +1,9 @@
+<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="p" x1="4" y1="15" x2="40" y2="31" gradientUnits="userSpaceOnUse"><stop stop-color="#ffcdab"/><stop offset=".45" stop-color="#eceaff"/><stop offset="1" stop-color="#99effa"/></linearGradient>
+  <linearGradient id="f" x1="20" y1="6" x2="30" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#77f2e1"/><stop offset="1" stop-color="#879aff"/></linearGradient>
+ </defs>
+ <path d="M6 36C16 37 9 3 25 5C42 7 31 46 42 36C28 59 32 10 25 11C15 11 21 47 6 36Z" fill="url(#f)"/>
+ <path d="M23 26C10 16 4 23 9 32C-8 13 12 10 25 22C39 35 48 14 36 12C55 14 41 41 23 26Z" fill="url(#p)"/>
+ <circle cx="10" cy="10" r="2.5" fill="#ffdfc6"/>
+</svg>

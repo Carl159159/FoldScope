@@ -1,0 +1,283 @@
+[
+  {
+    "id": "protein-watermarks-2026",
+    "title": "给 AI 设计蛋白质留下可检测的“水印”",
+    "category": "蛋白质设计",
+    "date": "2026-09-30",
+    "source": "Nature",
+    "url": "https://www.nature.com/articles/s41586-026-10965-y",
+    "summary": "研究探索在保留功能的同时，给人工设计的蛋白质加入可识别的序列标记。",
+    "body": [
+      "生成模型让蛋白质设计更加普及，也带来了如何辨认人工设计序列的问题。这项研究探索了把统计水印嵌入序列的方法，同时在实验中检查功能能否保留。",
+      "水印是一种来源识别思路，仍需要结合检测能力、可移除性和实际应用环境评估。阅读全文可了解研究中的实验对象与适用条件。"
+    ],
+    "art": 1,
+    "editedAt": "2026-11-09",
+    "image": "/media/news/protein-watermarks-2026.png",
+    "imageSource": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-10965-y/MediaObjects/41586_2026_10965_Fig1_HTML.png",
+    "imageFetchedAt": "2026-11-09T09:34:11.014Z",
+    "imageCredit": "Nature",
+    "imageAlt": "给 AI 设计蛋白质留下可检测的“水印” · 原文配图"
+  },
+  {
+    "id": "afdb-viral-complexes-2026",
+    "title": "AlphaFold 数据库新增病毒蛋白复合体",
+    "category": "医学与健康",
+    "date": "2026-09-24",
+    "source": "EMBL-EBI",
+    "url": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-database-adds-viral-protein-complexes-to-support-pandemic-preparedness/",
+    "summary": "面向 2,800 多种病毒的开放预测数据，为感染机制与公共卫生研究提供结构线索。",
+    "body": [
+      "这次发布把病毒蛋白复合体的预测纳入开放数据库，重点覆盖已知能够感染人类的病毒家族。研究者可以用这些信息提出结合界面和分子相互作用的研究问题。",
+      "这些是计算预测。复合体外形提供结构线索，病毒的真实行为、变异效应与干预效果仍需要实验研究。"
+    ],
+    "imageCredit": "AlphaFold Database；背景设计 Karen Arnott / EMBL-EBI",
+    "art": 1,
+    "editedAt": "2026-11-09",
+    "image": "/media/news/afdb-viral-complexes-2026.png",
+    "imageSource": "https://content.embl.org/sites/default/files/09-2026/2026-AFDB-pandemic-preparedness-1000x600-swirls.png",
+    "imageFetchedAt": "2026-11-09T09:34:17.270Z",
+    "imageAlt": "AlphaFold 数据库新增病毒蛋白复合体 · 原文配图"
+  },
+  {
+    "id": "dark-proteome-2026",
+    "title": "“暗蛋白质组”中发现上千种微小蛋白线索",
+    "category": "医学与健康",
+    "date": "2026-05-06",
+    "source": "EMBL-EBI / TransCODE",
+    "url": "https://www.ebi.ac.uk/about/news/technology-and-innovation/scientists-uncover-thousands-of-new-proteins-in-dark-proteome/",
+    "summary": "研究汇集非经典开放阅读框的证据，推动人类蛋白质参考注释更加完整。",
+    "body": [
+      "TransCODE 团队研究了以往容易被忽略的非经典开放阅读框，并报告了 1,700 多个新蛋白的证据。这些较短的分子有时难以被传统的参考注释覆盖。",
+      "其中一些分子与癌症细胞研究有关，潜在应用仍需进一步验证。开放数据能帮助其他团队重新检查证据，并探索这些分子在正常细胞中的角色。"
+    ],
+    "imageCredit": "Leron Kok / Princess Máxima Center for Pediatric Oncology",
+    "art": 1,
+    "editedAt": "2026-11-09",
+    "image": "/media/news/dark-proteome-2026.png",
+    "imageSource": "https://content.embl.org/sites/default/files/07-2026/Final-image-peptidein.png",
+    "imageFetchedAt": "2026-11-09T09:34:18.018Z",
+    "imageAlt": "“暗蛋白质组”中发现上千种微小蛋白线索 · 原文配图"
+  },
+  {
+    "id": "protein-design-review-2026",
+    "title": "从新折叠到分子机器：蛋白质设计走向哪里？",
+    "category": "蛋白质设计",
+    "date": "2026-04-29",
+    "source": "Nature",
+    "url": "https://www.nature.com/articles/s41586-026-10328-7",
+    "summary": "一篇综述回顾从头设计的发展，讨论如何从稳定结构走向更复杂的分子功能。",
+    "body": [
+      "从头设计把问题反过来：先设想需要的结构或功能，再寻找能够实现它的氨基酸序列。综述梳理了这个领域从结构设计走向功能设计的发展。",
+      "更复杂的酶、组装体和可运动分子系统是未来研究方向。要把计算设计转化为可用分子，仍需要严格的实验检验。"
+    ],
+    "art": 1,
+    "editedAt": "2026-11-09",
+    "image": "/media/news/protein-design-review-2026.png",
+    "imageSource": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-10328-7/MediaObjects/41586_2026_10328_Fig1_HTML.png",
+    "imageFetchedAt": "2026-11-09T09:34:27.945Z",
+    "imageCredit": "Nature",
+    "imageAlt": "从新折叠到分子机器：蛋白质设计走向哪里？ · 原文配图"
+  },
+  {
+    "id": "afdb-complexes-2026",
+    "title": "从单链走向协作：AlphaFold 开放蛋白质复合体预测",
+    "category": "结构预测",
+    "date": "2026-03-16",
+    "source": "EMBL-EBI",
+    "url": "https://www.ebi.ac.uk/about/news/technology-and-innovation/first-complexes-alphafold-database/",
+    "summary": "新增数据让研究者能够观察蛋白质之间的配合，而不仅是一条孤立的链。",
+    "body": [
+      "蛋白质经常需要与伙伴结合，才能共同完成工作。此次开放发布把大量同源二聚体预测加入 AlphaFold 数据库，为观察链与链之间的协作提供入口。",
+      "原文后续更新还介绍了异源二聚体数据。预测结果具有不同置信度，使用时应检查具体条目的评估信息。"
+    ],
+    "imageCredit": "AlphaFold Database / EMBL-EBI",
+    "art": 1,
+    "editedAt": "2026-11-09",
+    "image": "/media/news/afdb-complexes-2026.jpg",
+    "imageSource": "https://content.embl.org/sites/default/files/05-2026/2026-AFDB-Collaboration-1000x600-v1.jpg",
+    "imageFetchedAt": "2026-11-09T09:34:31.534Z",
+    "imageAlt": "从单链走向协作：AlphaFold 开放蛋白质复合体预测 · 原文配图"
+  },
+  {
+    "id": "afdb-community-2026",
+    "title": "AlphaFold 数据库迎来社区贡献的数据集",
+    "category": "数据与工具",
+    "date": "2026-02-17",
+    "source": "EMBL-EBI",
+    "url": "https://www.ebi.ac.uk/about/news/updates-from-data-resources/alphafold-database-community-datasets/",
+    "summary": "微生物、寄生虫与病毒研究社区，共同扩展结构知识的覆盖范围。",
+    "body": [
+      "数据库开始接收专业科研社区的大规模结构数据集，用领域知识补充原有结构覆盖的缺口。首批内容包括微生物蛋白质、被忽视的热带病相关蛋白和病毒数据。",
+      "这些数据让较少受到研究的生物也能进入开放结构资源。阅读具体模型时，需要同时关注数据提供者、预测方法和置信度。"
+    ],
+    "imageCredit": "AlphaFold Database；设计 Karen Arnott / EMBL-EBI",
+    "art": 1,
+    "editedAt": "2026-11-09",
+    "image": "/media/news/afdb-community-2026.jpg",
+    "imageSource": "https://content.embl.org/sites/default/files/04-2026/2026-AlphaFold-Announcement-1000x600-1.jpg",
+    "imageFetchedAt": "2026-11-09T09:34:32.332Z",
+    "imageAlt": "AlphaFold 数据库迎来社区贡献的数据集 · 原文配图"
+  },
+  {
+    "id": "afdb-annotations-2025",
+    "title": "把自己的序列注释放进 AlphaFold 三维视图",
+    "category": "数据与工具",
+    "date": "2025-11-11",
+    "source": "EMBL-EBI",
+    "url": "https://www.ebi.ac.uk/about/news/updates-from-data-resources/alphafold-database-custom-annotations/",
+    "summary": "新增的注释工具把残基区间、二维轨道与三维结构放在一起观察。",
+    "body": [
+      "自定义注释允许用户把自己的残基或区间数据放到序列轨道中，与三维模型和 pLDDT 轨道一起查看。它依托 PDBe ProtVista 与 Nightingale 可视化组件。",
+      "原文说明这些自定义内容是会话内的临时可视化，不会写入公共数据库。这个例子展示了序列—结构联动如何帮助理解自己的实验数据。"
+    ],
+    "imageCredit": "AlphaFold Database；编辑 Karen Arnott / EMBL-EBI",
+    "art": 1,
+    "editedAt": "2026-11-09",
+    "image": "/media/news/afdb-annotations-2025.jpg",
+    "imageSource": "https://content.embl.org/sites/default/files/04-2026/AlphaFold-Release-2023.jpg",
+    "imageFetchedAt": "2026-11-09T09:34:32.927Z",
+    "imageAlt": "把自己的序列注释放进 AlphaFold 三维视图 · 原文配图"
+  },
+  {
+    "id": "afdb-domains-2025",
+    "title": "TED：从一整个蛋白质，读到一个个结构域",
+    "category": "结构预测",
+    "date": "2025-03-03",
+    "source": "EMBL-EBI",
+    "url": "https://www.ebi.ac.uk/about/news/updates-from-data-resources/alphafold-database-ted/",
+    "summary": "结构域边界与分类信息，让复杂蛋白质的组织方式更容易理解。",
+    "body": [
+      "结构域可以作为观察复杂蛋白质的基本单位。TED 对预测结构中的结构域进行系统识别和分类，并在 AlphaFold 数据库中提供边界信息。",
+      "与整体模型和预测对齐误差信息结合后，这些注释有助于区分局部折叠和结构域之间的相对排列。"
+    ],
+    "imageCredit": "AlphaFold Database；编辑 Karen Arnott / EMBL-EBI",
+    "art": 1,
+    "editedAt": "2026-11-09",
+    "image": "/media/news/afdb-domains-2025.jpg",
+    "imageSource": "https://content.embl.org/sites/default/files/03-2025/AlphaFold-Release-2023.jpg",
+    "imageFetchedAt": "2026-11-09T09:34:33.528Z",
+    "imageAlt": "TED：从一整个蛋白质，读到一个个结构域 · 原文配图"
+  },
+  {
+    "id": "nobel-2024",
+    "title": "2024 年诺贝尔化学奖聚焦蛋白质设计与结构预测",
+    "category": "科学里程碑",
+    "date": "2024-10-09",
+    "source": "Nobel Prize",
+    "summary": "计算蛋白质设计与结构预测受到表彰，展示了计算方法连接分子信息与空间结构的潜力。",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+    "art": 0,
+    "editedAt": "2026-11-09",
+    "body": [
+      "这次奖项分别表彰了计算蛋白质设计与结构预测。前者从目标结构或功能出发寻找序列，后者从序列出发预测空间结构：两个方向共同连接了信息与分子形态。",
+      "进一步阅读请访问下方原始来源。"
+    ],
+    "image": "/media/news/nobel-2024.jpg",
+    "imageSource": "https://www.nobelprize.org/uploads/2024/10/popular-chemistryprize2024-carrier-1024x567.jpg",
+    "imageFetchedAt": "2026-11-09T09:34:35.643Z",
+    "imageCredit": "Nobel Prize",
+    "imageAlt": "2024 年诺贝尔化学奖聚焦蛋白质设计与结构预测 · 原文配图"
+  },
+  {
+    "id": "alphafold3",
+    "title": "AlphaFold 3：从蛋白质走向分子相互作用",
+    "category": "结构预测",
+    "date": "2024-05-08",
+    "source": "Nature",
+    "summary": "研究将结构预测扩展到包含多类生物分子的体系。理解预测结果仍需要结合模型置信度和实验。",
+    "url": "https://www.nature.com/articles/s41586-024-07487-w",
+    "art": 1,
+    "editedAt": "2026-11-09",
+    "body": [
+      "这项研究把蛋白质与其他分子的相互作用纳入统一预测框架。对科普读者而言，重要的变化是从“一个蛋白质怎样折叠”进一步走向“多个分子怎样相遇”。",
+      "进一步阅读请访问下方原始来源。"
+    ],
+    "image": "/media/news/alphafold3.png",
+    "imageSource": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-024-07487-w/MediaObjects/41586_2024_7487_Fig1_HTML.png",
+    "imageFetchedAt": "2026-11-09T09:34:43.903Z",
+    "imageCredit": "Nature",
+    "imageAlt": "AlphaFold 3：从蛋白质走向分子相互作用 · 原文配图"
+  },
+  {
+    "id": "rfdiffusion",
+    "title": "RFdiffusion：用扩散模型探索蛋白质设计",
+    "category": "蛋白质设计",
+    "date": "2023-07-11",
+    "source": "Nature",
+    "summary": "研究展示了利用扩散模型生成蛋白质结构的路线，为按目标设计分子提供计算工具。",
+    "url": "https://www.nature.com/articles/s41586-023-06415-8",
+    "art": 2,
+    "editedAt": "2026-11-09",
+    "body": [
+      "RFdiffusion 探索从噪声逐步生成蛋白质骨架，并将特定设计目标作为约束。计算生成的设计仍需要后续筛选和实验来检验其折叠与功能。",
+      "进一步阅读请访问下方原始来源。"
+    ],
+    "image": "/media/news/rfdiffusion.png",
+    "imageSource": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-023-06415-8/MediaObjects/41586_2023_6415_Fig1_HTML.png",
+    "imageFetchedAt": "2026-11-09T09:34:50.087Z",
+    "imageCredit": "Nature",
+    "imageAlt": "RFdiffusion：用扩散模型探索蛋白质设计 · 原文配图"
+  },
+  {
+    "id": "pangenome",
+    "title": "人类泛基因组：参考序列走向更多样的地图",
+    "category": "基因组学",
+    "date": "2023-05-10",
+    "source": "NHGRI",
+    "summary": "泛基因组参考尝试纳入更多人的遗传多样性，帮助研究单一线性参考难以表达的差异。",
+    "url": "https://www.genome.gov/news/news-release/scientists-release-a-new-human-pangenome-reference",
+    "art": 0,
+    "editedAt": "2026-11-09",
+    "body": [
+      "不同个体的基因组不仅存在单个碱基差异，也存在更大尺度的序列变化。泛基因组尝试用更多参考路径表达这些差异，减少单一参考带来的局限。",
+      "进一步阅读请访问下方原始来源。"
+    ],
+    "image": "/media/news/pangenome.jpg",
+    "imageSource": "https://www.genome.gov/sites/default/files/media/images/2023-05/Pangenome-DYNnew2.jpg",
+    "imageFetchedAt": "2026-11-09T09:34:52.691Z",
+    "imageCredit": "NHGRI",
+    "imageAlt": "人类泛基因组：参考序列走向更多样的地图 · 原文配图"
+  },
+  {
+    "id": "t2t",
+    "title": "从端粒到端粒：补齐人类基因组的空白",
+    "category": "基因组学",
+    "date": "2022-03-31",
+    "source": "NHGRI",
+    "summary": "T2T 联盟借助新技术完成了一个人类基因组的无间隙序列，为此前难以分析的区域提供参考。",
+    "url": "https://www.genome.gov/news/news-release/researchers-generate-the-first-complete-gapless-sequence-of-a-human-genome",
+    "art": 1,
+    "editedAt": "2026-11-09",
+    "body": [
+      "重复序列曾使某些基因组区域难以拼接。更长的测序读段和改进的组装方法帮助跨越这些区域；读完一个参考基因组与理解其中所有功能，是不同的科学任务。",
+      "进一步阅读请访问下方原始来源。"
+    ],
+    "image": "/media/news/t2t.png",
+    "imageSource": "https://www.genome.gov/sites/default/files/media/images/2022-03/T2T_dyn.png",
+    "imageFetchedAt": "2026-11-09T09:34:56.737Z",
+    "imageCredit": "NHGRI",
+    "imageAlt": "从端粒到端粒：补齐人类基因组的空白 · 原文配图"
+  },
+  {
+    "id": "alphafold-db",
+    "title": "AlphaFold DB：把预测结构变成可探索的资源",
+    "category": "数据库导读",
+    "date": "2026-11-09",
+    "source": "EMBL-EBI · 编辑导读",
+    "summary": "从 UniProt 编号进入结构页面，结合逐残基置信度探索蛋白质。这是一则数据库使用导读，日期为编辑日期。",
+    "url": "https://alphafold.ebi.ac.uk/faq",
+    "art": 2,
+    "editedAt": "2026-11-09",
+    "body": [
+      "在页面中输入 UniProt accession，可以将蛋白质知识条目与预测模型关联。观察时既要查看三维形状，也要查看每个区域的置信度；使用完整序列编号可以帮助避免注释定位错误。",
+      "进一步阅读请访问下方原始来源。"
+    ],
+    "image": "/media/news/afdb-annotations-2025.jpg",
+    "imageSource": "https://content.embl.org/sites/default/files/04-2026/AlphaFold-Release-2023.jpg",
+    "imageFetchedAt": "2026-11-09T09:34:32.927Z",
+    "imageCredit": "AlphaFold Database；编辑 Karen Arnott / EMBL-EBI",
+    "imageAlt": "AlphaFold 数据库 · EMBL-EBI 主题配图",
+    "imagePage": "https://www.ebi.ac.uk/about/news/updates-from-data-resources/alphafold-database-custom-annotations/"
+  }
+]

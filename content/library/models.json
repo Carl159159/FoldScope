@@ -1,0 +1,899 @@
+{
+  "P12931": {
+    "uniprot": "https://www.uniprot.org/uniprotkb/P12931/entry",
+    "alphafold": "https://alphafold.ebi.ac.uk/entry/P12931",
+    "downloadedAt": "2026-11-09T09:23:44.115Z",
+    "path": "public/data/P12931.pdb",
+    "modelVersion": 6,
+    "builtin": true
+  },
+  "P02144": {
+    "uniprot": "https://www.uniprot.org/uniprotkb/P02144/entry",
+    "alphafold": "https://alphafold.ebi.ac.uk/entry/P02144",
+    "downloadedAt": "2026-11-09T09:23:44.114Z",
+    "path": "public/data/P02144.pdb",
+    "modelVersion": 6,
+    "builtin": true
+  },
+  "P04637": {
+    "uniprot": "https://www.uniprot.org/uniprotkb/P04637/entry",
+    "alphafold": "https://alphafold.ebi.ac.uk/entry/P04637",
+    "downloadedAt": "2026-11-09T09:23:44.114Z",
+    "path": "public/data/P04637.pdb",
+    "modelVersion": 6,
+    "builtin": true
+  },
+  "P01308": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01308-F1-model_v6.pdb",
+    "path": "server/library-models/P01308.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:36.898Z",
+    "length": 110,
+    "sequenceHash": "99603f8fb1e9872e2d24ee1e9f85108c2bddea6b148a0f1099e16ba2715c8263",
+    "bytes": 72575
+  },
+  "P01857": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01857-F1-model_v6.pdb",
+    "path": "server/library-models/P01857.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:37.217Z",
+    "length": 399,
+    "sequenceHash": "e5e56376e328215ccbc6cc341e9cfa37094255c510ab2348dd26ae2b458afc51",
+    "bytes": 256931
+  },
+  "P69905": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P69905-F1-model_v6.pdb",
+    "path": "server/library-models/P69905.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:37.686Z",
+    "length": 142,
+    "sequenceHash": "14725a10598943a7aa719eed7d24c7fee599192a6c63c75b051ee6f156341242",
+    "bytes": 92096
+  },
+  "F7VJQ1": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-F7VJQ1-F1-model_v6.pdb",
+    "path": "server/library-models/F7VJQ1.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:38.859Z",
+    "length": 73,
+    "sequenceHash": "2f82b6d81a082a629b80ec1d24f0a8956d81cf234ff889c00854790761caae53",
+    "bytes": 55160
+  },
+  "P02768": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P02768-F1-model_v6.pdb",
+    "path": "server/library-models/P02768.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:39.018Z",
+    "length": 609,
+    "sequenceHash": "e7b80c7861adc0143f8aead03ec9fa83b782439c3eae4730ffaa7beafa37c40b",
+    "bytes": 401192
+  },
+  "Q9BYF1": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-Q9BYF1-F1-model_v6.pdb",
+    "path": "server/library-models/Q9BYF1.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:39.220Z",
+    "length": 805,
+    "sequenceHash": "87630d0ccd9e8de7f77cb47c03fd56d745d66fbdceb8a2149b3518b04d71e1ea",
+    "bytes": 537029
+  },
+  "P04271": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P04271-F1-model_v6.pdb",
+    "path": "server/library-models/P04271.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:40.261Z",
+    "length": 92,
+    "sequenceHash": "5ef093294ffadfcd63aee4efbde1600256c7804a6129c5f0d6f65252f77e976d",
+    "bytes": 65204
+  },
+  "P10145": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P10145-F1-model_v6.pdb",
+    "path": "server/library-models/P10145.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:40.421Z",
+    "length": 99,
+    "sequenceHash": "5bf71a3f94a1fbf95b03cc89afcf2c71c866f23917cba1a3b8f668321cca098c",
+    "bytes": 67472
+  },
+  "P48061": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P48061-F1-model_v6.pdb",
+    "path": "server/library-models/P48061.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:40.425Z",
+    "length": 93,
+    "sequenceHash": "97c345aa7c221c00a4ed64f2679f4ca19d7fe8ffecf40851141881db0aedee14",
+    "bytes": 65042
+  },
+  "P10599": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P10599-F1-model_v6.pdb",
+    "path": "server/library-models/P10599.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:41.550Z",
+    "length": 105,
+    "sequenceHash": "b4e779decb4a567276d8385aefc4b0b7d43c5f6973b9f554511e6ca472f4fbc0",
+    "bytes": 71117
+  },
+  "P99999": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P99999-F1-model_v6.pdb",
+    "path": "server/library-models/P99999.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:41.571Z",
+    "length": 105,
+    "sequenceHash": "5e0b0254ee34f62546efdffc29fcf59e44b184deee0bce126d0a7541dccd6c13",
+    "bytes": 71360
+  },
+  "P13500": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P13500-F1-model_v6.pdb",
+    "path": "server/library-models/P13500.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:42.344Z",
+    "length": 99,
+    "sequenceHash": "3812ea62049d89f00803ff2754ba5bec5cfce74fac5689379e293376b1bf27d3",
+    "bytes": 66905
+  },
+  "P61769": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P61769-F1-model_v6.pdb",
+    "path": "server/library-models/P61769.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:42.712Z",
+    "length": 119,
+    "sequenceHash": "c319ce623de7d59e9e73c6daf7ec603d5e5ed48358f54b97d1eccdc3c9bf693b",
+    "bytes": 83024
+  },
+  "P15090": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P15090-F1-model_v6.pdb",
+    "path": "server/library-models/P15090.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:42.720Z",
+    "length": 132,
+    "sequenceHash": "0245deffad73dcd5cf0c8f7c09aef20860fbe11c1fb839049bce6dd95819195c",
+    "bytes": 88289
+  },
+  "P37840": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P37840-F1-model_v6.pdb",
+    "path": "server/library-models/P37840.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:43.506Z",
+    "length": 140,
+    "sequenceHash": "9a06387610edd099466d614941c42a433f444feb6a8f25375bb0b6ad8ec9c6f4",
+    "bytes": 86831
+  },
+  "P16104": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P16104-F1-model_v6.pdb",
+    "path": "server/library-models/P16104.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:43.862Z",
+    "length": 143,
+    "sequenceHash": "bc4c7b37c0c8989fddfbaf9743dcf4b07a132abd50997c83017e71e3eca1e1ab",
+    "bytes": 91205
+  },
+  "P02766": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P02766-F1-model_v6.pdb",
+    "path": "server/library-models/P02766.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:43.863Z",
+    "length": 147,
+    "sequenceHash": "53ef846fd8d80a7ff20d41bc55ff0f5213a732e1c5471cfc2206e39be8fdd0c1",
+    "bytes": 95579
+  },
+  "P68871": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P68871-F1-model_v6.pdb",
+    "path": "server/library-models/P68871.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:44.961Z",
+    "length": 147,
+    "sequenceHash": "9ebf320eb707d71644444fe5006ed58af56a0bf0ec9568eb6a3a65e0e8191465",
+    "bytes": 96551
+  },
+  "P61626": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P61626-F1-model_v6.pdb",
+    "path": "server/library-models/P61626.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:44.980Z",
+    "length": 148,
+    "sequenceHash": "7d0e4fd9fdc4406e6179855d1e2bf7e9aa182416262a70dafca656fcada3f2f7",
+    "bytes": 98576
+  },
+  "P0DP23": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P0DP23-F1-model_v6.pdb",
+    "path": "server/library-models/P0DP23.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:45.061Z",
+    "length": 149,
+    "sequenceHash": "4a9f2f38a0afe61f9cd35d05788764536c1b394551a521687d0e537ad2760ff5",
+    "bytes": 99953
+  },
+  "P05112": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P05112-F1-model_v6.pdb",
+    "path": "server/library-models/P05112.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:46.578Z",
+    "length": 153,
+    "sequenceHash": "aaeb8cf7fddcda22e6ae17eda53418fa7713e84f73ee90a47a706d654d4132de",
+    "bytes": 104165
+  },
+  "P00441": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P00441-F1-model_v6.pdb",
+    "path": "server/library-models/P00441.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:46.611Z",
+    "length": 154,
+    "sequenceHash": "c56903dca972575883387736442f68a5206604d08604ddeb8dbc2e3f25a9f76d",
+    "bytes": 95498
+  },
+  "P60568": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P60568-F1-model_v6.pdb",
+    "path": "server/library-models/P60568.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:46.943Z",
+    "length": 153,
+    "sequenceHash": "e667127c8e1b5595f8cdcba9c81b3a15ee9c5eb1a5db018c3e84839b66318365",
+    "bytes": 104732
+  },
+  "Q16552": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-Q16552-F1-model_v6.pdb",
+    "path": "server/library-models/Q16552.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:48.800Z",
+    "length": 155,
+    "sequenceHash": "7cab4b9fcd5f2e204a31beff819af92520f6bf855e05cece79f5f15543157239",
+    "bytes": 104246
+  },
+  "P38936": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P38936-F1-model_v6.pdb",
+    "path": "server/library-models/P38936.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:49.155Z",
+    "length": 164,
+    "sequenceHash": "bfd75f273e0e2657346971dac0cadb2fa0b2ccf4c3235360c7e0ed313107e3fe",
+    "bytes": 107891
+  },
+  "P62937": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P62937-F1-model_v6.pdb",
+    "path": "server/library-models/P62937.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:49.460Z",
+    "length": 165,
+    "sequenceHash": "71376b3a50a1cc063e09d51d93e09c4aacc3b77edd60a922db188157a62b0de4",
+    "bytes": 107567
+  },
+  "P01579": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01579-F1-model_v6.pdb",
+    "path": "server/library-models/P01579.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:50.003Z",
+    "length": 166,
+    "sequenceHash": "62f4843c60cbed2b811412deaf7c7932eb8da01c0646c400fa694004491f67de",
+    "bytes": 115100
+  },
+  "P13073": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P13073-F1-model_v6.pdb",
+    "path": "server/library-models/P13073.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:50.601Z",
+    "length": 169,
+    "sequenceHash": "6c34495baf7d25c492fd9713dd7f8bc9e803ac668b868b5cc55ab531e6c2d096",
+    "bytes": 116639
+  },
+  "P41159": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P41159-F1-model_v6.pdb",
+    "path": "server/library-models/P41159.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:50.869Z",
+    "length": 167,
+    "sequenceHash": "84cc1cdb6290c5a4711c26ba610b2eea7a9883c5f8628fe49fc93a77cd6042e6",
+    "bytes": 111131
+  },
+  "P02792": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P02792-F1-model_v6.pdb",
+    "path": "server/library-models/P02792.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:51.497Z",
+    "length": 175,
+    "sequenceHash": "dc4a731b82ce8937bd389ed4214763b8859d3b5f44b224dbdae7548a6f9ada48",
+    "bytes": 119231
+  },
+  "P22301": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P22301-F1-model_v6.pdb",
+    "path": "server/library-models/P22301.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:52.004Z",
+    "length": 178,
+    "sequenceHash": "6e718bfe44d9eeac1e5299f4a819ce7f7b315f192593265d7a0205b203dc78ef",
+    "bytes": 121175
+  },
+  "P01275": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01275-F1-model_v6.pdb",
+    "path": "server/library-models/P01275.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:52.316Z",
+    "length": 180,
+    "sequenceHash": "8259ae67844715b76b9cc4c77cf93c355495ba4a518b1713d9a16c335b07390b",
+    "bytes": 124415
+  },
+  "P02794": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P02794-F1-model_v6.pdb",
+    "path": "server/library-models/P02794.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:53.024Z",
+    "length": 183,
+    "sequenceHash": "8d0ea4bcbcf0bb5898d879ad1ed53e94a17661e5ee4fa4a8f3bfe61f39ade8d2",
+    "bytes": 125954
+  },
+  "P01574": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01574-F1-model_v6.pdb",
+    "path": "server/library-models/P01574.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:53.429Z",
+    "length": 187,
+    "sequenceHash": "783298856c3779f3be0132fd9633d416590dc1e167c5ad0e447f4b682a5b21e6",
+    "bytes": 132191
+  },
+  "P01111": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01111-F1-model_v6.pdb",
+    "path": "server/library-models/P01111.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:53.442Z",
+    "length": 189,
+    "sequenceHash": "89016168d82568aa2caa97166c99ff0b61c6fb19d5729272a7e3f03ab26ce518",
+    "bytes": 125306
+  },
+  "P01112": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01112-F1-model_v6.pdb",
+    "path": "server/library-models/P01112.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:54.545Z",
+    "length": 189,
+    "sequenceHash": "d9360238882c010c8474ef1eba1d2532cd96e706c7d7f689ea2014f37f8f886c",
+    "bytes": 125792
+  },
+  "Q07812": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-Q07812-F1-model_v6.pdb",
+    "path": "server/library-models/Q07812.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:54.560Z",
+    "length": 192,
+    "sequenceHash": "e2c7433b9cb73feb2daabeaa7e841d359b30313e06d8c084f3787ca45ac692fa",
+    "bytes": 125711
+  },
+  "P01116": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01116-F1-model_v6.pdb",
+    "path": "server/library-models/P01116.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:54.576Z",
+    "length": 189,
+    "sequenceHash": "1d5a9ab11f64cb886d8ffa08a153c412b2d190fcf70e5690cd4b4c7efcdee53a",
+    "bytes": 127979
+  },
+  "Q14116": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-Q14116-F1-model_v6.pdb",
+    "path": "server/library-models/Q14116.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:55.937Z",
+    "length": 193,
+    "sequenceHash": "06c23e2ed27e57dd2fd2b42d7251c3096047666d5ab51d70ceb14335ba388e10",
+    "bytes": 131624
+  },
+  "P01588": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01588-F1-model_v6.pdb",
+    "path": "server/library-models/P01588.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:56.022Z",
+    "length": 193,
+    "sequenceHash": "400768c3b082547834f139ae6313c65c5c59fb87025131143980e55ba12e3361",
+    "bytes": 126521
+  },
+  "P05019": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P05019-F1-model_v6.pdb",
+    "path": "server/library-models/P05019.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:56.137Z",
+    "length": 195,
+    "sequenceHash": "1262a27a2b8171ad653c5fc1b8e2d81da66b2d4f5d88b237ab7ec9ae03589a8e",
+    "bytes": 128627
+  },
+  "Q06830": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-Q06830-F1-model_v6.pdb",
+    "path": "server/library-models/Q06830.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:57.597Z",
+    "length": 199,
+    "sequenceHash": "aacbdbb5eeecdf38eb2c8a14fab326106b5a74c9264d24e2b593181d254dbbe5",
+    "bytes": 131543
+  },
+  "P02753": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P02753-F1-model_v6.pdb",
+    "path": "server/library-models/P02753.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:57.658Z",
+    "length": 201,
+    "sequenceHash": "8400030088daa962283125365238a8cd19878b292ef12408c6457e69231e769f",
+    "bytes": 136322
+  },
+  "P19429": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P19429-F1-model_v6.pdb",
+    "path": "server/library-models/P19429.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:59.160Z",
+    "length": 210,
+    "sequenceHash": "c953a7fc749f8d241ccf18b2b5418c52abb6c2e29cbe024541116fb187912e95",
+    "bytes": 141749
+  },
+  "P05231": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P05231-F1-model_v6.pdb",
+    "path": "server/library-models/P05231.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:59.197Z",
+    "length": 212,
+    "sequenceHash": "ce9be1b6049442dbd48e2100bcef53a760817c8223f6bb6b07a625132a04eff8",
+    "bytes": 139967
+  },
+  "P09211": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P09211-F1-model_v6.pdb",
+    "path": "server/library-models/P09211.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:24:59.380Z",
+    "length": 210,
+    "sequenceHash": "cd085d4391829da9e96878c9f2170c05c298e1c4c86a7f810400d6adda64bbb6",
+    "bytes": 138671
+  },
+  "P16410": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P16410-F1-model_v6.pdb",
+    "path": "server/library-models/P16410.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:00.764Z",
+    "length": 223,
+    "sequenceHash": "0bf1f3a7b18a8a95d11f0f139917ecd97ad681a0e03704abbc83058db79d0fff",
+    "bytes": 145394
+  },
+  "P09429": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P09429-F1-model_v6.pdb",
+    "path": "server/library-models/P09429.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:00.766Z",
+    "length": 215,
+    "sequenceHash": "665631247a60f67442cdeb06062c767eda520eaca2f8369894710e5720d86093",
+    "bytes": 146852
+  },
+  "P01241": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01241-F1-model_v6.pdb",
+    "path": "server/library-models/P01241.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:00.796Z",
+    "length": 217,
+    "sequenceHash": "8fb62f9161f42d7570b6292a372ee51dbce25ef4c91e115953db1aa74ff46e2a",
+    "bytes": 146933
+  },
+  "P0CG47": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P0CG47-F1-model_v6.pdb",
+    "path": "server/library-models/P0CG47.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:02.665Z",
+    "length": 229,
+    "sequenceHash": "b99a5e678bdfbf9b6c2a1b574ba987085d3ab3f118ef307320ae5e15c6634065",
+    "bytes": 151955
+  },
+  "P01375": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01375-F1-model_v6.pdb",
+    "path": "server/library-models/P01375.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:03.724Z",
+    "length": 233,
+    "sequenceHash": "8625b8e5664220caffd8c457d023faa6156bab712d487986eaeab87c99b668e5",
+    "bytes": 151793
+  },
+  "P02741": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P02741-F1-model_v6.pdb",
+    "path": "server/library-models/P02741.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:03.774Z",
+    "length": 224,
+    "sequenceHash": "fb7dea1063ab70b6065e03320c282f88e2b41fdd90cee9cc399d7a7f02c9aaa1",
+    "bytes": 148796
+  },
+  "P01732": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01732-F1-model_v6.pdb",
+    "path": "server/library-models/P01732.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:04.132Z",
+    "length": 235,
+    "sequenceHash": "ff7cd0b8004f0885dcc51de5b2a080fcc5d6888449c79ce2a57f791251041021",
+    "bytes": 152198
+  },
+  "P10415": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P10415-F1-model_v6.pdb",
+    "path": "server/library-models/P10415.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:04.934Z",
+    "length": 239,
+    "sequenceHash": "fff13b41ef65181ecfd036c714d8c453d73781b4e2a5bd73a6cbe02d9829fb19",
+    "bytes": 155843
+  },
+  "P01138": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01138-F1-model_v6.pdb",
+    "path": "server/library-models/P01138.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:04.973Z",
+    "length": 241,
+    "sequenceHash": "18790819ce711a8f61a2f25fdd0492030951e4c8d1ac71e40a3d279313bb186a",
+    "bytes": 159164
+  },
+  "Q15848": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-Q15848-F1-model_v6.pdb",
+    "path": "server/library-models/Q15848.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:05.695Z",
+    "length": 244,
+    "sequenceHash": "0cd6bacadafe49919051c85c610b36b7d834e296ef5a6fcf9ca5d22f59799b00",
+    "bytes": 156572
+  },
+  "P23560": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P23560-F1-model_v6.pdb",
+    "path": "server/library-models/P23560.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:06.427Z",
+    "length": 247,
+    "sequenceHash": "262e20d9ce444a3c564f51cdc05ff049260a16257614d2c654aace1e9cfaeafd",
+    "bytes": 162971
+  },
+  "P60174": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P60174-F1-model_v6.pdb",
+    "path": "server/library-models/P60174.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:06.534Z",
+    "length": 249,
+    "sequenceHash": "1b8803dc85035ecd8f315290ba582a78e9c31ddafda53441b1dc67c488337787",
+    "bytes": 157544
+  },
+  "P04156": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P04156-F1-model_v6.pdb",
+    "path": "server/library-models/P04156.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:06.987Z",
+    "length": 253,
+    "sequenceHash": "956f05d9f4f97097b3c9e516ea2bb84a81d25ddb9b7f4786db567a16e0a48c9b",
+    "bytes": 163214
+  },
+  "P18669": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P18669-F1-model_v6.pdb",
+    "path": "server/library-models/P18669.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:07.644Z",
+    "length": 254,
+    "sequenceHash": "cf44984a930bc34a258af48ca94cb2e4ffaa34f44ef859a318c7c491dd44d5bb",
+    "bytes": 170099
+  },
+  "P12004": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P12004-F1-model_v6.pdb",
+    "path": "server/library-models/P12004.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:08.498Z",
+    "length": 261,
+    "sequenceHash": "9dec884956b52202741953caaa537916ad6312352334832dd7a3581d560d8966",
+    "bytes": 168398
+  },
+  "P28074": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P28074-F1-model_v6.pdb",
+    "path": "server/library-models/P28074.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:09.010Z",
+    "length": 263,
+    "sequenceHash": "d51769f1fd8c7d082bf067d8883366652c3d45937df67ae81a32497251aa8017",
+    "bytes": 167993
+  },
+  "P25786": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P25786-F1-model_v6.pdb",
+    "path": "server/library-models/P25786.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:09.560Z",
+    "length": 263,
+    "sequenceHash": "4368b6ca2d41eea9f7d39396d3054e380555496e57d607818ca26db0d4627422",
+    "bytes": 173663
+  },
+  "P01189": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01189-F1-model_v6.pdb",
+    "path": "server/library-models/P01189.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:10.098Z",
+    "length": 267,
+    "sequenceHash": "d8e9f89ca218acaf9b84a84f3ac92d8d35bda2fd1c2ac33c5fe143299098c67c",
+    "bytes": 172691
+  },
+  "P01584": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01584-F1-model_v6.pdb",
+    "path": "server/library-models/P01584.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:11.006Z",
+    "length": 269,
+    "sequenceHash": "b418f70224777134a1f0353cbb08098e62eee040839bebd2320e4222211eb581",
+    "bytes": 180386
+  },
+  "P02647": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P02647-F1-model_v6.pdb",
+    "path": "server/library-models/P02647.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:11.141Z",
+    "length": 267,
+    "sequenceHash": "20bd84ee6389e0b308a703dbeac0fef73e30d29df50f52e042d07f0fd84f710e",
+    "bytes": 181439
+  },
+  "P29972": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P29972-F1-model_v6.pdb",
+    "path": "server/library-models/P29972.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:11.540Z",
+    "length": 269,
+    "sequenceHash": "8aaa3dd189e99d4f3e31d0cd954bbab120f3c76b37754400d84903bf93690fcf",
+    "bytes": 168479
+  },
+  "O95760": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-O95760-F1-model_v6.pdb",
+    "path": "server/library-models/O95760.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:12.231Z",
+    "length": 270,
+    "sequenceHash": "366784cc84122a70558c9c7a58cf9b683abbf9ab00110cd6a2731f38ab80ffc8",
+    "bytes": 180143
+  },
+  "P42574": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P42574-F1-model_v6.pdb",
+    "path": "server/library-models/P42574.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:12.696Z",
+    "length": 277,
+    "sequenceHash": "81962b47787bfaba76936dd091396e21617e3f444f9efac4085cd2ac133f56d2",
+    "bytes": 185003
+  },
+  "P21912": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P21912-F1-model_v6.pdb",
+    "path": "server/library-models/P21912.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:13.571Z",
+    "length": 280,
+    "sequenceHash": "c91a4336a1c050f5292f28f762b4d221c8e501da8e8ed83be2277fd7c4fd9c2c",
+    "bytes": 184598
+  },
+  "P09493": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P09493-F1-model_v6.pdb",
+    "path": "server/library-models/P09493.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:13.787Z",
+    "length": 284,
+    "sequenceHash": "4f8544a27d9f5c1597eb9356f48558793ad8aeacd62fbb6b7b80f5f9b123fb37",
+    "bytes": 191078
+  },
+  "Q15116": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-Q15116-F1-model_v6.pdb",
+    "path": "server/library-models/Q15116.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:14.130Z",
+    "length": 288,
+    "sequenceHash": "c0f5745899a44e73098e606f4e09050e0b63f9b4f00cab49981806296b53d591",
+    "bytes": 186623
+  },
+  "Q9NZQ7": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-Q9NZQ7-F1-model_v6.pdb",
+    "path": "server/library-models/Q9NZQ7.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:15.374Z",
+    "length": 290,
+    "sequenceHash": "b1b17c7fca3cbab15bc66b90bd4c07f73617cb5a03db105b0a38084fe7bca48b",
+    "bytes": 195290
+  },
+  "P06748": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P06748-F1-model_v6.pdb",
+    "path": "server/library-models/P06748.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:15.566Z",
+    "length": 294,
+    "sequenceHash": "5e7fe8420d821b439b7c0323e70a046980c0264ac0b57440fdc6e6b8d8f969db",
+    "bytes": 190511
+  },
+  "P24385": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P24385-F1-model_v6.pdb",
+    "path": "server/library-models/P24385.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:15.721Z",
+    "length": 295,
+    "sequenceHash": "e4d347c11b0569608066e36f7f033d7acab8e314176cf69b48c011a7eb55c432",
+    "bytes": 196262
+  },
+  "P45379": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P45379-F1-model_v6.pdb",
+    "path": "server/library-models/P45379.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:16.816Z",
+    "length": 298,
+    "sequenceHash": "b34498fd579092007035d5f39cd0f2fa7a6e0549dbbc1961e36165e979a6d046",
+    "bytes": 210113
+  },
+  "P24941": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P24941-F1-model_v6.pdb",
+    "path": "server/library-models/P24941.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:17.119Z",
+    "length": 298,
+    "sequenceHash": "fe22d91e18cd544a85d7c768cd864172200252df906b774d890dc103224f7c8d",
+    "bytes": 200069
+  },
+  "P09486": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P09486-F1-model_v6.pdb",
+    "path": "server/library-models/P09486.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:17.504Z",
+    "length": 303,
+    "sequenceHash": "83e4903637013a7105117caf22702db6d97a4decd94ca79cf33a334310086771",
+    "bytes": 202499
+  },
+  "P11802": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P11802-F1-model_v6.pdb",
+    "path": "server/library-models/P11802.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:18.416Z",
+    "length": 303,
+    "sequenceHash": "94f997e8d7d44225d61d08b97659620e755c3a48269a7711847ad349a9125830",
+    "bytes": 198368
+  },
+  "P10451": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P10451-F1-model_v6.pdb",
+    "path": "server/library-models/P10451.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:18.704Z",
+    "length": 314,
+    "sequenceHash": "7b95e3678367f3bff34ee42c83e8137ad9888f41e2af7334f6e4dea8c72455e3",
+    "bytes": 207440
+  },
+  "P08758": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P08758-F1-model_v6.pdb",
+    "path": "server/library-models/P08758.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:19.856Z",
+    "length": 320,
+    "sequenceHash": "86ec3cec1141fbb81dd9239d3ab357e54f9230f1798f7a3a6282f3b53bc9fe78",
+    "bytes": 210518
+  },
+  "P02649": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P02649-F1-model_v6.pdb",
+    "path": "server/library-models/P02649.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:20.230Z",
+    "length": 317,
+    "sequenceHash": "eddd8b84fbb094df0b4067ca1d0b9b137ddaee4f8b3a548fcff5152e92a4dd4b",
+    "bytes": 211571
+  },
+  "P05412": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P05412-F1-model_v6.pdb",
+    "path": "server/library-models/P05412.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:20.670Z",
+    "length": 331,
+    "sequenceHash": "e270b69d5cad9233c44e1cb8d342e1498eaa49ad454703f9eff1a4329acd3e1c",
+    "bytes": 208655
+  },
+  "P00338": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P00338-F1-model_v6.pdb",
+    "path": "server/library-models/P00338.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:21.341Z",
+    "length": 332,
+    "sequenceHash": "01a94f11705e76d6747b6e29529607e32c7dac0df85b78165c8fbc95731e31e5",
+    "bytes": 214730
+  },
+  "P04406": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P04406-F1-model_v6.pdb",
+    "path": "server/library-models/P04406.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:21.454Z",
+    "length": 335,
+    "sequenceHash": "4b2c2bd32a59c45cd89bf42b340c41f03a8517f2fd427d837cfa76b63742ffee",
+    "bytes": 211409
+  },
+  "P20226": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P20226-F1-model_v6.pdb",
+    "path": "server/library-models/P20226.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:22.579Z",
+    "length": 339,
+    "sequenceHash": "c8e9eda88b795f6a6e24ed62a85b5352d91e466715ae0c4f319bc190669137e0",
+    "bytes": 220643
+  },
+  "P40926": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P40926-F1-model_v6.pdb",
+    "path": "server/library-models/P40926.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:23.014Z",
+    "length": 338,
+    "sequenceHash": "0a6342776d21661604a4528bcb4ab8e590387d27b1f3eba94c52c7deb6255ed2",
+    "bytes": 207683
+  },
+  "P25685": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P25685-F1-model_v6.pdb",
+    "path": "server/library-models/P25685.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:23.154Z",
+    "length": 340,
+    "sequenceHash": "ab4a5690818e90013f7bb0453a544913c73db355fa862c04d2ea804879e64ef7",
+    "bytes": 223316
+  },
+  "P08100": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P08100-F1-model_v6.pdb",
+    "path": "server/library-models/P08100.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:24.162Z",
+    "length": 348,
+    "sequenceHash": "b59611b13c3509dcbb28613b8c35f400f97e67788dcf416dce0511a576c347c1",
+    "bytes": 227933
+  },
+  "O15527": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-O15527-F1-model_v6.pdb",
+    "path": "server/library-models/O15527.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:24.595Z",
+    "length": 345,
+    "sequenceHash": "24d7cbbb415a002f4cca3e77f769c4ffffcbe3412b200eeccb254d5129112756",
+    "bytes": 227690
+  },
+  "P61073": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P61073-F1-model_v6.pdb",
+    "path": "server/library-models/P61073.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:25.037Z",
+    "length": 352,
+    "sequenceHash": "745dbb36c09682458fa172f0f7c03032517c82c090ad360605494be94709518b",
+    "bytes": 233522
+  },
+  "P28482": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P28482-F1-model_v6.pdb",
+    "path": "server/library-models/P28482.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:25.987Z",
+    "length": 360,
+    "sequenceHash": "1670aefbe2d9baf3412d23252180a37554c5647a0ad5cb1fbd06bb18417aee49",
+    "bytes": 242351
+  },
+  "P00325": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P00325-F1-model_v6.pdb",
+    "path": "server/library-models/P00325.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:26.914Z",
+    "length": 375,
+    "sequenceHash": "cabb374d5ce7c43473ffc2f9879784f2410d2eba561f94651c732f240b6590aa",
+    "bytes": 232145
+  },
+  "P04439": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P04439-F1-model_v6.pdb",
+    "path": "server/library-models/P04439.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:27.289Z",
+    "length": 365,
+    "sequenceHash": "7b02f3d954c7c3f2e4745b0e62dbcfaf734b97c45b3e54edc23b1a72d30ca8ad",
+    "bytes": 239273
+  },
+  "P08571": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P08571-F1-model_v6.pdb",
+    "path": "server/library-models/P08571.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:28.303Z",
+    "length": 375,
+    "sequenceHash": "fda1f9067d25694b653751bb70dac02b6599238f10d69ab7e5848580bcff073e",
+    "bytes": 234008
+  },
+  "P60709": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P60709-F1-model_v6.pdb",
+    "path": "server/library-models/P60709.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:29.622Z",
+    "length": 375,
+    "sequenceHash": "d498c40159d7c993d9e7e36afbe2f4921d5e81e6ab08d5388cbab47cc0234a92",
+    "bytes": 243161
+  },
+  "P01100": {
+    "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P01100-F1-model_v6.pdb",
+    "path": "server/library-models/P01100.pdb",
+    "modelVersion": 6,
+    "fetchedAt": "2026-11-09T09:25:29.730Z",
+    "length": 380,
+    "sequenceHash": "908a688d4ee48e4069571a607c93ca51af1e0b24707c5e542f0392f01a44229b",
+    "bytes": 237248
+  }
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "P01308",
+    "gene": "INS",
+    "title": "胰岛素",
+    "category": "代谢与激素",
+    "subtitle": "餐后血糖的调节信号",
+    "summary": "胰岛素由胰岛 β 细胞产生，帮助协调葡萄糖利用与能量储存。",
+    "medical": "糖尿病治疗中的胰岛素制剂用于补充或替代体内不足的胰岛素作用。",
+    "life": "胰岛素前体需要经过加工才形成成熟激素；前体预测模型不能直接代表成熟活性复合体。",
+    "source": "https://www.uniprot.org/uniprotkb/P01308/entry",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "id": "P69905",
+    "gene": "HBA1",
+    "title": "血红蛋白 α 链",
+    "category": "氧气运输",
+    "subtitle": "红细胞中的氧气运输伙伴",
+    "summary": "血红蛋白由多条珠蛋白链与血红素共同组成，参与血液中氧气的运输。",
+    "medical": "血红蛋白相关基因的变异与部分血红蛋白病有关。",
+    "life": "血红蛋白与肌红蛋白分工不同，前者主要运输氧气，后者在肌肉中参与储氧。",
+    "source": "https://www.uniprot.org/uniprotkb/P69905/entry",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "id": "P02144",
+    "gene": "MB",
+    "title": "肌红蛋白",
+    "category": "氧气运输",
+    "subtitle": "肌肉里的氧气储备",
+    "summary": "肌红蛋白是一种结合血红素的蛋白质，参与肌肉中的氧储存与扩散。",
+    "medical": "临床检测可涉及肌肉损伤相关的肌红蛋白变化，单项结果需结合具体情况解释。",
+    "life": "肉的颜色与肌红蛋白及其化学状态有关，并不能单凭颜色判断食品安全。",
+    "source": "https://www.uniprot.org/uniprotkb/P02144/entry",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "id": "P01857",
+    "gene": "IGHG1",
+    "title": "免疫球蛋白 G1 恒定区",
+    "category": "免疫与抗体",
+    "subtitle": "抗体如何传递免疫信号",
+    "summary": "IgG 抗体既能识别目标，也能通过恒定区与免疫系统其他成员协作。",
+    "medical": "IgG 类抗体是许多抗体药物的重要分子框架。",
+    "life": "这里的条目是一条恒定区序列，单链预测结构不等于完整 Y 形抗体。",
+    "source": "https://www.uniprot.org/uniprotkb/P01857/entry",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "id": "P04637",
+    "gene": "TP53",
+    "title": "肿瘤抑制蛋白 p53",
+    "category": "肿瘤相关",
+    "subtitle": "细胞应激中的调控者",
+    "summary": "p53 是一种转录调控蛋白，参与细胞应激、细胞周期与凋亡等过程。",
+    "medical": "TP53 变异在多类肿瘤中受到研究，具体变异的意义需结合证据判断。",
+    "life": "低置信度末端也可能拥有调控功能，结构预测分值不是功能开关。",
+    "source": "https://www.uniprot.org/uniprotkb/P04637/entry",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "id": "P02452",
+    "gene": "COL1A1",
+    "title": "I 型胶原蛋白 α1 链",
+    "category": "结构蛋白",
+    "subtitle": "连接组织的分子纤维",
+    "summary": "I 型胶原是骨、皮肤与肌腱等组织的重要细胞外基质成分。",
+    "medical": "胶原相关基因变异与部分遗传性结缔组织疾病有关。",
+    "life": "成熟胶原的三股螺旋由多条链组成，单链预测不展示完整纤维。",
+    "source": "https://www.uniprot.org/uniprotkb/P02452/entry",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "id": "Q9BYF1",
+    "gene": "ACE2",
+    "title": "血管紧张素转换酶 2",
+    "category": "代谢与激素",
+    "subtitle": "兼具酶功能与受体角色",
+    "summary": "ACE2 是参与肾素—血管紧张素系统调节的酶，也可作为某些冠状病毒的细胞进入受体。",
+    "medical": "其酶活性与受体作用是不同层面的研究问题。",
+    "life": "蛋白质的某一受体角色，不会概括它在人体中的全部功能。",
+    "source": "https://www.uniprot.org/uniprotkb/Q9BYF1/entry",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "id": "P12931",
+    "gene": "SRC",
+    "title": "SRC 激酶",
+    "category": "信号转导",
+    "subtitle": "细胞信号网络中的接力者",
+    "summary": "SRC 是非受体酪氨酸激酶，含 SH3、SH2 与激酶结构域，参与细胞信号转导。",
+    "medical": "SRC 家族信号与肿瘤等疾病的研究和靶向药物开发有关。",
+    "life": "模块化结构让同一蛋白质能完成识别、结合和催化等不同任务。",
+    "source": "https://www.uniprot.org/uniprotkb/P12931/entry",
+    "editedAt": "2026-11-09"
+  },
+  {
+    "id": "P02768",
+    "gene": "ALB",
+    "title": "血清白蛋白",
+    "category": "运输与稳态",
+    "subtitle": "血浆中的多用途运输员",
+    "summary": "白蛋白帮助维持血浆胶体渗透压，并运输脂肪酸等多类分子。",
+    "medical": "血清白蛋白检测是常见的临床检验项目，数值变化可能涉及多种因素。",
+    "life": "白蛋白不负责像血红蛋白那样运输氧气；它的运输对象不同。",
+    "source": "https://www.uniprot.org/uniprotkb/P02768/entry",
+    "editedAt": "2026-11-09"
+  }
+]

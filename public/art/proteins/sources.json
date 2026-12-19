@@ -1,0 +1,32 @@
+[
+  {
+    "id": "P12931",
+    "source": {
+      "uniprot": "https://www.uniprot.org/uniprotkb/P12931/entry",
+      "alphafold": "https://alphafold.ebi.ac.uk/entry/P12931",
+      "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P12931-F1-model_v6.pdb",
+      "downloadedAt": "2026-11-05T11:27:52.006Z"
+    },
+    "render": "3Dmol.js, local AlphaFold model, cartoon, pLDDT palette"
+  },
+  {
+    "id": "P02144",
+    "source": {
+      "uniprot": "https://www.uniprot.org/uniprotkb/P02144/entry",
+      "alphafold": "https://alphafold.ebi.ac.uk/entry/P02144",
+      "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P02144-F1-model_v6.pdb",
+      "downloadedAt": "2026-11-05T11:27:52.786Z"
+    },
+    "render": "3Dmol.js, local AlphaFold model, cartoon, pLDDT palette"
+  },
+  {
+    "id": "P04637",
+    "source": {
+      "uniprot": "https://www.uniprot.org/uniprotkb/P04637/entry",
+      "alphafold": "https://alphafold.ebi.ac.uk/entry/P04637",
+      "pdbUrl": "https://alphafold.ebi.ac.uk/files/AF-P04637-F1-model_v6.pdb",
+      "downloadedAt": "2026-11-05T11:27:54.341Z"
+    },
+    "render": "3Dmol.js, local AlphaFold model, cartoon, pLDDT palette"
+  }
+]

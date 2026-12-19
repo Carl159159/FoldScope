@@ -1,0 +1,32 @@
+import {writeFileSync,mkdirSync} from 'node:fs';
+mkdirSync('content',{recursive:true});mkdirSync('public/art',{recursive:true});
+const curated=[
+['P01308','INS','胰岛素','代谢与激素','餐后血糖的调节信号','胰岛素由胰岛 β 细胞产生，帮助协调葡萄糖利用与能量储存。','糖尿病治疗中的胰岛素制剂用于补充或替代体内不足的胰岛素作用。','胰岛素前体需要经过加工才形成成熟激素；前体预测模型不能直接代表成熟活性复合体。'],
+['P69905','HBA1','血红蛋白 α 链','氧气运输','红细胞中的氧气运输伙伴','血红蛋白由多条珠蛋白链与血红素共同组成，参与血液中氧气的运输。','血红蛋白相关基因的变异与部分血红蛋白病有关。','血红蛋白与肌红蛋白分工不同，前者主要运输氧气，后者在肌肉中参与储氧。'],
+['P02144','MB','肌红蛋白','氧气运输','肌肉里的氧气储备','肌红蛋白是一种结合血红素的蛋白质，参与肌肉中的氧储存与扩散。','临床检测可涉及肌肉损伤相关的肌红蛋白变化，单项结果需结合具体情况解释。','肉的颜色与肌红蛋白及其化学状态有关，并不能单凭颜色判断食品安全。'],
+['P01857','IGHG1','免疫球蛋白 G1 恒定区','免疫与抗体','抗体如何传递免疫信号','IgG 抗体既能识别目标，也能通过恒定区与免疫系统其他成员协作。','IgG 类抗体是许多抗体药物的重要分子框架。','这里的条目是一条恒定区序列，单链预测结构不等于完整 Y 形抗体。'],
+['P04637','TP53','肿瘤抑制蛋白 p53','肿瘤相关','细胞应激中的调控者','p53 是一种转录调控蛋白，参与细胞应激、细胞周期与凋亡等过程。','TP53 变异在多类肿瘤中受到研究，具体变异的意义需结合证据判断。','低置信度末端也可能拥有调控功能，结构预测分值不是功能开关。'],
+['P02452','COL1A1','I 型胶原蛋白 α1 链','结构蛋白','连接组织的分子纤维','I 型胶原是骨、皮肤与肌腱等组织的重要细胞外基质成分。','胶原相关基因变异与部分遗传性结缔组织疾病有关。','成熟胶原的三股螺旋由多条链组成，单链预测不展示完整纤维。'],
+['Q9BYF1','ACE2','血管紧张素转换酶 2','代谢与激素','兼具酶功能与受体角色','ACE2 是参与肾素—血管紧张素系统调节的酶，也可作为某些冠状病毒的细胞进入受体。','其酶活性与受体作用是不同层面的研究问题。','蛋白质的某一受体角色，不会概括它在人体中的全部功能。'],
+['P12931','SRC','SRC 激酶','信号转导','细胞信号网络中的接力者','SRC 是非受体酪氨酸激酶，含 SH3、SH2 与激酶结构域，参与细胞信号转导。','SRC 家族信号与肿瘤等疾病的研究和靶向药物开发有关。','模块化结构让同一蛋白质能完成识别、结合和催化等不同任务。'],
+['P02768','ALB','血清白蛋白','氧气运输','血浆中的多用途运输员','白蛋白帮助维持血浆胶体渗透压，并运输脂肪酸等多类分子。','血清白蛋白检测是常见的临床检验项目，数值变化可能涉及多种因素。','白蛋白不负责像血红蛋白那样运输氧气；它的运输对象不同。']
+].map(([id,gene,title,category,subtitle,summary,medical,life])=>({id,gene,title,category,subtitle,summary,medical,life,source:`https://www.uniprot.org/uniprotkb/${id}/entry`,editedAt:'2026-11-09'}));
+curated.find(p=>p.id==='P02768').category='代谢与激素';
+const articles=[
+['dna','基因与 DNA：生命信息写在哪里？','生命基础','从四种碱基出发，认识遗传信息的存储方式。',[['DNA 像一部可复制的信息长卷','DNA 是由核苷酸连接而成的分子，通常以双螺旋形式存在。A、T、C、G 四类碱基的排列携带遗传信息。互补链之间的配对为复制提供了模板。'],['基因不是一对一的性状开关','基因是产生功能性 RNA 或蛋白质产物所需的 DNA 信息单位。基因的表达受到环境、细胞类型与调控网络影响，多数复杂性状并不是由单个基因独立决定。'],['从信息到产物','蛋白质编码基因先转录为 RNA，随后翻译产生多肽链。也有许多 RNA 本身就执行功能，不会被翻译成蛋白质。']], 'https://www.genome.gov/genetics-glossary/Deoxyribonucleic-Acid'],
+['protein','蛋白质是什么：会折叠的生命工具','生命基础','从氨基酸序列，到运输、催化与信号传递。',[['一条链，许多可能','蛋白质由氨基酸通过肽键连接形成。序列影响其折叠与相互作用；细胞环境、化学修饰和结合伙伴也可能改变它的状态。'],['结构如何帮助功能','酶的活性区域能够帮助化学反应进行，血红蛋白结合并运输氧气，抗体参与免疫识别。理解功能往往需要同时观察结构、实验和所在的生物学环境。'],['认识真实的三维模型','飘带显示整体折叠，球棍帮助观察局部原子，分子表面展示分子的外形。它们是同一套坐标的不同表示，而不是不同的实验结果。']], 'https://www.rcsb.org/'],
+['sequencing','测序：如何读出生命的字母','技术方法','把 DNA 分子的信号，转成可以分析的序列。',[['从信号到序列','测序技术根据不同原理读取核酸信息。原始信号经过计算处理转成碱基序列，通常同时附带质量信息；读出的片段称为 reads。'],['短读长与长读长','短读长技术通常一次读取较短片段，长读长技术有助于跨越重复区域并连接更长的基因组区段。选择方法需要考虑样本、成本、准确度和研究问题。'],['测完还要分析','质量控制、比对或组装、变异识别与注释是常见后续步骤。参考基因组帮助定位片段，但本身并不代表每个人的完整遗传多样性。']], 'https://www.genome.gov/about-genomics/fact-sheets/Sequencing-Human-Genome-cost'],
+['alignment','序列比对：在字母之间寻找关系','技术方法','认识相同、替换与缺口，理解序列相似性的意义。',[['让相似位置对齐','序列比对通过排列两条或多条序列，寻找相对应的位置。替换评分与缺口代价帮助算法比较不同的对齐方案。'],['整体与局部','全局比对关注整条序列的对应，局部比对寻找相似的片段。研究问题不同，适合的算法和参数也不同。'],['相似性不是全部证据','序列相似可以帮助提出功能或演化关系的假设。覆盖度、统计显著性、结构、实验和生物学背景都应纳入判断。']], 'https://blast.ncbi.nlm.nih.gov/Blast.cgi'],
+['databases','UniProt、PDB 与 AlphaFold：三张地图','数据工具','分清序列、实验结构和预测结构各自回答的问题。',[['UniProt：围绕蛋白质的知识条目','UniProt 整理蛋白质序列、功能和区域等信息。Reviewed 条目经人工审校，但具体注释仍需要查看证据和版本。'],['PDB：实验结构的档案','PDB 收录通过晶体学、冷冻电镜、核磁共振等方法获得的结构。实验模型也可能缺少柔性区域，编号不一定与完整序列一一对应。'],['AlphaFold DB：计算预测的结构','AlphaFold DB 提供预测结构及置信度信息。它能帮助提出结构假设，但不能替代所有实验，也不能保证呈现蛋白质在细胞中的全部状态。']], 'https://www.uniprot.org/help'],
+['plddt','读懂 pLDDT：模型在哪些地方更有把握？','结构解读','蓝色与橙色背后，是局部结构预测的置信度。',[['一段一段地看','pLDDT 的范围通常为 0–100，用于描述模型对局部结构的预测置信度。在 AlphaFold 文件中，它常保存在传统 B-factor 字段中，但含义与实验温度因子不同。'],['颜色的参考意义','通常 >90 为很高置信度，70–90 为较高置信度，50–70 较低，<50 很低。阈值用于辅助阅读，分值在边界附近不会突然改变结构的真实状态。'],['分值之外的问题','低分区域可能柔性较大或依赖结合伙伴；高分也不能单独保证多个结构域相对位置正确。研究区域之间的相对位置时，可结合 PAE 与其他证据。']], 'https://alphafold.ebi.ac.uk/faq']
+].map(([id,title,category,summary,sections,source],i)=>({id,title,category,summary,sections:sections.map(([heading,text])=>({heading,text})),source,minutes:4+i%3,editedAt:'2026-11-09',art:i%3}));
+const news=[
+['nobel-2024','2024 年诺贝尔化学奖聚焦蛋白质设计与结构预测','科学里程碑','2024-10-09','Nobel Prize','计算蛋白质设计与结构预测受到表彰，展示了计算方法连接分子信息与空间结构的潜力。','https://www.nobelprize.org/prizes/chemistry/2024/press-release/'],
+['alphafold3','AlphaFold 3：从蛋白质走向分子相互作用','结构预测','2024-05-08','Nature','研究将结构预测扩展到包含多类生物分子的体系。理解预测结果仍需要结合模型置信度和实验。','https://www.nature.com/articles/s41586-024-07487-w'],
+['rfdiffusion','RFdiffusion：用扩散模型探索蛋白质设计','蛋白质设计','2023-07-11','Nature','研究展示了利用扩散模型生成蛋白质结构的路线，为按目标设计分子提供计算工具。','https://www.nature.com/articles/s41586-023-06415-8'],
+['pangenome','人类泛基因组：参考序列走向更多样的地图','基因组学','2023-05-10','NHGRI','泛基因组参考尝试纳入更多人的遗传多样性，帮助研究单一线性参考难以表达的差异。','https://www.genome.gov/news/news-release/scientists-release-a-new-human-pangenome-reference'],
+['t2t','从端粒到端粒：补齐人类基因组的空白','基因组学','2022-03-31','NHGRI','T2T 联盟借助新技术完成了一个人类基因组的无间隙序列，为此前难以分析的区域提供参考。','https://www.genome.gov/news/news-release/researchers-generate-the-first-complete-gapless-sequence-of-a-human-genome'],
+['alphafold-db','AlphaFold DB：把预测结构变成可探索的资源','数据资源','2026-11-09','EMBL-EBI · 编辑导读','从 UniProt 编号进入结构页面，结合逐残基置信度探索蛋白质。这是一则数据库使用导读，日期为编辑日期。','https://alphafold.ebi.ac.uk/faq']
+].map(([id,title,category,date,source,summary,url],i)=>({id,title,category,date,source,summary,url,art:i%3,editedAt:'2026-11-09',body:[summary,'阅读时可以先明确这项工作的研究对象，再区分论文提供的证据、作者的解释和可能的应用方向。点击下方来源可查看研究或机构的完整说明。']}));
+writeFileSync('content/curated.json',JSON.stringify(curated,null,2));writeFileSync('content/articles.json',JSON.stringify(articles,null,2));writeFileSync('content/news.json',JSON.stringify(news,null,2));
+for(let k=0;k<3;k++){let lines='';for(let i=0;i<38;i++){const y=30+i*7,x=180+Math.sin(i*.38+k)*100,x2=180-Math.sin(i*.38+k)*100;lines+=`<path d="M ${x} ${y} L ${x2} ${y}" stroke="#69dcdb" opacity=".35"/><circle cx="${x}" cy="${y}" r="4" fill="#71e4d7"/><circle cx="${x2}" cy="${y}" r="4" fill="#8c9af8"/>`}writeFileSync(`public/art/science-${k}.svg`,`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320"><defs><radialGradient id="bg"><stop stop-color="${['#17475b','#28365e','#184a49'][k]}"/><stop offset="1" stop-color="#0c1929"/></radialGradient></defs><rect width="420" height="320" fill="url(#bg)"/><g transform="translate(35 0) rotate(${k*20-15} 180 160)">${lines}</g><text x="24" y="295" fill="#9dbacb" font-size="9" font-family="monospace" letter-spacing="3">FOLDSCOPE / ${['MOLECULAR INFORMATION','STRUCTURAL BIOLOGY','GENOMICS'][k]}</text></svg>`)}

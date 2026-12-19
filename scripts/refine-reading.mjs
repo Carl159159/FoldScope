@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+const p='src/pages/Reading.tsx';let s=fs.readFileSync(p,'utf8');
+s="import LearningTask,{lessons,lessonUrl} from '../components/LearningTask';\nimport ImageZoom from '../components/ImageZoom';\n"+s;
+s=s.replace('<div className="editorial-list">{filtered.slice((page-1)*8,page*8).map', '<div className="editorial-list news-curated">{filtered.slice((page-1)*8,page*8).map');
+s=s.replace('src={`/art/science-${a.art}.svg`} alt="生物信息主题示意插画"','src={`/art/learning/${a.id}.svg`} alt={a.title+" · 主题科学图解"}');
+s=s.replace('<span className="inline-link">开始阅读','<span className="lesson-practice">阅读 + 动手观察</span><span className="inline-link">开始阅读');
+s=s.replace('<img className="article-cover" src={\'image\'in item?String(item.image):`/art/science-${item.art}.svg`} alt={\'imageAlt\'in item?String(item.imageAlt):"主题概念示意插画"}/>','<ImageZoom src={\'image\'in item?String(item.image):`/art/learning/${item.id}.svg`} alt={\'imageAlt\'in item?String(item.imageAlt):item.title+" · 科学图解"} credit={\'imageCredit\'in item?String(item.imageCredit):item.id===\'plddt\'?\'真实 p53 / P04637 AlphaFold 坐标投影，非实验结构\':\'FoldScope 主题图解\'}/>');
+const a=s.indexOf('<div className="glossary">'),b=s.indexOf('<div className="source-box">',a);
+if(a<0||b<0)throw Error('glossary missing');
+s=s.slice(0,a)+`{kind==='learn'?<><LearningTask key={id} id={item.id}/><div className="glossary contextual-glossary"><h3>把术语变成一次操作</h3>{(lessons[item.id]?.terms||[]).map(([term,meaning])=><div key={term}><strong>{term}</strong><p>{meaning}</p><Link to={lessonUrl(item.id)}>在对应模型中观察 ↗</Link></div>)}</div></>:<section className="related-exploration"><span className="kicker">CONTINUE IN 3D</span><h2>把阅读延伸到分子世界</h2><p>以下为本站延伸教学案例，不代表原研究使用的对象。</p><Link to="/explore?id=P12931&start=270&end=523">SRC · 观察功能结构域 ↗</Link><Link to="/explore?id=P04637&color=confidence">p53 · 理解预测置信度 ↗</Link></section>}`+s.slice(b);
+s=s.replace('<Link to="/explore">进入结构实验室','<Link to={kind===\'learn\'?lessonUrl(item.id):\'/explore\'}>进入结构实验室');
+fs.writeFileSync(p,s);

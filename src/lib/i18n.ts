@@ -1,0 +1,2 @@
+const resources={zh:{home:'首页',learn:'生信入门',proteins:'蛋白质图鉴',explore:'结构实验室',news:'前沿动态',signin:'登录 / 注册',profile:'个人资料',favorites:'我的收藏',settings:'设置',logout:'退出登录'},en:{home:'Home',learn:'Learn',proteins:'Proteins',explore:'3D Explorer',news:'Discover',signin:'Sign in / Register',profile:'Profile',favorites:'My favorites',settings:'Settings',logout:'Sign out'}};
+export const translator=(language:string)=>(key:keyof typeof resources.zh)=>resources[language==='en'?'en':'zh'][key];
