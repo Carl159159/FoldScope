@@ -4,6 +4,7 @@ import {ArrowDown,ArrowLeft,ArrowRight,Pause,Play,RotateCcw} from 'lucide-react'
 import {useSession} from '../lib/session'
 import {bridgeToLab} from './dive'
 import {primeModel} from '../lib/api'
+import {loadMoleculeEngine} from '../lib/moleculeEngine'
 import {useSea} from './Sea'
 import TidalModel from './TidalModel'
 import SilverTitle from './SilverTitle'
@@ -50,7 +51,11 @@ export default function Opening(){
     sea.setStage({entered:!intro,paused:paused&&!diving,diving})
     return ()=>sea.setStage({entered:true,paused:false,diving:false})
   },[sea,intro,paused,diving])
-  const primeLab=()=>{ primeModel(sample.id);void import('../pages/Explorer').catch(()=>{}) }
+  const primeLab=()=>{
+    primeModel(sample.id)
+    void loadMoleculeEngine().catch(()=>{})
+    void import('../pages/Explorer').catch(()=>{})
+  }
   const enter=useCallback(()=>{
     if(!intro||diving)return
     window.scrollTo({top:0,behavior:'instant'})

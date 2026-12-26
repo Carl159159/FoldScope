@@ -16,7 +16,7 @@ export default function LearningTask({id}: {id: string}) {
   const [answer, setAnswer] = useState('');
   const alignment = id === 'alignment';
   const choices = alignment ? ['仅有替换', '有缺口，也有替换', '完全相同'] : ['碱基识别', '三维渲染', '结构旋转'];
-  return <section className="learning-task" id="observe">
+  return <section className="learning-task" id="observe" tabIndex={-1}>
     <span className="folio-flag">观察任务</span>
     <h2>{a.title}</h2>
     <p>{a.goal}</p>

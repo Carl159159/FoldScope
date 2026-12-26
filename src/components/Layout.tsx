@@ -13,6 +13,27 @@ export default function Layout(){
  const {user,prefs,logout,setPrefs}=useSession(),{pathname}=useLocation(),t=translator(prefs.language);
  useEffect(()=>{const check=()=>setScrolled(window.scrollY>38);check();window.addEventListener('scroll',check,{passive:true});return()=>window.removeEventListener('scroll',check)},[pathname]);
  const account=useRef<HTMLDivElement>(null),trigger=useRef<HTMLButtonElement>(null);
+ const menu=useRef<HTMLButtonElement>(null),navigation=useRef<HTMLElement>(null);
+ useEffect(()=>{
+  if(!open)return;
+  const first=navigation.current?.querySelector<HTMLElement>('a[aria-current="page"]')||navigation.current?.querySelector<HTMLElement>('a');
+  first?.focus({preventScroll:true});
+  const outside=(e:Event)=>{
+   if(!navigation.current?.contains(e.target as Node)&&!menu.current?.contains(e.target as Node))setOpen(false);
+  };
+  const escape=(e:globalThis.KeyboardEvent)=>{
+   if(e.key!=='Escape')return;
+   e.preventDefault();setOpen(false);menu.current?.focus({preventScroll:true});
+  };
+  document.addEventListener('keydown',escape);
+  document.addEventListener('pointerdown',outside);
+  document.addEventListener('focusin',outside);
+  return()=>{
+   document.removeEventListener('keydown',escape);
+   document.removeEventListener('pointerdown',outside);
+   document.removeEventListener('focusin',outside);
+  };
+ },[open]);
  useEffect(()=>{setOpen(false);setAccountOpen(false);window.scrollTo({top:0,behavior:'instant'})},[pathname]);
  useEffect(()=>{
   const close=(e:PointerEvent)=>{if(!account.current?.contains(e.target as Node))setAccountOpen(false)};
@@ -34,7 +55,7 @@ export default function Layout(){
  return <Sea>
   <header className={'site-header pearl-head'+(pathname==='/'&&!scrolled?' over-tide':'')}>
    <Link className="site-logo" to="/" aria-label="FoldScope 首页"><img src="/silver.svg" alt="" width="38" height="38"/><strong>Fold<span>Scope</span></strong></Link>
-   <nav id="main-navigation" aria-label="主导航" className={open?'site-nav open':'site-nav'} onKeyDown={e=>{if(e.key==='Escape')setOpen(false)}}>
+   <nav ref={navigation} id="main-navigation" aria-label="主导航" className={open?'site-nav open':'site-nav'}>
     {links.map(([to,key])=><NavLink key={to} to={to} end={to==='/'} onClick={()=>setOpen(false)}>{t(key)}</NavLink>)}
    </nav>
    <div className="header-actions">
@@ -60,7 +81,7 @@ export default function Layout(){
       <button onClick={()=>{logout();setAccountOpen(false)}}>{t('logout')}</button>
      </nav>}
     </div>:<Link className="login-link" to="/login">{t('signin')}</Link>}
-    <button aria-label="展开导航" aria-expanded={open} aria-controls="main-navigation" className="mobile-menu" onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button>
+    <button ref={menu} aria-label={open?'收起导航':'展开导航'} aria-expanded={open} aria-controls="main-navigation" className="mobile-menu" onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button>
    </div>
   </header>
   <SiteMotion/><Outlet/>

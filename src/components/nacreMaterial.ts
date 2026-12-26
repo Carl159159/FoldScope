@@ -4,7 +4,8 @@ import { DoubleSide, ShaderMaterial, Vector2 } from 'three'
 export function nacreMaterial(variant: number) {
   return new ShaderMaterial({
     side: DoubleSide, transparent:true,
-    uniforms:{ colourway:{value:variant}, appear:{value:1}, time:{value:0}, day:{value:-1},cursor:{value:new Vector2()}, signalAge:{value:10} },
+    uniforms:{ colourway:{value:variant}, appear:{value:1}, time:{value:0}, day:{value:-1},cursor:{value:new Vector2()}, signalAge:{value:10},
+      segment:{value:new Vector2(-1,-1)}, residue:{value:-1} },
     vertexShader:`
       attribute vec3 silk;
       varying vec3 vN, vP, vSilk;
@@ -17,7 +18,8 @@ export function nacreMaterial(variant: number) {
       }`,
     fragmentShader:`
       uniform float colourway, appear, time, day, signalAge;
-      uniform vec2 cursor;
+      uniform vec2 cursor, segment;
+      uniform float residue;
       varying vec3 vN, vP, vSilk;
       float shine(vec3 r,vec3 l,float e) { return pow(max(dot(r,normalize(l)),0.),e); }
       void main(){
@@ -48,6 +50,13 @@ export function nacreMaterial(variant: number) {
         float pulse=exp(-pow(abs(path-(signalAge-.48)*.79)*13.,2.));
         c+=vec3(.64,.98,1.)*(pulse*.92+exp(-wave*30.)*.93);
         c+=.006*sin(edge*90.)*sun;
+        if(segment.x>=0.){
+          float inside=smoothstep(segment.x-.002,segment.x,path)*(1.-smoothstep(segment.y,segment.y+.002,path));
+          float spot=1.-smoothstep(.002,.006,abs(path-residue));
+          vec3 amber=mix(vec3(.97,.56,.24),vec3(.84,.34,.07),day);
+          vec3 lit=amber*(.54+.57*diffuse)+c*.28+vec3(.4,.26,.16)*spot;
+          c=mix(c*mix(.74,.9,day),lit,inside);
+        }
         gl_FragColor=vec4(c,smoothstep(0.,.018,wave));
       }`
   })

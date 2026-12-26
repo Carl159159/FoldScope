@@ -24,3 +24,4 @@ import './pearl-reading.css';
 import './pearl-lab.css';
 import './silver.css';
 import './nacre.css';
+import './sequence-preview.css';

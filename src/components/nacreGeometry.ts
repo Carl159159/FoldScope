@@ -2,7 +2,7 @@ import { BufferAttribute, BufferGeometry, CatmullRomCurve3, Vector3 } from 'thre
 import type { Residue } from '../lib/api'
 
 /** A smoothed Cα portrait. Width and colour are illustrative, not structural annotations. */
-export function ribbonGeometry(residues: Residue[]) {
+export function ribbonGeometry(residues: Residue[], origin?:Vector3) {
   const ca = residues.map(p => new Vector3(p.x, p.y, p.z))
   const n = ca.length
   const at = (i:number) => ca[Math.min(n - 1, Math.max(0, i))]
@@ -69,6 +69,10 @@ export function ribbonGeometry(residues: Residue[]) {
   g.setAttribute('position',new BufferAttribute(new Float32Array(positions),3))
   g.setAttribute('silk',new BufferAttribute(new Float32Array(silk),3))
   g.computeVertexNormals()
+  if(origin) {
+    g.computeBoundingBox()
+    g.boundingBox!.getCenter(origin)
+  }
   g.center()
   return g
 }

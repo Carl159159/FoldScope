@@ -1,6 +1,6 @@
 import {useEffect, useState} from 'react';
 import {Link, useNavigate, useParams} from 'react-router-dom';
-import {ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, ChevronDown, Clock, Orbit} from 'lucide-react';
+import {ArrowLeft, ArrowRight, ArrowUpRight, Bookmark, BookOpen, Check, CircleCheck, ChevronDown, Clock, Orbit} from 'lucide-react';
 import articles from '../../content/articles.json';
 import news from '../../content/news.json';
 import PearlChain from '../components/PearlChain';
@@ -12,6 +12,7 @@ import NewsConnections, {exampleUrl} from '../components/NewsConnections';
 import {invalidateSavedItems} from '../components/SavedAction';
 import {useSession} from '../lib/session';
 import {api} from '../lib/api';
+import {chapterLinks, useReadingProgress} from './readingProgress';
 
 export function PageHead({eyebrow,title,description}:{eyebrow:string;title:string;description:string}){
   return <div className="page-head"><span className="kicker">{eyebrow}</span><h1>{title}</h1><p>{description}</p></div>
@@ -72,7 +73,12 @@ const topics: Record<string, string> = {
 };
 
 export function Learn() {
-  const [active, setActive] = useState(0);
+  const {progress, temporary} = useReadingProgress();
+  const last = articles.find(a => a.id === progress.lesson);
+  const resume = last && !progress.read.includes(last.id);
+  const target = resume ? last : articles.find(a => !progress.read.includes(a.id));
+  const anchor = resume ? progress.anchor : '';
+  const [active, setActive] = useState(target ? articles.indexOf(target) : 0);
   const lesson = articles[active];
   const turn = (step: number) => setActive(i => (i + step + articles.length) % articles.length);
   return <main className="site-container folio folio-learn">
@@ -80,6 +86,16 @@ export function Learn() {
       <div><span className="folio-flag">Learning atlas</span><h1>生信入门</h1></div>
       <p>{articles.length} 个章节<span/>{articles.reduce((minutes, a) => minutes + a.minutes, 0)} 分钟<span/>每章附观察任务</p>
     </div>
+    {last && <div className="folio-trail">
+      <div className="folio-progress">
+        <span>{temporary ? '本次' : '本机'}已读 {progress.read.length} / {articles.length} 章</span>
+        <div aria-hidden="true">{articles.map(a => <i key={a.id} className={progress.read.includes(a.id) ? 'read' : ''}/>)}</div>
+      </div>
+      {target ? <Link to={'/learn/' + target.id + (anchor ? '#' + anchor : '')}>
+        <BookOpen size={16}/>{resume ? '继续阅读' : '接着读'} · 第 {articles.indexOf(target) + 1} 章
+        <span>{chapterLinks(target).find(link => link.id === anchor)?.title || target.title}</span>
+      </Link> : <span><CircleCheck size={17}/>全部章节已读</span>}
+    </div>}
     <div className="folio-atlas">
       <section aria-label="章节预览">
         <Link to={'/learn/' + lesson.id} className="folio-plate">
@@ -105,7 +121,9 @@ export function Learn() {
             onPointerEnter={e => { if (e.pointerType === 'mouse') setActive(i) }}>
             <span className="folio-number">{number(i + 1)}</span>
             <div>
-              <span>{a.category}<i/>{a.minutes} 分钟</span>
+              <span>{a.category}<i/>{a.minutes} 分钟
+                {progress.read.includes(a.id) && <em><Check size={13}/>已读</em>}
+              </span>
               <h2>{a.title}</h2>
             </div>
 
@@ -167,21 +185,22 @@ function Figure({item}: {item: Story | Lesson}) {
 }
 
 function Glossary({id}: {id: string}) {
-  return <section className="folio-glossary" id="terms">
+  return <section className="folio-glossary" id="terms" tabIndex={-1}>
     <h2>术语速查</h2>
     {(lessons[id]?.terms || []).map(([term, meaning]) =>
       <div key={term}><strong>{term}</strong><p>{meaning}</p><Link to={lessonUrl(id)}>观察案例</Link></div>)}
   </section>
 }
 
-function Contents({item}: {item: Story | Lesson}) {
+function Contents({item, current}: {item: Story | Lesson; current: string}) {
   const learning = 'sections' in item;
   return <aside className="folio-aside">
     <span className="folio-flag">{learning ? '本章目录' : '原文信息'}</span>
     {learning ? <nav aria-label="本章目录">
-      {item.sections.map((section, i) => <a key={section.heading} href={'#section-' + i}><span>{number(i + 1)}</span>{section.heading}</a>)}
-      <a href="#observe"><span>{number(item.sections.length + 1)}</span>观察任务</a>
-      <a href="#terms"><span>{number(item.sections.length + 2)}</span>术语速查</a>
+      {chapterLinks(item).map((link, i) =>
+        <a key={link.id} href={'#' + link.id} aria-current={current === link.id ? 'location' : undefined}>
+          <span>{number(i + 1)}</span>{link.title}
+        </a>)}
     </nav> : <>
       <a href={item.url} target="_blank" rel="noreferrer">{item.source}<ArrowUpRight size={15}/></a>
       <time dateTime={item.date}>{item.date}</time>
@@ -198,8 +217,10 @@ export function ReadingDetail({kind}: {kind: 'learn' | 'news'}) {
   const items = kind === 'learn' ? articles : news;
   const index = items.findIndex(a => a.id === id);
   const item = items[index], next = items[index + 1];
+  const {progress, toggleRead, current, temporary} = useReadingProgress(kind === 'learn' ? articles[index] : undefined);
   if (!item) return <NotFound/>;
   const learning = 'sections' in item;
+  const read = progress.read.includes(item.id);
   const sectionName = learning ? '生信入门' : '前沿动态';
   return <main className="site-container folio folio-detail">
     <div className="folio-toolbar">
@@ -207,20 +228,31 @@ export function ReadingDetail({kind}: {kind: 'learn' | 'news'}) {
       {learning ? <span>{number(index + 1)} / {number(articles.length)}</span> : <MarkStory key={item.id} story={item}/>}
     </div>
     <div className="folio-columns">
-      <article>
+      <article className={learning ? 'folio-chapter' : undefined}>
         <div className="folio-byline">{item.category}<i/>
           {learning ? <><Clock size={14}/>{item.minutes} 分钟阅读</> : <time dateTime={item.date}>{item.date}</time>}
         </div>
         <h1 className={learning&&id==='protein'?'chain-heading':undefined}>{item.title}</h1>
         <p className="folio-lead">{item.summary}</p>
+        {learning && <nav className="folio-jump" aria-label="章节导航">
+          <a href="#section-0" aria-current={current.startsWith('section-') ? 'location' : undefined}>正文</a>
+          <a href="#observe" aria-current={current === 'observe' ? 'location' : undefined}>观察任务</a>
+          <a href="#terms" aria-current={current === 'terms' ? 'location' : undefined}>术语速查</a>
+        </nav>}
         {learning&&id==='protein'&&<div className="chain-intro"><PearlChain/></div>}
         <Figure item={item}/>
         {learning ? <>
-          {item.sections.map((section, i) => <section id={'section-' + i} key={section.heading}>
+          {item.sections.map((section, i) => <section id={'section-' + i} key={section.heading} tabIndex={-1}>
             <h2>{section.heading}</h2><p>{section.text}</p>
           </section>)}
           <LearningTask key={item.id} id={item.id}/>
           <Glossary id={item.id}/>
+          <div className="folio-completion">
+            <button type="button" aria-pressed={read} onClick={toggleRead}>
+              <CircleCheck size={18}/>{read ? '已读 · 撤销' : '标为已读'}
+            </button>
+            <span role="status">{temporary ? '本次' : '本机'}已读 {progress.read.length} / {articles.length} 章</span>
+          </div>
         </> : <>
           {item.body.map((p, i) => <p key={i}>{p}</p>)}
           <NewsConnections id={item.id}/>
@@ -238,7 +270,7 @@ export function ReadingDetail({kind}: {kind: 'learn' | 'news'}) {
           <ArrowRight size={24} strokeWidth={1.45}/>
         </Link>
       </article>
-      <Contents item={item}/>
+      <Contents item={item} current={current}/>
     </div>
   </main>
 }

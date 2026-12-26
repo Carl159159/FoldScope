@@ -7,6 +7,7 @@ const browser=await chromium.launch({channel:'msedge',headless:true,args:['--ena
 const page=await browser.newPage({viewport:{width:960,height:600}}),sources=[];
 try{
  await page.goto('http://127.0.0.1:5180/',{waitUntil:'networkidle'});
+ await page.addScriptTag({url:'/vendor/3Dmol-min.js'});
  for(const id of ['P12931','P02144','P04637']){
   const pdb=await readFile(`public/data/${id}.pdb`,'utf8');
   const metadata=JSON.parse(await readFile(`public/data/${id}.json`,'utf8'));

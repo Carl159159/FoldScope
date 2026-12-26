@@ -1,8 +1,10 @@
-import {useEffect,useState} from 'react';
+import {useEffect,useRef,useState} from 'react';
+import type {GLViewer} from '3dmol';
 import {Link,useLocation,useNavigate,useParams} from 'react-router-dom';
 import {ArrowLeft,ArrowUpRight,Heart} from 'lucide-react';
 import curated from '../../content/curated.json';
 import {api,type Protein} from '../lib/api';
+import {createMoleculeViewer,disposeMoleculeViewer,loadMoleculeEngine} from '../lib/moleculeEngine';
 import {useSession} from '../lib/session';
 import {invalidateSavedItems} from '../components/SavedAction';
 import StructureEntry from '../components/StructureEntry';
@@ -95,33 +97,49 @@ type PdbInfo={data?:{struct?:{title?:string}};fetchedAt?:string};
 export function PdbDetail(){
   const {id=''}=useParams();
   const [error,setError]=useState(''),[meta,setMeta]=useState<PdbInfo|null>(null);
-  const [host,setHost]=useState<HTMLDivElement|null>(null);
+  const host=useRef<HTMLDivElement>(null),viewer=useRef<GLViewer|null>(null);
+  const [attempt,setAttempt]=useState(0);
+  useEffect(()=>()=>{
+    disposeMoleculeViewer(viewer.current);
+    viewer.current=null;
+  },[attempt]);
   useEffect(()=>{
-    if(!host)return;
-    let viewer:any;
+    const node=host.current;
+    if(!node)return;
     const abort=new AbortController();
     const {signal}=abort;
     setError('');setMeta(null);
-    Promise.all([api<PdbInfo>('/rcsb/'+id,{signal}),fetch('/api/rcsb/'+id+'/structure',{signal})])
-      .then(async([m,r])=>{
-        if(!r.ok)throw Error('实验结构暂不可用');
-        const pdb=await r.text();
-        if(signal.aborted)return;
-        viewer=(window as any).$3Dmol.createViewer(host,{backgroundColor:'#14233d'});
-        viewer.addModel(pdb,'pdb');
-        viewer.setStyle({},{cartoon:{color:'spectrum'}});
-        viewer.zoomTo();viewer.zoom(.87);viewer.render();
+    viewer.current?.clear();
+    const entry=encodeURIComponent(id);
+    const structure=fetch('/api/rcsb/'+entry+'/structure',{signal}).then(r=>{
+      if(!r.ok)throw Error('实验结构暂不可用');
+      return r.text();
+    });
+    Promise.all([loadMoleculeEngine(),api<PdbInfo>('/rcsb/'+entry,{signal}),structure])
+      .then(([engine,m,pdb])=>{
+        if(signal.aborted||node!==host.current)return;
+        const v=viewer.current??=createMoleculeViewer(engine,node,{backgroundColor:'#14233d'});
+        v.addModel(pdb,'pdb');
+        v.setStyle({},{cartoon:{color:'spectrum'}});
+        v.setView([0,0,0,0,0,0,0,1]);
+        v.zoomTo();v.zoom(.87);v.render();
         setMeta(m);
-      }).catch(e=>{if(!signal.aborted)setError(String(e))});
-    return()=>{abort.abort();viewer?.clear();host.replaceChildren()};
-  },[id,host]);
+      }).catch(e=>{
+        if(signal.aborted)return;
+        abort.abort();
+        setError(e instanceof Error?e.message:'实验结构载入失败');
+      });
+    return()=>abort.abort();
+  },[id,attempt]);
   return <main className="site-container inner-page pearl-atlas atlas-pdb">
     <span className="atlas-kicker">RCSB PDB / Experimental structure</span>
     <h1>实验结构 {id}</h1>
     <p>{meta?.data?.struct?.title||'按链彩虹着色，展示实验模型中的结构。'}</p>
     <div className="pdb-canvas">
-      <div className="atlas-pdb-host" ref={setHost}/>
-      {!meta&&<span role="status">{error||'正在载入实验结构…'}</span>}
+      <div className="atlas-pdb-host" ref={host}/>
+      {!meta&&<span role="status">{error||'正在载入实验结构…'}
+        {error&&<button type="button" className="back-link" onClick={()=>setAttempt(n=>n+1)}>重新载入</button>}
+      </span>}
     </div>
     <div className="source-box">
       <a href={'https://www.rcsb.org/structure/'+id} target="_blank" rel="noreferrer">RCSB PDB 原始条目 ↗</a>

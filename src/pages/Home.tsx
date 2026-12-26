@@ -3,6 +3,7 @@ import {flushSync} from 'react-dom'
 import PearlChain from '../components/PearlChain'
 import {useQuiet} from '../components/Sea'
 import Opening from '../components/Opening'
+import SequencePreview from '../components/SequencePreview'
 import news from '../../content/news.json'
 
 export default function Home(){
@@ -10,6 +11,7 @@ export default function Home(){
   return <main className="tidal-home">
     <Opening/>
     <div className="tidal-below" id="home-content">
+      <SequencePreview/>
       <section className="lesson-group" aria-label="生信入门">
         <Link className="tidal-lesson" to="/learn/protein" aria-label="阅读蛋白质入门" onClick={e=>{
           if(quiet||!document.startViewTransition||e.metaKey||e.shiftKey||e.ctrlKey||e.altKey||e.button!==0)return

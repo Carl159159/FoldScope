@@ -1,6 +1,7 @@
 import {useEffect, useRef, useState} from 'react';
 import type {AtomSpec, GLViewer} from '3dmol';
 import {loadModel, type Protein} from '../lib/api';
+import {createMoleculeViewer, disposeMoleculeViewer, loadMoleculeEngine} from '../lib/moleculeEngine';
 
 export const palette = ['#82ece5', '#b19bff', '#ffba90', '#92dfaf'];
 export const confidenceColors = ['#ff9d76', '#f8d778', '#6ee4ed', '#669dff'];
@@ -10,7 +11,6 @@ type Options = {
   id:string; mode:string; color:string; spin:boolean; range:[number,number]|null;
   onSelect:(n:number)=>void; onReset?:()=>void; threshold?:number;
 };
-const mol = () => (window as Window & {$3Dmol?:typeof import('3dmol')}).$3Dmol;
 
 // A broadside view of the three teaching examples. Keep native atomic coordinates.
 const views:Record<string, [number,number]> = {
@@ -48,48 +48,40 @@ export function useMolecule({id,mode,color,spin,range,onSelect,onReset,threshold
   const loadedId = useRef('');
   const ready = !!data && loadedId.current===id && !error;
 
-  useEffect(()=>{
-    const m=mol(), node=host.current;
-    if (!node) return;
-    try {
-      if (!m) throw Error('WebGL 引擎不可用');
-      viewer.current=m.createViewer(node,{
-        backgroundColor:'#12294a', backgroundAlpha:0, antialias:true,
-        minimumZoomToDistance:9, cartoonQuality:12
-      });
-    } catch {
-      setError('三维引擎启动失败，请使用支持 WebGL 的 Edge 或 Chrome');
-    }
-    return ()=>{
-      const v=viewer.current;
-      v?.spin(false);
-      v?.setViewChangeCallback(null);
-      v?.clear();
-      v?.getCanvas().remove();
-      viewer.current=null;
-    };
+  useEffect(()=>()=>{
+    disposeMoleculeViewer(viewer.current);
+    viewer.current=null;
   },[loadVersion]);
 
   useEffect(()=>{
-    const v=viewer.current;
-    if(!v) return;
+    const node=host.current;
+    if(!node)return;
     const abort=new AbortController();
+    loadedId.current='';
     setData(null);
     setError('');
     setSurfaceError('');
     setSurfaceBusy(false);
     reset.current?.();
-    v.spin(false);
-    v.clear();
-    loadModel(id,abort.signal).then(result=>{
-      if(abort.signal.aborted) return;
+    viewer.current?.spin(false);
+    viewer.current?.clear();
+    Promise.all([loadMoleculeEngine(),loadModel(id,abort.signal)]).then(([engine,result])=>{
+      if(abort.signal.aborted || node!==host.current)return;
+      const v=viewer.current??=createMoleculeViewer(engine,node,{
+        backgroundColor:'#12294a', backgroundAlpha:0, antialias:true,
+        minimumZoomToDistance:9, cartoonQuality:12
+      });
       v.addModel(result.pdb,'pdb');
-      v.setClickable({},true,(atom:AtomSpec)=>callback.current(Number(atom.resi)));
+      v.setClickable({},true,(atom:AtomSpec)=>{
+        if(!abort.signal.aborted)callback.current(Number(atom.resi));
+      });
       fitMolecule(v,result.protein);
       loadedId.current=id;
       setData(result.protein);
     }).catch(e=>{
-      if(!abort.signal.aborted) setError(e instanceof Error?e.message:'结构载入失败');
+      if(abort.signal.aborted)return;
+      abort.abort();
+      setError(e instanceof Error?e.message:'结构载入失败');
     });
     return ()=>abort.abort();
   },[id,loadVersion]);
