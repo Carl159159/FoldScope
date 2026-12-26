@@ -67,7 +67,10 @@ export function useReadingProgress(lesson?: Lesson) {
       if (previous === anchor) return;
       previous = anchor;
       setCurrent(anchor);
-      setProgress(save({...load(), lesson: id, anchor}));
+      // Moving keyboard focus back to the top toolbar scrolls past every section.
+      // Retain the last actual reading location when only the cover is visible.
+      const latest = load();
+      if (anchor || latest.lesson !== id) setProgress(save({...latest, lesson: id, anchor}));
     }
     function schedule() {
       if (!frame) frame = requestAnimationFrame(update);

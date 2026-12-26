@@ -3,11 +3,14 @@ import {Link, useSearchParams} from 'react-router-dom';
 import type {GLViewer} from '3dmol';
 import {
   ArrowUpRight, BookOpen, Check, ChevronRight, CircleHelp, Compass, Download,
-  Expand, Focus, Fullscreen, Microscope, Minimize, MousePointer2,
+  Expand, Focus, Fullscreen, Microscope, Minimize, Link2, ScanLine,
   PanelLeft, PanelRight, Pause, Play, Rotate3d, Search, X,
 } from 'lucide-react';
 import {useMolecule, fitMolecule, palette, confColor, confidenceColors} from '../components/useMolecule';
 import type {Protein, Residue} from '../lib/api';
+import {observationLink,readObservation,type Span} from '../lib/observation';
+import RegionComparison from '../components/RegionComparison';
+import {lessons} from '../components/LearningTask';
 
 const proteins=[
   {id:'P12931',gene:'SRC',name:'原癌基因酪氨酸激酶',length:536},
@@ -21,7 +24,6 @@ const notes:Record<string,string>={
   P04637:'p53 是调控细胞应激响应的转录因子。比较 DNA 结合核心与末端区域的预测置信度。低分值提示结构不确定性，仍可能具有功能。'
 };
 const mean=(r:Residue[])=>r.length?r.reduce((s,a)=>s+a.confidence,0)/r.length:0;
-type Span=[number,number];
 const indices=([start,end]:Span)=>Array.from({length:end-start+1},(_,i)=>start+i);
 function motion(ms:number) {
   return document.documentElement.dataset.motion==='reduced'||matchMedia('(prefers-reduced-motion: reduce)').matches?0:ms;
@@ -83,25 +85,50 @@ function ChainMarker({viewer,residues,cursor}:{viewer:RefObject<GLViewer|null>;r
   </svg>;
 }
 
-type SequenceProps={data:Protein|null;range:Span|null;focus:(r:Span)=>void;reset:()=>void;cursor:number};
-const ResidueRows=memo(function ResidueRows({data,range,focus}:Pick<SequenceProps,'data'|'range'|'focus'>){
-  return <>{data&&Array.from({length:Math.ceil(data.sequence.length/50)},(_,row)=><div className="sequence-row" key={row}>
-    <span className="seq-number">{row*50+1}</span>
-    <div>{data.sequence.slice(row*50,row*50+50).split('').map((aa,i)=>{
-      const n=row*50+i+1;
+type SequenceProps={
+  data:Protein|null;range:Span|null;cursor:number;pending:number|null;
+  pick:(n:number,shift:boolean)=>void;reset:()=>void;toggle:()=>void;showModel:()=>void;
+};
+type RowProps=Pick<SequenceProps,'data'|'range'|'pick'|'pending'> & {columns:number};
+const ResidueRows=memo(function ResidueRows({data,range,pick,pending,columns}:RowProps){
+  const [at,setAt]=useState(1);
+  useEffect(()=>{setAt(range?.[0]||1)},[range]);
+  return <>{data&&Array.from({length:Math.ceil(data.sequence.length/columns)},(_,row)=><div className="sequence-row" key={row}>
+    <span className="seq-number">{row*columns+1}</span>
+    <div style={{gridTemplateColumns:'repeat('+columns+',minmax(0,1fr))'}}>{data.sequence.slice(row*columns,(row+1)*columns).split('').map((aa,i)=>{
+      const n=row*columns+i+1;
       const selected=!!range&&n>=range[0]&&n<=range[1];
       return <button key={n} title={`${aa}${n} · pLDDT ${data.residues[n-1]?.confidence.toFixed(1)}`} className={selected?'residue selected-residue':'residue'} aria-pressed={selected}
         style={{'--residue-color':confColor(data.residues[n-1]?.confidence||0)} as CSSProperties}
-        onClick={e=>focus(e.shiftKey&&range?[Math.min(range[0],n),Math.max(range[0],n)]:[n,n])}>{aa}</button>
+        tabIndex={n===at?0:-1} data-anchor={pending===n||undefined}
+        aria-label={data.residues[n-1].aa3+' 第 '+n+' 位，pLDDT '+data.residues[n-1].confidence.toFixed(1)}
+        onFocus={()=>setAt(n)}
+        onKeyDown={e=>{
+          const offsets:Record<string,number>={ArrowLeft:-1,ArrowRight:1,ArrowDown:columns,ArrowUp:-columns,Home:1-n,End:data.sequence.length-n};
+          if(!Object.hasOwn(offsets,e.key))return;
+          e.preventDefault();
+          const next=Math.min(data.sequence.length,Math.max(1,n+offsets[e.key]));
+          e.currentTarget.closest('.sequence-scroll')?.querySelectorAll<HTMLButtonElement>('.residue')[next-1]?.focus();
+        }}
+        onClick={e=>pick(n,e.shiftKey)}>{aa}</button>
     })}</div>
-    <span className="seq-number end-number">{Math.min((row+1)*50,data.sequence.length)}</span>
+    <span className="seq-number end-number">{Math.min((row+1)*columns,data.sequence.length)}</span>
   </div>)}</>;
 });
-function SequencePanel({data,range,focus,reset,cursor}:SequenceProps){
+function SequencePanel({data,range,pick,pending,toggle,showModel,reset,cursor}:SequenceProps){
   const list=useRef<HTMLDivElement>(null);
+  const [columns,setColumns]=useState(20);
+  useEffect(()=>{
+    const observer=new ResizeObserver(([entry])=>{
+      const width=entry.contentRect.width;
+      setColumns(width>=830?50:width>=540?30:width>=440?20:10);
+    });
+    observer.observe(list.current!);
+    return ()=>observer.disconnect();
+  },[]);
   const count=data?.sequence.length||1;
   const [preview,setPreview]=useState(0);
-  const point=preview||cursor;
+  const point=preview||cursor||pending||(range&&range[0]===range[1]?range[0]:0);
   const active=data?.residues[point-1];
   const curve=useMemo(()=>data?.residues.map((r,i)=>`${(i+.5)/count*800},${78-r.confidence*.76}`).join(' ')||'',[data,count]);
   useEffect(()=>{
@@ -113,7 +140,7 @@ function SequencePanel({data,range,focus,reset,cursor}:SequenceProps){
     if(target.left<bounds.left||target.right>bounds.right) el.scrollLeft+=target.left-bounds.left-12;
     if(cursor) selected.classList.add('chain-active');
     return ()=>selected.classList.remove('chain-active');
-  },[range,cursor]);
+  },[range,cursor,columns]);
   function indexAt(svg:SVGSVGElement,x:number){
     const box=svg.getBoundingClientRect();
     return Math.min(count,Math.max(1,Math.floor((x-box.left)/box.width*count)+1));
@@ -124,7 +151,7 @@ function SequencePanel({data,range,focus,reset,cursor}:SequenceProps){
     <div className="confidence-chart"><div className="chart-scale"><span>100</span><span>50</span><span>0</span></div>
       <svg viewBox="0 0 800 78" preserveAspectRatio="none" role="img" aria-label="逐残基 pLDDT 曲线，点击可选择对应残基"
         onPointerMove={e=>setPreview(indexAt(e.currentTarget,e.clientX))} onPointerLeave={()=>setPreview(0)}
-        onClick={e=>{if(data){const n=indexAt(e.currentTarget,e.clientX);focus([n,n])}}}>
+        onClick={e=>{if(data){const n=indexAt(e.currentTarget,e.clientX);pick(n,e.shiftKey);setPreview(0)}}}>
         <defs><linearGradient id="lab-curve" gradientUnits="userSpaceOnUse" x1="0" y1="2" x2="0" y2="78">
           {confidenceColors.slice().reverse().flatMap((c,i)=>[
             <stop key={i+'from'} offset={[0,.1,.3,.5][i]} stopColor={c}/>,
@@ -136,12 +163,21 @@ function SequencePanel({data,range,focus,reset,cursor}:SequenceProps){
           <polygon points={`0,78 ${curve} 800,78`} fill="url(#lab-curve)" opacity=".17"/>
           <polyline points={curve} stroke="url(#lab-curve)" strokeWidth="1.5" fill="none" vectorEffect="non-scaling-stroke"/>
           {range&&<rect x={(range[0]-1)/count*800} width={Math.max(3,(range[1]-range[0]+1)/count*800)} height="78" fill="var(--lab-peach)" opacity=".29"/>}
+          {!!pending&&<line x1={(pending-.5)/count*800} x2={(pending-.5)/count*800} y2="78" stroke="currentColor" strokeDasharray="4 2" strokeWidth="2" vectorEffect="non-scaling-stroke"/>}
           {!!point&&<line x1={(point-.5)/count*800} x2={(point-.5)/count*800} y2="78" stroke="var(--lab-peach)" strokeWidth="2" vectorEffect="non-scaling-stroke"/>}
         </>}
       </svg></div>
     <div className="chart-ticks"><span>1</span><span>{data?Math.round(count/2):'—'}</span><span>{data?.sequence.length}</span></div>
-    <div className="sequence-scroll" ref={list}><ResidueRows data={data} range={range} focus={focus}/></div>
-    <div className="sequence-footer"><span><MousePointer2 size={12}/> 点击选择 · Shift + 点击选择区间</span><button onClick={reset} disabled={!range&&!cursor}>清除选择</button></div>
+    <div className="sequence-scroll" ref={list}><ResidueRows data={data} range={range} pick={pick} pending={pending} columns={columns}/></div>
+    <div className="sequence-footer">
+      <button className="interval-toggle" onClick={toggle} disabled={!data} aria-pressed={pending!==null}>
+        <ScanLine size={15}/>{pending===null?'两点选区':'取消选区'}
+      </button>
+      <span aria-live="polite">{pending!==null?(pending?'起点 '+pending+' · 请选择终点':'选择起点，再选终点'):
+        range?range[0]+'–'+range[1]+' · '+(range[1]-range[0]+1)+' 个残基':'点选残基 · Shift 扩选'}</span>
+      {range&&pending===null&&<button className="model-jump" onClick={showModel}>查看模型</button>}
+      <button onClick={reset} disabled={!range&&!cursor&&pending===null}>清除选择</button>
+    </div>
   </section>;
 }
 
@@ -157,16 +193,28 @@ export default function Explorer(){
   const [playing,setPlaying]=useState(false), [cursor,setCursor]=useState(0);
   const [fullscreen,setFullscreen]=useState(false);
   const stage=useRef<HTMLDivElement>(null);
+  const dialog=useRef<HTMLDialogElement>(null);
+  const [manualLink,setManualLink]=useState('');
+  const [reference,setReference]=useState<Span|null>(null);
+  // null = off, 0 = waiting for the first endpoint, positive = anchored.
+  const [pending,setPending]=useState<number|null>(null);
+  const anchor=useRef(0);
+  const cameraFrame=useRef(0);
+  const stopFocus=useCallback(()=>cancelAnimationFrame(cameraFrame.current),[]);
+  useEffect(()=>stopFocus,[stopFocus]);
   const focused=!leftOpen&&!rightOpen;
 
   const select=useCallback((r:Span|null,label='')=>{
+    stopFocus();
+    anchor.current=r?.[0]||0;
+    setPending(null);
     setPlaying(false);setCursor(0);setRange(r);
     setStart(r?String(r[0]):'');setEnd(r?String(r[1]):'');setActiveFeature(label);
-  },[]);
+  },[stopFocus]);
   const {host,viewer,data,ready,error,surfaceBusy,setLoadVersion}=useMolecule({
     id,mode,color,spin,range,threshold:confidenceFocus?threshold:0,
-    onSelect:n=>select([n,n]),
-    onReset:()=>{select(null);setSpin(false);setTour(false);setConfidenceFocus(false)}
+    onSelect:n=>pending===null?select([n,n]):pick(n,false),
+    onReset:()=>{select(null);setReference(null);setSpin(false);setTour(false);setConfidenceFocus(false);setMode('cartoon')}
   });
   useEffect(()=>{
     if(!ready&&!error)return
@@ -178,8 +226,45 @@ export default function Explorer(){
   },[id,ready,error])
   const focus=useCallback((r:Span,label='')=>{
     select(r,label);
-    viewer.current?.zoomTo({resi:indices(r)},motion(520));
+    const v=viewer.current;
+    if(!v)return;
+    // 3Dmol's relative zoom animations can overlap. Interpolate only translation
+    // and zoom here so a new selection can interrupt the previous movement.
+    const start=v.getView(),duration=motion(460);
+    v.zoomTo({resi:indices(r)});
+    if(!duration)return;
+    const end=v.getView(),begin=performance.now();
+    v.setView(start);
+    function frame(now:number){
+      if(!v||v!==viewer.current)return;
+      const t=Math.max(0,Math.min(1,(now-begin)/duration)),weight=t*t*(3-2*t);
+      const pose=v.getView();
+      for(let i=0;i<4;i++)pose[i]=start[i]+(end[i]-start[i])*weight;
+      v.setView(pose);
+      if(t<1)cameraFrame.current=requestAnimationFrame(frame);
+    }
+    cameraFrame.current=requestAnimationFrame(frame);
   },[select,viewer]);
+  const pick=useCallback((n:number,shift:boolean)=>{
+    if(pending===0){setPending(n);return}
+    const origin=pending??(shift&&anchor.current?anchor.current:n);
+    focus([Math.min(n,origin),Math.max(n,origin)]);
+    anchor.current=origin;
+  },[pending,focus]);
+  useEffect(()=>{
+    if(pending===null)return;
+    const cancel=(e:KeyboardEvent)=>{if(e.key==='Escape')setPending(null)};
+    document.addEventListener('keydown',cancel);
+    return ()=>document.removeEventListener('keydown',cancel);
+  },[pending]);
+  function togglePick(){
+    setPending(pending===null?0:null);
+    setPlaying(false);setCursor(0);setTour(false);setSpin(false);
+  }
+  function showModel(){
+    host.current?.focus({preventScroll:true});
+    stage.current?.scrollIntoView({block:'center',behavior:motion(1)?'smooth':'instant'});
+  }
   const reset=useCallback(()=>{
     select(null);
     setConfidenceFocus(false);
@@ -193,17 +278,26 @@ export default function Explorer(){
   },[notice]);
   useEffect(()=>{
     if(!ready||!data)return;
-    const a=Number(params.get('start')),b=Number(params.get('end'));
-    if(Number.isInteger(a)&&Number.isInteger(b)&&a>=1&&b>=a&&b<=data.sequence.length)focus([a,b]);
-    const c=params.get('color');
-    if(c&&['confidence','domains','uniform'].includes(c))setColor(c);
-  },[ready,data,params,focus]);
+    const view=readObservation(params,data.id,data.sequence.length);
+    setTour(false);setSpin(false);
+    setColor(view.color);setMode(view.mode);setTab(view.tab);
+    setReference(view.reference);
+    setThreshold(view.threshold||70);setConfidenceFocus(!!view.threshold);
+    const r=view.range;
+    if(r){
+      const feature=data.features.find(f=>f.start===r[0]&&f.end===r[1]);
+      focus(r,feature?.description);
+    }else{
+      select(null);
+      if(!view.threshold&&viewer.current)fitMolecule(viewer.current,data);
+    }
+  },[ready,data,params,focus,select,viewer]);
   const confident=useMemo(()=>data?.residues.filter(r=>r.confidence>=threshold).map(r=>r.index)||[],[data,threshold]);
   useEffect(()=>{
-    if(!ready||!data||!confidenceFocus||!viewer.current)return;
+    if(!ready||!data||!confidenceFocus||range||!viewer.current)return;
     if(confident.length)viewer.current.zoomTo({resi:confident});
     else fitMolecule(viewer.current,data);
-  },[confidenceFocus,confident,ready,data,viewer]);
+  },[confidenceFocus,confident,ready,data,range,viewer]);
   useEffect(()=>{
     const sync=()=>setFullscreen(!!document.fullscreenElement);
     document.addEventListener('fullscreenchange',sync);
@@ -251,7 +345,9 @@ export default function Explorer(){
       a.download=`FoldScope-${data.gene}.png`;a.click();
       setNotice('已导出三维模型 PNG。');
     }else{
+      const baseline=reference?mean(data.residues.slice(reference[0]-1,reference[1])):0;
       const report={project:'FoldScope',protein:data.gene,accession:data.id,range:range||[1,data.sequence.length],residueCount:selected.length,
+        comparison:reference?{referenceRange:reference,referenceMeanPLDDT:Number(baseline.toFixed(2)),currentMinusReference:Number((avg-baseline).toFixed(2))}:undefined,
         meanPLDDT:Number(avg.toFixed(2)),fractionPLDDTBelow50:selected.filter(r=>r.confidence<50).length/selected.length,sources:data.source,
         note:'pLDDT 是预测局部置信度，不能解释为功能活性或致病概率。'};
       const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));
@@ -276,7 +372,20 @@ export default function Explorer(){
   }
   const current=data?.residues[cursor-1];
   const sample=proteins.find(p=>p.id===id);
-  const task=params.get('task');
+  const requested=params.get('task')||'';
+  const task=Object.hasOwn(lessons,requested)&&lessons[requested].protein===id?requested:'';
+  async function share(){
+    if(!ready||!data)return;
+    const link=observationLink({id:data.id,range,reference,mode,color,tab,threshold:confidenceFocus?threshold:0});
+    try{
+      await navigator.clipboard.writeText(link);
+      setNotice('已复制观察链接，打开可还原选区和显示设置。');
+    }catch{
+      setManualLink(link);
+      dialog.current?.showModal();
+      requestAnimationFrame(()=>dialog.current?.querySelector('input')?.select());
+    }
+  }
 
   return <div className="app-shell explorer-shell pearl-lab">
     <div className="lab-view-controls">
@@ -290,12 +399,12 @@ export default function Explorer(){
         <button aria-pressed={!confidenceFocus} onClick={reset}>完整结构</button>
         <button disabled={!ready} aria-pressed={confidenceFocus} onClick={()=>{
           select(null);setConfidenceFocus(true);setColor('confidence');
-          if(confidenceFocus&&confident.length)viewer.current?.zoomTo({resi:confident});
+          if(confidenceFocus&&!range&&confident.length)viewer.current?.zoomTo({resi:confident});
         }}>高置信度区域聚焦</button>
       </div>
       <button className="lab-tour" aria-label="开始引导探索" onClick={()=>goTour(0)} disabled={!ready}><Compass size={17}/> 引导探索</button>
     </div>
-    {task&&<p className="task-context"><BookOpen size={15}/>学习任务 · {id} / {params.get('start')}–{params.get('end')}<Link to={`/learn/${encodeURIComponent(task)}`}>返回课程</Link></p>}
+    {task&&<p className="task-context"><BookOpen size={15}/>学习任务 · {id} / {lessons[task].start}–{lessons[task].end}<Link to={`/learn/${task}#observe`}>返回课程</Link></p>}
     <main className={'workspace '+(!leftOpen?'hide-library ':'')+(!rightOpen?'hide-inspector':'')}>
       <SampleList id={id} onChoose={next=>setParams({id:next})}/>
       <section className="center-column">
@@ -314,12 +423,13 @@ export default function Explorer(){
             }}>{fullscreen?<Minimize size={17}/>:<Expand size={17}/>}</button>
           </div>
           <div className="molecular-canvas" ref={host} aria-label="三维结构，方向键旋转，加减键缩放" tabIndex={0}
+            onPointerDown={stopFocus} onWheel={stopFocus}
             onKeyDown={e=>{
               const v=viewer.current;
               if(!v||!ready)return;
               if(e.key==='ArrowRight'||e.key==='ArrowLeft')v.rotate(e.key==='ArrowRight'?8:-8,'y');
               else if(e.key==='ArrowUp'||e.key==='ArrowDown')v.rotate(e.key==='ArrowUp'?8:-8,'x');
-              else if(['+','=','-'].includes(e.key))v.zoom(e.key==='-'?.9:1.1);
+              else if(['+','=','-'].includes(e.key)){stopFocus();v.zoom(e.key==='-'?.9:1.1)}
               else return;
               e.preventDefault();
             }}/>
@@ -334,7 +444,14 @@ export default function Explorer(){
             <button className={spin?'active':''} title={spin?'暂停旋转':'自动旋转'} onClick={()=>setSpin(!spin)} disabled={!ready}>{spin?<Pause size={17}/>:<Rotate3d size={19}/>}</button>
             <button title="重置视角" onClick={reset} disabled={!ready}><Focus size={18}/></button>
             <button title="导出三维截图" onClick={()=>download('image')} disabled={!ready||surfaceBusy}><Download size={17}/></button>
+            <button className="copy-view" title="复制观察链接" aria-label="复制观察链接" disabled={!ready} onClick={share}><Link2 size={18}/></button>
           </div>
+          <dialog className="observation-dialog" ref={dialog} aria-labelledby="copy-title">
+            <h3 id="copy-title">复制观察链接</h3>
+            <p>浏览器无法自动复制。请复制下方链接，打开后可恢复选区、对照和显示设置。</p>
+            <input aria-label="观察链接" value={manualLink} readOnly onFocus={e=>e.target.select()}/>
+            <form method="dialog"><button>关闭</button></form>
+          </dialog>
           {confidenceFocus&&<div className="lab-threshold">
             <label>pLDDT ≥ {threshold}<input aria-label="聚焦置信度阈值" type="range" min="50" max="95" value={threshold} onChange={e=>setThreshold(Number(e.target.value))}/></label>
             <span>{confident.length} 残基 · {range?'选区仍高亮':'其余淡化'}</span>
@@ -364,11 +481,13 @@ export default function Explorer(){
             </select></div>
           </div>
         </div>
-        <SequencePanel data={data} range={range} focus={focus} reset={reset} cursor={cursor}/>
+        <SequencePanel key={id} data={data} range={range} pick={pick} pending={pending} toggle={togglePick} showModel={showModel} reset={reset} cursor={cursor}/>
       </section>
 
       <aside className="inspector panel">
-        <div className="panel-heading"><span>结构洞察</span><span className="scope-tag">{range?`区域 ${range[0]}–${range[1]}`:'完整结构'}</span></div>
+        <div className="panel-heading"><span>结构洞察</span><span className="scope-tag">{range?`区域 ${range[0]}–${range[1]}`:'完整结构'}</span>
+          {range&&<button className="model-jump" onClick={showModel}>查看模型</button>}
+        </div>
         <div className="insight-intro">
           <span className="eyebrow">{data?.organism}</span>
           <h3>{data?.proteinName||(error?'暂无结构数据':'载入中…')}</h3>
@@ -415,9 +534,11 @@ export default function Explorer(){
           <div className="analysis-stat"><span>残基数量</span><strong>{selected.length}</strong></div>
           <div className="analysis-stat"><span>平均 pLDDT</span><strong>{avg.toFixed(2)}</strong></div>
           <div className="analysis-stat"><span>低置信度比例 &lt;50</span><strong>{selected.length?(selected.filter(r=>r.confidence<50).length/selected.length*100).toFixed(1):0}%</strong></div>
+          {data&&<RegionComparison data={data} reference={reference} pin={setReference} range={range} focus={focus}/>}
           <div className="section-label composition-title">主要氨基酸组成</div>
           {composition.map(([aa,n])=><div className="composition" key={aa}><span>{aa}</span><div><i style={{width:`${n/selected.length*100}%`}}/></div><span>{(n/selected.length*100).toFixed(1)}%</span></div>)}
           <button className="export-report" onClick={()=>download('report')} disabled={!ready}><Download size={14}/> 导出区域分析 JSON</button>
+          <button className="share-report" onClick={share} disabled={!ready}><Link2 size={14}/>复制观察链接</button>
         </div>}
         {data&&<div className="inspector-source">
           <span><Check size={12}/> 数据来源</span>

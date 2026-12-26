@@ -1,5 +1,5 @@
 import {useEffect,useRef,useState} from 'react';
-import {Link,useLocation,useNavigate,useSearchParams} from 'react-router-dom';
+import {Link,useLocation,useNavigate,useNavigationType,useSearchParams} from 'react-router-dom';
 import {Search,ArrowUpRight,ChevronLeft,ChevronRight,RotateCw,LayoutGrid,List,SlidersHorizontal,X,Check,Box} from 'lucide-react';
 import {api,type Protein} from '../lib/api';
 import {useSession} from '../lib/session';
@@ -42,6 +42,10 @@ export default function ProteinLibrary(){
   const navigate=useNavigate();
   const {prefs}=useSession();
   const q=params.get('q')||'',category=params.get('categories')||'';
+  // Router navigation may be deferred. Keep keystrokes and IME composition synchronous.
+  const [text,setText]=useState(q);
+  const navigation=useNavigationType();
+  useEffect(()=>{if(navigation==='POP')setText(q)},[navigation,q]);
   const modeled=params.get('modeled')==='true',page=Math.max(1,Number(params.get('page'))||1);
   const list=params.get('view')==='list';
   const selected=category.split(',').filter(Boolean);
@@ -97,6 +101,7 @@ export default function ProteinLibrary(){
   },[online,q,liveRetry]);
 
   function update(values:Record<string,string>,replace=false){
+    if(values.q!==undefined)setText(values.q);
     const next=new URLSearchParams(params);
     Object.entries(values).forEach(([k,v])=>v?next.set(k,v):next.delete(k));
     setParams(next,{replace});
@@ -122,7 +127,7 @@ export default function ProteinLibrary(){
     input.current?.focus();
   }
   const hasFilters=selected.length>0||modeled;
-  const canOpen=!!q.trim()&&!busy&&!error&&!!result?.total;
+  const canOpen=q===text&&!!q.trim()&&!busy&&!error&&!!result?.total;
   const single=canOpen&&result?.total===1?result.results[0]:undefined;
   const current=result?.page||1,pages=result?.pages||1;
   const numbers=[...new Set([1,...Array.from({length:5},(_,i)=>current-2+i).filter(n=>n>=1&&n<=pages),pages])];
@@ -144,7 +149,7 @@ export default function ProteinLibrary(){
     <div className="atlas-tools" onKeyDown={e=>{if(filtersOpen&&e.key==='Escape')closeFilters()}}>
       <div className="catalog-search">
         <Search size={19}/>
-        <input ref={input} placeholder="搜索名称、基因或 UniProt ID" aria-label="搜索蛋白质" value={q}
+        <input ref={input} placeholder="搜索名称、基因或 UniProt ID" aria-label="搜索蛋白质" value={text}
           aria-keyshortcuts="/" aria-controls="library-results" maxLength={120} autoComplete="off" spellCheck={false}
           onChange={e=>update({q:e.target.value,page:''},true)}
           onKeyDown={e=>{

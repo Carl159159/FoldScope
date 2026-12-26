@@ -16,6 +16,8 @@
     "test:upstream": "node scripts/upstream-check.mjs",
     "test:users": "node scripts/site-user-check.mjs",
     "test:3d": "node scripts/browser-check.mjs",
+    "test:discovery": "node scripts/discovery-check.mjs",
+    "test:observation": "node scripts/observation-check.mjs",
     "test:design": "node scripts/v3-check.mjs",
     "test:interaction": "node scripts/interaction-check.mjs",
     "art:covers": "node scripts/render-covers.mjs",
