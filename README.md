@@ -131,15 +131,18 @@ pLDDT 反映单个残基附近的结构预测置信度。它无法单独说明�
 
 ### 首页 · 从一个问题进入实验室
 
-| 深海 · 分子故事 | 冰川 · 开场画面 |
+桌面开场时，「折叠之间，生命成形」分成四组文字，围绕中央的肌红蛋白依次出现。上滑后，同一个模型移到右侧，左侧展开第一个问题「肌肉如何储存氧气？」。「如何」竖排在「肌肉」旁，下一行错开排列。手机竖屏时，问题排在模型上方，方便单手点选结构。
+
+| 深海 · 分子故事 | 冰川 · 分子故事 |
 | :---: | :---: |
-| ![首页的肌红蛋白故事和样本切换控件](docs/media/story.webp) | ![浅色模式中的光影、标题与三维肌红蛋白](docs/media/light.webp) |
+| ![深色首页的肌红蛋白故事和样本切换控件](docs/media/story.webp) | ![浅色首页的横竖排标题与三维肌红蛋白](docs/media/light.webp) |
 
 开场结束后画面定格，向下滚动、在触屏上滑或点「上滑探索」进入分子故事。也可以按 `↓`、`Page Down`、空格、`Enter` 或 `Esc`。在站内返回首页时可直接继续浏览，点「重播」重新观看开场。
 
 - 指针移动时，标题的光泽与水面光影跟随变化。点击标题会触发沿分子链传递的光波，点击三维模型直接进入该蛋白质的实验室。
 - 使用左右切换控件在肌红蛋白、p53 和 Src 激酶间切换。首页会标明当前蛋白质编号和展示范围。首页采用艺术配色，进入实验室后可切换为预测置信度着色。
-- 可以暂停首页动画。向下浏览时，点整块「生信入门」图文即可阅读蛋白质课程，也可以打开全部课程或前沿动态。
+- 开场可以暂停、继续或直接跳过。开启「减少动效」后，标题和模型直接就位，仍可切换样本、进入实验室。
+- 向下浏览时，点整块「生信入门」图文即可阅读蛋白质课程，也可以打开全部课程或前沿动态。
 
 **结构初探** 把肌红蛋白第 20–40 位的序列和三维飘带放在一起。悬停预览，点按选定，或用方向键移动。光点跟随对应的 Cα 坐标，左侧给出残基缩写、编号与 pLDDT。点模型进入实验室，直接观察这一位。琥珀色只标记展示片段，不能用来判断置信度。
 
@@ -205,6 +208,8 @@ pLDDT 反映单个残基附近的结构预测置信度。它无法单独说明�
 
 ## 开发与部署
 
+**字体与显示**　开场优先使用思源宋体，分子故事标题使用阿里妈妈数黑体。界面正文使用 OPPOSans 中等字重，导航和操作项加粗，部分标题使用思源黑体或 HarmonyOS Sans SC。页面从本机读取可用字体，仓库不包含这些字体文件。无需额外安装即可运行，缺少对应字体时，字形和换行可能与截图略有差异。
+
 前端使用 React 19、TypeScript、Vite 6 和 Three.js。实验室使用 [3Dmol.js](https://3dmol.org/)（[BSD-3-Clause 许可](public/vendor/3Dmol-LICENSE.txt)）。后端使用 Node.js 24、Express 5 与 better-sqlite3。UniProt、AlphaFold DB 和 RCSB 的在线数据请求经后端处理。
 
 <details>
@@ -213,7 +218,8 @@ pLDDT 反映单个残基附近的结构预测置信度。它无法单独说明�
 | 路径 | 职责 |
 | --- | --- |
 | [src/main.tsx](src/main.tsx) · [Layout.tsx](src/components/Layout.tsx) | 页面路由、主导航与页脚 |
-| [Opening.tsx](src/components/Opening.tsx) · [SilverTitle.tsx](src/components/SilverTitle.tsx) · [TidalModel.tsx](src/components/TidalModel.tsx) | 开场、立体标题和首页结构展台 |
+| [Opening.tsx](src/components/Opening.tsx) · [SilverTitle.tsx](src/components/SilverTitle.tsx) · [TidalModel.tsx](src/components/TidalModel.tsx) | 开场过渡、分组标题、光波交互和首页三维模型 |
+| [molecular-title.css](src/molecular-title.css) · [typography.css](src/typography.css) | 首页横竖排版、移动端适配、全站字重和本地字体回退 |
 | [Explorer.tsx](src/pages/Explorer.tsx) · [useMolecule.ts](src/components/useMolecule.ts) | 实验室控件、三维渲染、选择联动与导出 |
 | [ProteinLibrary.tsx](src/pages/ProteinLibrary.tsx) · [ProteinKnowledge.tsx](src/components/ProteinKnowledge.tsx) | 图鉴搜索、蛋白质词条内容与结构域入口 |
 | [Reading.tsx](src/pages/Reading.tsx) · [LearningTask.tsx](src/components/LearningTask.tsx) · [NewsConnections.tsx](src/components/NewsConnections.tsx) | 课程、观察任务与动态关联案例 |
@@ -248,7 +254,7 @@ npm run dev
 | `npm test` | 三个内置样本的残基、编号、坐标、置信度、注释区间和 PDB 中的 Cα 数量。 |
 | `npm run test:api` | 在 5181 端口启动独立服务，使用 `qa/integration.sqlite` 检查登录、资料、偏好、账户隔离和重启持久化。 |
 | `npm run test:library` | 先启动 5180 服务，核对词库、100 个离线模型、封面类型、动态来源、分页、筛选和胰岛素结构。 |
-| `npm run test:discovery` | 在本地站点和 Edge 中验证首页预览到实验室的跳转、快速搜索、移动导航、续读和已读撤销。 |
+| `npm run test:discovery` | 在本地站点和 Edge 中验证标题阅读顺序、竖排布局、模型点击区域、首页预览到实验室的跳转、快速搜索、移动导航、续读和已读撤销。 |
 | `npm run test:observation` | 检查反向选区、取消、区间对照、JSON 导出、观察链接恢复、模拟剪贴板受限及窄屏排版。 |
 | `npm run test:browser` · `npm run test:users` | 启动 5180 服务并安装 Microsoft Edge 后，检查页面、登录、收藏、历史和偏好。 |
 | `npm run test:3d` · `npm run test:design` · `npm run test:interaction` | 同样需要本地站点与 Edge。覆盖三维选择、着色、表面、导出、交互与不同宽度的布局。 |
