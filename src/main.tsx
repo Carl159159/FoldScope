@@ -25,3 +25,5 @@ import './pearl-lab.css';
 import './silver.css';
 import './nacre.css';
 import './sequence-preview.css';
+import './typography.css';
+import './molecular-title.css';

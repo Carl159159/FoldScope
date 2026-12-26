@@ -36,8 +36,6 @@ body:has(.tidal-diving) header.pearl-head{opacity:0;transition:opacity .35s;poin
 .dive-bridge.unveil{opacity:0}
 @keyframes bridge-drift{to{transform:scale(1.52) rotate(-6deg);opacity:.14;filter:blur(9px)}}
 @keyframes bridge-note{from{opacity:0}to{opacity:1}}
-.silver-title canvas{filter:drop-shadow(1px 2px 1px #02132077) drop-shadow(3px 7px 7px #01132366)}
-html[data-theme=light] .silver-title canvas{filter:drop-shadow(0 1px .5px #faffff) drop-shadow(2px 5px 4px #2c596d40)}
 .silver-title[aria-disabled=true]{cursor:default}
 .tidal-stage .tidal-specimen>span:first-child:after{content:"";width:5px;height:5px;border-radius:50%;background:currentColor;box-shadow:0 0 9px currentColor;opacity:.7}
 .tidal-stage .tidal-model:hover .tidal-specimen>span:first-child:after{opacity:1}

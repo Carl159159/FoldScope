@@ -1,0 +1,64 @@
+/* Map the named local cuts to CSS weights. Devices without them use their
+   own CJK faces. No font files are downloaded or sent to the server. */
+@font-face{font-family:ScopeUI;src:local("OPPOSans M"),local("OPPOSans-M");font-weight:500;font-display:swap}
+@font-face{font-family:ScopeUI;src:local("OPPOSans B"),local("OPPOSans-B");font-weight:700;font-display:swap}
+@font-face{font-family:ScopeHeading;src:local("Source Han Sans CN Bold"),local("SourceHanSansCN-Bold");font-weight:700;font-display:swap}
+@font-face{font-family:ScopeStrong;src:local("HarmonyOS Sans SC Black"),local("HarmonyOS_Sans_SC_Black");font-weight:900;font-display:swap}
+@font-face{font-family:ScopeStory;src:local("Alimama ShuHeiTi Bold"),local("AlimamaShuHeiTi-Bold");font-weight:700;font-display:swap}
+@font-face{font-family:ScopeVerse;src:local("Source Han Serif CN SemiBold"),local("SourceHanSerifCN-SemiBold");font-weight:600;font-display:swap}
+
+html:root{
+  --ui:ScopeUI,"Noto Sans SC","PingFang SC","Microsoft YaHei UI",sans-serif;
+  --display-font:ScopeHeading,"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --ui-strong:ScopeStrong,var(--display-font);
+}
+html body,html body :is(main,.pearl-lab,.pearl-footer,.site-container,.auth-page,.settings-page) :is(p,li,label,input,textarea,select){
+  font-family:var(--ui);font-weight:500
+}
+html body :is(main,.pearl-lab,.pearl-footer,.site-container,.auth-page,.settings-page) :is(h1,h2,h3,h4){
+  font-family:var(--display-font);font-weight:700
+}
+html body :is(main,.pearl-lab,.site-container,.auth-page,.settings-page) :is(button,a):not(.residue,.silver-title,.site-logo,.probe-row button,.hero-structure,.protein-card,.feature,.catalog-card,.tidal-lesson){
+  font-family:var(--ui);font-weight:700
+}
+html body .pearl-head :is(.site-nav a,.login-link,.account-menu button,.account-dropdown a),
+html .tidal-stage :is(.tidal-enter,.tidal-atlas-link,.tidal-specimen .tidal-open,.tidal-tools button),
+html .tidal-below :is(.tidal-overline,.tidal-all),html .pearl-footer a:not(.site-logo){
+  font-family:var(--ui);font-weight:700;letter-spacing:.035em
+}
+html body .pearl-head .site-nav a{font-size:clamp(14px,1.08vw,17px)}
+html .tidal-stage .tidal-overline{font:700 clamp(13px,1.05vw,17px)/1.7 var(--ui);letter-spacing:.21em}
+html .tidal-stage .tidal-specimen strong{font:700 clamp(17px,1.53vw,26px)/1.35 var(--display-font)}
+html .tidal-stage .tidal-specimen small{font:700 clamp(11px,.91vw,15px)/1.6 var(--pearls-mono)}
+html .tidal-stage .tidal-specimen .tidal-open,html .tidal-stage .tidal-tools button{font-size:clamp(12px,.98vw,16px)}
+html .tidal-stage .tidal-source{font:500 clamp(12px,.98vw,16px)/1.5 var(--ui)}
+html body .pearl-lab :is(.panel-heading,.protein-name,.insight-intro h3,.lab-aside-note h3,.feature strong),
+html body .pearl-atlas :is(.catalog-body h2,.catalog-body h3),
+html .folio :is(.folio-index strong,.folio-glossary strong,.folio-trail a){
+  font-family:var(--display-font);font-weight:700;letter-spacing:.005em
+}
+html body .pearl-lab :is(.lab-view-controls h1,.viewer-top h2),html .pearl-atlas .atlas-head h1,
+html .folio .folio-title h1{font-family:var(--ui-strong);font-weight:900}
+html body .pearl-lab :is(.viewer-top h2>span,.color-control select,.section-label,.export-report,.inspector-tabs button),
+html .pearl-atlas :is(.atlas-tools button,.atlas-examples a),html .folio :is(.folio-flag,.folio-jump a){
+  font-family:var(--ui);font-weight:700;letter-spacing:.01em
+}
+html body .pearl-lab :is(.protein-cn,.protein-meta,.feature-type,.metric-row span,.canvas-caption span:nth-child(2),.color-control,.sequence-footer),
+html .pearl-atlas :is(.catalog-body p,.library-facts>span),html .folio :is(.folio-detail li,.folio-completion span){
+  font-family:var(--ui);font-weight:500
+}
+html body .pearl-lab .insight-intro h3{font-size:18px;line-height:1.45}
+html body .pearl-lab .insight-intro p{font-size:14px;line-height:1.78}
+html body .pearl-lab .metric-row strong,html .pearl-atlas .library-facts strong{font-weight:700}
+html body .pearl-lab .feature-type span,html body .pearl-lab .model-meta span,html body .pearl-lab .confidence-legend span{font-family:var(--pearls-mono);font-weight:700}
+@media(min-width:1100px){
+  html body .pearl-lab :is(.viewer-top h2>span,.lab-view-controls button,.inspector-tabs button,.segmented button,.color-control select,.lab-catalog){font-size:14px}
+  html body .pearl-lab :is(.protein-cn,.feature-type,.lab-aside-note p,.metric-row span,.trace-control,.section-label,.search input,.color-control){font-size:13px}
+  html body .pearl-lab .feature-type span,html body .pearl-lab .model-meta span,html body .pearl-lab .confidence-legend span{font-size:12px}
+}
+@media(max-width:760px){
+  html .tidal-stage .tidal-specimen strong{font-size:16px}
+  html .tidal-stage .tidal-specimen small{font-size:11px}
+  html .tidal-stage .tidal-specimen .tidal-open{font-size:11px}
+  html body .pearl-lab .model-meta span{letter-spacing:0}
+}

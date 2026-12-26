@@ -1,0 +1,162 @@
+/* A continuous model connects the four-word opening and the story. */
+.home-stage{
+  --crystal:#f1fbff;--tint:#a9e6ed;--body-ink:#d9edf2;--etch:#95ddee99;
+  --glint:#fff;--opening-scale:min(6.945vw,11.11svh,135px);
+}
+html[data-theme=light] .home-stage{
+  --crystal:#0a3044;--tint:#10647b;--body-ink:#163e53;--etch:#397086a6;--glint:#14849b
+}
+.home-stage .tidal-inner .tidal-copy p{
+  color:var(--body-ink);font:500 clamp(15px,min(1.25vw,2.15svh),22px)/1.85 var(--ui);
+  letter-spacing:.02em;text-align:left;max-width:24em;text-wrap:pretty
+}
+.home-stage .tidal-inner .tidal-overline{color:var(--tint)}
+.home-stage .tidal-inner :is(.tidal-enter,.tidal-atlas-link){
+  margin-top:clamp(20px,4.1svh,58px);font-size:clamp(14px,1.12vw,19px)
+}
+.home-stage .tidal-inner .molecular-heading{
+  margin:0;line-height:1;letter-spacing:0;white-space:nowrap;text-shadow:none;
+  position:relative;isolation:isolate;pointer-events:none
+}
+.home-stage .molecular-heading .silver-title{
+  display:block;position:absolute;inset:0;width:100%;height:100%;text-align:left;margin:0;
+  padding:0;background:none;border:0;pointer-events:none;overflow:visible;
+  font:inherit;letter-spacing:inherit;white-space:nowrap;color:var(--crystal)
+}
+.title-word{display:block;position:absolute;font-size:inherit;left:var(--x);top:var(--y);line-height:1.08}
+.word-face{
+  display:block;width:fit-content;pointer-events:auto;font:var(--weight,700) var(--size)/1.08 var(--type);
+  letter-spacing:var(--space,.012em);color:var(--ink,var(--crystal));
+  transition:translate .42s var(--take),color .5s
+}
+.silver-title:focus-visible{outline:none}
+.silver-title:focus-visible .word-face{outline:2px solid var(--tint);outline-offset:4px;border-radius:5px}
+@media(hover:hover){
+  .silver-title[aria-disabled=false] .word-face:hover{
+    translate:0 -.035em;
+    background:radial-gradient(ellipse .95em 1.15em at var(--shine,50%) 42%,var(--glint),var(--ink,var(--crystal)));
+    background-clip:text;color:transparent
+  }
+}
+.title-trace{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--etch);stroke-width:1;overflow:visible;z-index:-1}
+.title-trace circle{fill:var(--tint);stroke:none}
+.title-trace path{vector-effect:non-scaling-stroke}
+.title-word .verse-point{font-size:.48em;color:var(--tint)}
+/* Opening. Each pair of words is anchored to its own edge of the stage. */
+.home-stage .tidal-inner .verse-copy{inset:0;width:auto;height:100%;transform:none;transition:none}
+.verse-copy .tidal-verse{position:absolute;inset:0}
+.home-stage .verse-copy .tidal-overline{position:absolute;top:calc(47% - var(--opening-scale) * 1.99);left:0}
+.home-stage .tidal-inner .opening-title{
+  position:absolute;top:47%;transform:translateY(-50%);width:100%;height:2.9em;
+  font-size:var(--opening-scale);--type:ScopeVerse,"Noto Serif SC","Songti SC","SimSun",serif;--weight:600
+}
+.opening-title .title-trace{width:3.5em}
+.opening-title .trace-end{left:auto}
+.opening-title .word-3{ text-shadow:var(--text-glow) }
+html[data-theme=dark] .opening-title .word-3{--ink:#d8f7ff}
+.opening-title .word-1{--x:-.04em;--y:.30em;--size:1.05em}
+.opening-title .word-2{--x:1.19em;--y:1.64em;--size:.62em;--space:.1em;--ink:var(--tint)}
+.opening-title .word-3{--x:auto;right:1.52em;--y:.72em;--size:.62em;--space:.1em;--ink:var(--tint)}
+.opening-title .word-4{--x:auto;right:-.25em;--y:1.52em;--size:1.05em;text-shadow:var(--text-glow)}
+.home-stage .tidal-inner .tidal-verse p,.home-stage .tidal-inner .tidal-verse .tidal-enter{
+  position:absolute;left:50%;transform:translateX(-50%);width:max-content;max-width:96%;text-align:center;margin:0
+}
+.home-stage .tidal-inner .tidal-verse p{top:78.5%;letter-spacing:.045em}
+.home-stage .tidal-inner .tidal-verse .tidal-enter{top:85%}
+.home-stage:is(.intro-playing,.intro-settled) .tidal-model{left:50%;top:47%;width:min(41vw,65.55svh,805px)}
+.home-stage:is(.intro-playing,.intro-settled) .tidal-specimen{right:calc(50% - min(34vw,670px));bottom:1%}
+.home-stage .tidal-inner .tidal-model{transition:left 1.04s var(--take),width 1.04s var(--take),top 1.04s var(--take)}
+.home-stage:is(.tidal-diving,[data-paused=true]) .tidal-inner .tidal-model{transition:none}
+/* Story. The small hinge word is set one character per line to preserve upright glyphs. */
+.home-stage .tidal-inner .story-title{
+  font-size:min(6.945vw,11.11svh,135px);width:5em;height:2.94em;
+  --type:ScopeStory,var(--ui-strong);--space:-.025em
+}
+.story-title .word-1{--size:1.22em;--x:-.05em;--y:.22em}
+.story-title .word-2{--size:.38em;--type:var(--ui);--x:2.51em;--y:.38em;--ink:var(--tint);--space:0}
+.story-title .word-2 .word-face{display:grid;justify-items:center;gap:.08em}
+.story-title .word-3,.story-title .word-4{--size:.96em;--y:1.46em}
+.story-title .word-3{--x:.53em;--ink:var(--tint)}
+.story-title .word-4{--x:2.50em}
+.story-title[data-length="5"] :is(.word-3,.word-4){--size:.83em;--y:1.51em}
+.story-title[data-length="5"] .word-4{--x:2.22em}
+.story-title[data-length="6"] :is(.word-3,.word-4){--size:.72em;--y:1.54em}
+.story-title[data-length="6"] .word-4{--x:3.4em}
+.story-title .question-mark{font:900 .68em/1 var(--ui-strong);letter-spacing:0;color:var(--tint)}
+.home-stage .tidal-question .tidal-atlas-link{color:var(--tint)}
+.home-stage .tidal-question .tidal-atlas-link:hover{color:var(--crystal)}
+/* Use separate entrances so the words frame the unfolding ribbon in order. */
+.home-stage .tidal-verse .molecular-heading,.home-stage .tidal-verse .silver-title{animation:none}
+.home-stage .word-1{--beat:0}
+.home-stage .word-2{--beat:1}
+.home-stage .word-3{--beat:2}
+.home-stage .word-4{--beat:3}
+.home-stage.intro-playing .title-word{animation:word-arrive .95s var(--take) calc(.15s + .48s * var(--beat)) backwards}
+.home-stage.intro-playing .title-trace{animation:word-arrive 1s var(--take) 1s backwards}
+.home-stage.intro-playing .tidal-verse p{animation-delay:1.5s}
+.home-stage.intro-playing .tidal-enter{animation-delay:.35s}
+.home-stage.intro-leaving .verse-copy{animation:verse-out .4s ease-in both}
+.home-stage.intro-leaving .tidal-specimen{animation:word-arrive .52s ease-out .48s backwards}
+.home-stage .story-copy .tidal-question{animation:word-arrive .58s var(--take) backwards}
+.home-stage.intro-leaving .story-copy .tidal-question{animation-delay:.37s}
+.home-stage.intro-leaving .story-title .title-word{animation:word-arrive .42s var(--take) calc(.39s + .065s * var(--beat)) backwards}
+.home-stage[data-paused=true]:not(.intro-leaving) .tidal-verse *{animation-play-state:paused}
+@keyframes word-arrive{from{opacity:0;translate:0 14px;filter:blur(5px)}to{opacity:1;translate:none;filter:none}}
+@keyframes verse-out{from{opacity:1}to{opacity:0;scale:1.06;filter:blur(6px)}}
+
+/* Portrait phones and tablets read the two phrases across the top, leaving
+   the model, specimen link and replay controls separate touch targets. */
+@media(max-width:760px) and (orientation:portrait),(max-aspect-ratio:4/5) and (max-width:1050px){
+  .home-stage .tidal-inner .opening-title{
+    top:max(16svh,99px);transform:none;font-size:min(11vw,6svh);height:2.15em
+  }
+  .home-stage .tidal-inner .verse-copy .tidal-overline{top:max(10svh,68px);width:100%;justify-content:center}
+  .opening-title .word-1{--x:3%;--y:0}
+  .opening-title .word-2{--x:17%;--y:1.29em}
+  .opening-title .word-3{right:22%;--y:.16em}
+  .opening-title .word-4{right:0;--y:.99em}
+  .opening-title .title-trace{display:none}
+  .home-stage:is(.intro-playing,.intro-settled) .tidal-model{left:50%;top:54%;width:min(93vw,44svh)}
+  .home-stage:is(.intro-playing,.intro-settled) .tidal-specimen{right:0;bottom:-3%}
+  .home-stage .tidal-inner .tidal-verse p{top:82%;font-size:clamp(13px,3.5vw,17px);letter-spacing:.005em}
+  .home-stage .tidal-inner .tidal-verse .tidal-enter{top:auto;bottom:4svh;font-size:14px}
+  .home-stage .tidal-inner .story-copy{top:max(9.4svh,68px)}
+  .home-stage .tidal-inner .story-title{margin:.3svh auto .6svh;font-size:min(15vw,5.95svh);text-align:left}
+  .home-stage .tidal-inner .tidal-question p{font-size:clamp(13px,min(3.65vw,1.85svh),17px);line-height:1.55;margin:auto;max-width:29em;text-align:center;letter-spacing:0}
+  .home-stage .tidal-inner .tidal-question .tidal-atlas-link{
+    position:static;transform:none;margin-top:.7svh;font-size:13px;padding-bottom:3px
+  }
+  .home-stage:is(.intro-entered,.intro-leaving) .tidal-inner .tidal-model{top:67.5%;left:50%;width:min(88vw,39svh)}
+  .home-stage .tidal-controls{bottom:3%}
+  .home-stage .silver-motion{z-index:3}
+}
+@media(max-width:760px) and (orientation:portrait) and (max-height:710px){
+  .home-stage .tidal-inner .story-title{font-size:5.2svh}
+  .home-stage .tidal-inner .tidal-question p{line-height:1.4}
+  .home-stage:is(.intro-entered,.intro-leaving) .tidal-inner .tidal-model{top:69%;width:min(85vw,36svh)}
+}
+@media(orientation:landscape) and (max-height:660px){
+  .home-stage .tidal-inner .tidal-copy p{font-size:clamp(12px,2.4svh,15px);line-height:1.55}
+  .home-stage .tidal-inner .tidal-overline{font-size:12px}
+  .home-stage .tidal-inner .story-title{font-size:min(6.9vw,9.5svh)}
+  .home-stage .tidal-inner .story-copy{top:51%}
+  .home-stage .tidal-inner .tidal-question .tidal-atlas-link{margin-top:2svh;font-size:13px;padding-bottom:3px}
+  .home-stage .tidal-inner .tidal-verse .tidal-enter{font-size:13px;top:86%}
+  .home-stage .tidal-enter>span{width:32px;height:32px}
+  .home-stage .tidal-controls{bottom:1.8%}
+  .home-stage .tidal-specimen{right:0;bottom:1%}
+  .home-stage .tidal-specimen strong{font-size:14px}
+  .home-stage .tidal-specimen small,.home-stage .tidal-specimen .tidal-open{font-size:10px;margin-top:2px}
+  .home-stage:is(.intro-playing,.intro-settled) .tidal-specimen{bottom:8%;right:calc(50% - 39vw)}
+}
+@media(orientation:landscape) and (max-height:470px){
+  .home-stage .tidal-inner .story-copy{top:52%}
+  .home-stage .tidal-inner .story-title{font-size:8.2svh}
+  .home-stage .tidal-inner .tidal-overline{display:none}
+  .home-stage .tidal-inner .tidal-question p{font-size:12px;line-height:1.35}
+  .home-stage .tidal-inner .tidal-verse p{top:77%}
+  .home-stage .tidal-inner .tidal-verse .tidal-enter{top:85%}
+  .home-stage .tidal-inner .tidal-specimen{bottom:1%}
+  .home-stage:is(.intro-playing,.intro-settled) .tidal-inner .tidal-specimen{bottom:-4%}
+  .home-stage .tidal-inner .tidal-controls .tidal-source{display:none}
+}

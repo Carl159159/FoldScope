@@ -58,19 +58,7 @@ html[data-theme=light] .tidal-stage .tidal-water::before{opacity:.14}
 .tidal-inner .tidal-copy p{color:var(--copy);letter-spacing:.05em}
 .tidal-stage .tidal-overline{font-weight:500;color:var(--glacier);letter-spacing:.22em}
 .tidal-stage .tidal-overline i:before{background:var(--glacier);border:0;width:6px;height:6px;top:-2.5px}
-.tidal-stage h1.silver-heading{
- font:530 clamp(52px,min(5.8vw,9.6svh),111px)/1.25 var(--display-font);
- color:var(--sea-white);letter-spacing:0;text-shadow:none;white-space:nowrap
-}
-.tidal-stage .tidal-question h1.silver-heading{font-size:clamp(39px,min(4.5vw,7.2svh),88px)}
-.silver-heading .silver-title{
- position:relative;display:block;background:transparent;height:2.42em;margin-left:-.07em;
- padding:0;color:inherit;font:inherit;text-align:left;white-space:nowrap;letter-spacing:0;
-}
-.silver-title span{display:block;position:absolute;inset:0;line-height:1.22}
-.silver-heading[data-loaded=true] .silver-title span{opacity:0}
-.silver-title canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0}
-.silver-heading[data-loaded=true] .silver-title canvas{opacity:1}
+
 .tidal-stage .tidal-model:before{background:radial-gradient(ellipse closest-side,var(--haze),transparent);opacity:.75}
 .tidal-stage .tidal-model .tidal-silk{filter:drop-shadow(0 17px 21px #0018284f)}
 html[data-theme=light] .tidal-stage .tidal-model .tidal-silk{filter:drop-shadow(0 17px 20px #11455945)}
@@ -102,10 +90,7 @@ html[data-theme=light] .tidal-stage .tidal-specimen>span:first-child:before{
 html[data-theme=light] .tidal-chain img{filter:grayscale(.64) hue-rotate(-12deg) brightness(1.22)}
 .tidal-below h2{font-weight:450;letter-spacing:.012em}
 .tidal-below .tidal-overline i:before{background:var(--action)}
-@media(max-width:1080px){
- .tidal-stage h1.silver-heading{font-size:min(6.1vw,9svh)}
- .tidal-stage .tidal-question h1.silver-heading{font-size:min(5vw,8svh)}
-}
+
 @media(max-width:1020px){
  html[data-theme=light] .pearl-head.over-tide .site-nav.open{background:#edf6fa}
 }
@@ -114,10 +99,6 @@ html[data-theme=light] .tidal-chain img{filter:grayscale(.64) hue-rotate(-12deg)
  .pearl-head .header-actions .silver-switch{width:32px}
 }
 @media(max-width:760px) and (orientation:portrait),(max-aspect-ratio:4/5) and (max-width:1050px){
- .tidal-stage h1.silver-heading{font-size:clamp(30px,min(10.6vw,5.6svh),64px);margin-block:1.4svh}
- .tidal-stage .tidal-question h1.silver-heading{font-size:min(7vw,4.5svh);margin-block:.8svh}
- .tidal-stage .silver-title{margin:auto;translate:.2em 0}
- .tidal-stage .tidal-question .silver-title{text-align:left}
  .tidal-stage.intro-entered .tidal-specimen,.tidal-stage.intro-leaving .tidal-specimen{bottom:0}
  .tidal-stage .tidal-question p{max-width:27em;line-height:1.58}
  .tidal-stage .tidal-atlas-link{margin-top:.5svh}
@@ -134,9 +115,7 @@ html[data-theme=light] .tidal-chain img{filter:grayscale(.64) hue-rotate(-12deg)
  html body header.pearl-head{padding-inline:10px;gap:4px}
  html .pearl-head .site-logo strong{font-size:16px}
 }
-@media(orientation:landscape) and (max-height:620px){
- .tidal-stage h1.silver-heading,.tidal-stage .tidal-question h1.silver-heading{font-size:7.6svh}
-}
+
 html:not([data-motion=reduced]) :is(.tidal-stage,.pearl-head,.pearl-footer,.pearl-atlas,.pearl-lab,.folio,body,.settings-page) :is(p,small,h1,h2,h3,.tidal-overline,.tidal-pager span,.tidal-specimen,.tidal-open,.tidal-enter,.tidal-atlas-link,.tidal-tools button,.silver-motion,.tidal-source){transition:color 1.05s,background-color .8s,border-color .65s,transform .4s}
 @media(prefers-reduced-motion:reduce){html body #root *{transition-duration:0s!important}}
 
@@ -190,8 +169,6 @@ html[data-theme=light] .pearl-lab .tour-card{box-shadow:0 14px 38px #16314820}
 
 
 html:root[data-theme] body header.pearl-head:not(.over-tide){background:color-mix(in srgb,var(--page) 89%,transparent)!important}
-.tidal-stage .silver-title:focus-visible{outline:2px solid var(--glacier);outline-offset:6px;border-radius:4px}
-.tidal-stage .tidal-question h1.silver-heading br{display:block}
 .tidal-stage .tidal-copy p,.tidal-stage .tidal-overline{text-shadow:var(--text-glow)}
 
 

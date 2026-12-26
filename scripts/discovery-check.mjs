@@ -22,8 +22,21 @@ async function activate(selector) {
 
 try {
   await page.goto('/');
+  await expect(find('.opening-title .title-word')).toHaveCount(4);
+  await expect(find('.opening-title button')).toHaveAccessibleName('折叠之间，生命成形。');
+  expect(await find('.hero-structure').evaluate(el => {
+    const rect = el.getBoundingClientRect();
+    return el.contains(document.elementFromPoint(rect.x + rect.width / 2, rect.y + rect.height / 2));
+  })).toBe(true);
   await activate('.tidal-enter');
   await expect(find('.home-stage')).toHaveClass(/intro-entered/);
+  await expect(find('.story-title button')).toHaveAccessibleName('肌肉如何储存氧气？');
+  const vertical = find('.story-title .word-2 .word-face span');
+  await expect(vertical).toHaveText(['如', '何']);
+  const [top, bottom] = await vertical.evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect().toJSON()));
+  expect(Math.abs(top.x - bottom.x)).toBeLessThan(1);
+  expect(bottom.y).toBeGreaterThanOrEqual(top.bottom);
+  checks.push('Four-part title leaves the model interactive and keeps the story question readable in order');
   await page.keyboard.press('PageDown');
   const buttons = find('.probe-keys button');
   await expect(buttons).toHaveCount(21, {timeout: 15000});

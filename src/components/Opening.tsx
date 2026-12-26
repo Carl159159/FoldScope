@@ -1,4 +1,4 @@
-import {useCallback,useEffect,useLayoutEffect,useState} from 'react'
+import {useCallback,useEffect,useLayoutEffect,useRef,useState} from 'react'
 import {Link,useNavigate} from 'react-router-dom'
 import {ArrowDown,ArrowLeft,ArrowRight,Pause,Play,RotateCcw} from 'lucide-react'
 import {useSession} from '../lib/session'
@@ -11,14 +11,15 @@ import SilverTitle from './SilverTitle'
 import {createLight,touchWater} from './silverLight'
 
 const samples=[
-  {id:'P02144',title:'肌红蛋白',en:'Myoglobin',a:'肌肉如何',b:'储存氧气？',start:1,end:154,length:154,
+  {id:'P02144',title:'肌红蛋白',words:['肌肉','如何','储存','氧气'] as const,start:1,end:154,length:154,
     desc:'一条由 154 个氨基酸组成的链，折出一个容纳血红素的口袋。氧气就结合在其中的铁原子上。'},
-  {id:'P04637',title:'抑癌蛋白 p53',en:'Cellular tumor antigen p53',a:'同一条链，',b:'为何有疏密？',start:95,end:292,length:393,
+  {id:'P04637',title:'抑癌蛋白 p53',words:['同一','条链，','为何','有疏密'] as const,start:95,end:292,length:393,
     desc:'p53 的中央区域折叠紧密。打开完整结构，对照两端的形态与预测置信度。'},
-  {id:'P12931',title:'Src 激酶',en:'Tyrosine kinase Src',a:'信号如何',b:'在细胞里传递？',start:270,end:523,length:536,
+  {id:'P12931',title:'Src 激酶',words:['信号','如何','在细胞里','传递'] as const,start:270,end:523,length:536,
     desc:'Src 的激酶结构域能给其他蛋白质添加磷酸基团。沿着整条链，再去找找调控它的另外两个结构域。'}
 ]
 type Phase='playing'|'settled'|'leaving'|'entered'
+const openingDuration=3350
 let hasSeenOpening=false
 let lastSample=0
 
@@ -32,6 +33,7 @@ export default function Opening(){
   const [phase,setPhase]=useState<Phase>(()=>hasSeenOpening?'entered':'playing')
   const [index,setIndex]=useState(lastSample)
   const [paused,setPaused]=useState(false)
+  const remaining=useRef(openingDuration)
   const [replay,setReplay]=useState(0)
   const [osStill,setOsStill]=useState(()=>matchMedia('(prefers-reduced-motion: reduce)').matches)
   const still=prefs.reduceMotion||osStill
@@ -60,8 +62,8 @@ export default function Opening(){
     if(!intro||diving)return
     window.scrollTo({top:0,behavior:'instant'})
     hasSeenOpening=true
-    setPhase(still?'entered':'leaving')
-  },[intro,still,diving])
+    setPhase(still||paused?'entered':'leaving')
+  },[intro,still,paused,diving])
   useEffect(()=>{
     const media=matchMedia('(prefers-reduced-motion: reduce)')
     const change=()=>setOsStill(media.matches)
@@ -70,9 +72,14 @@ export default function Opening(){
   },[])
   useEffect(()=>{
     if(phase!=='playing'&&phase!=='leaving')return
-    const timer=setTimeout(()=>setPhase(phase==='playing'?'settled':'entered'),still?0:phase==='playing'?3350:1080)
-    return()=>clearTimeout(timer)
-  },[phase,still])
+    if(phase==='playing'&&paused&&!still)return
+    const start=performance.now()
+    const timer=setTimeout(()=>setPhase(phase==='playing'?'settled':'entered'),still?0:phase==='playing'?remaining.current:1080)
+    return()=>{
+      clearTimeout(timer)
+      if(phase==='playing')remaining.current=Math.max(0,remaining.current-(performance.now()-start))
+    }
+  },[phase,still,paused])
   useLayoutEffect(()=>{
     if(phase==='entered'){
       window.scrollTo({top:0,behavior:'instant'})
@@ -116,6 +123,7 @@ export default function Opening(){
   }
   const restart=()=>{
     window.scrollTo({top:0,behavior:'instant'})
+    remaining.current=openingDuration
     light.signal=10;switchTo(0);setPaused(false);setReplay(n=>n+1)
     setPhase('playing')
   }
@@ -135,22 +143,25 @@ export default function Opening(){
       {intro&&!still&&<button className="silver-motion" aria-label={paused?'继续动画':'暂停动画'} onClick={()=>setPaused(v=>!v)}>
         {paused?<Play size={14}/>:<Pause size={14}/>}
       </button>}
-      <div className="tidal-copy" aria-live="polite">
-        {intro ? <div key="intro" className="tidal-verse">
+      {(intro||phase==='leaving')&&<div className="tidal-copy verse-copy" inert={!intro} aria-hidden={!intro}>
+        <div className="tidal-verse">
           <div className="tidal-overline"><i/>蛋白质三维探索</div>
-          <SilverTitle rows={['折叠之间，','生命成形。']} {...optics}/>
+          <SilverTitle {...optics} intro words={['折叠','之间，','生命','成形。']}/>
           <p>从一段序列，走进蛋白质的立体世界。</p>
           <button type="button" className="tidal-enter" onClick={enter}>
             <span><ArrowDown size={21} strokeWidth={1.4}/></span>
             {phase==='playing'?'跳过开场':'上滑探索'}
           </button>
-        </div> : <div className="tidal-question" key={sample.id}>
+        </div>
+      </div>}
+      {!intro&&<div className="tidal-copy story-copy" aria-live="polite">
+        <div className="tidal-question" key={sample.id}>
           <div className="tidal-overline"><i/>分子故事 &nbsp; / &nbsp; 0{index+1}</div>
-          <SilverTitle rows={[sample.a,sample.b]} {...optics}/>
+          <SilverTitle words={sample.words} {...optics}/>
           <p>{sample.desc}</p>
           <Link to="/proteins" className="tidal-atlas-link">浏览蛋白质图鉴</Link>
-        </div>}
-      </div>
+        </div>
+      </div>}
       <Link className="tidal-model hero-structure" to={'/explore?id='+sample.id} onPointerEnter={primeLab} onFocus={primeLab}
         aria-label={'点击'+sample.title+'结构，进入实验室'} onClick={e=>{
           if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return
